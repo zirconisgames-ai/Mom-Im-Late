@@ -2,7 +2,8 @@
 
 **Last updated:** 2026-12-23  
 **Current production priority:** Chapter 2 — Metropoli, Level 1.  
-**Repository policy:** ChatGPT is the only AI authorized to write; all other AI assistants are read-only.
+**Repository policy:** ChatGPT is the only AI authorized to write; all other AI assistants are read-only.  
+**Daily maintenance:** active flexible morning review in Europe/Rome; next scheduled run 2026-12-24 at 08:00 (not an exact-time guarantee).
 
 ## Latest effective update — 2026-12-23
 
