@@ -10,3 +10,13 @@
 - **Files inspected:** three images supplied in this conversation. Exact binary originals have not yet been added to GitHub; do not claim they are stored there.
 - **Repository policy:** remove vendor-specific AI entry files; update README and AI collaboration policy to state ChatGPT is sole writer and all other AI assistants are read-only.
 - **Validation:** image dimensions and contents inspected; no Unity changes or tests performed.
+
+## 2026-12-23 — Repository access policy, official references and daily check
+
+- Removed the unnecessary root-level AI entry files (AGENTS.md, AI_START_HERE.md, CLAUDE.md, GEMINI.md, GROK.md and KIMI.md).
+- Updated README.md and AI_Context policy documents: ChatGPT is the sole AI authorized to write; all other AI assistants are strictly read-only.
+- Added Documentation/VISUAL_DIRECTION.md with the binding hierarchy and interpretation of all three owner-approved images.
+- Updated PROJECT_STATE.md to record the three visual references and their exact implications.
+- Created an active daily automation, “Controllo quotidiano Mom I'm Late”, using Europe/Rome and a flexible morning schedule. The system's next scheduled run is 08:00 on 2026-12-24; flexible scheduling cannot promise an exact 09:00 execution.
+- Exact image binaries remain uncommitted; the images were inspected and their visual specifications documented, but original files must still be added unchanged.
+- No Unity files were modified; no Unity compilation, play test or Android build was performed.
