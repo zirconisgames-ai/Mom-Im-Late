@@ -1,57 +1,51 @@
 # Project State — Mom, I'm Late!!!
 
-**Last repository update:** 2026-12-23  
-**Repository memory:** DOCUMENTATION FOUNDATION CREATED AND TREE VERIFIED.  
-**Unity implementation:** A clean Unity 6 URP project was previously created locally at `C:\Users\Bruno\Documents\GitHub\Mom-Im-Late`, using Unity 6000.6.5f1 and URP 17.2.1, with an initially empty sample scene. This is owner-reported context; it was not inspected or synchronized during this GitHub documentation task.  
+**Last updated:** 2026-12-23  
 **Current production priority:** Chapter 2 — Metropoli, Level 1.  
-**Next major milestone:** complete a playable, visually validated foundation for Chapter 2 Level 1. Only then build Chapter 1's five tutorial levels.
+**Repository policy:** ChatGPT is the only AI authorized to write; all other AI assistants are read-only.
 
-## Latest work — 2026-12-23
+## Latest effective update — 2026-12-23
 
-The owner approved rebuilding this repository as the permanent, vendor-neutral memory for the entire game. The repository now contains:
-- Root README and universal AI onboarding procedure.
-- Vendor-specific entry instructions for Claude, Gemini, Grok and Kimi, plus general agent instructions.
-- Canonical game vision, gameplay, world, character, progression, visual, technical, asset, level and audio specifications.
-- Decision register and unresolved-question register.
-- Idea inbox, approved ideas and deferred/future idea registers.
-- Chapter, level, building, road, collectible, character and upgrade catalogues.
-- Roadmap, task list, progress log and known issues.
-- AI collaboration, roles, handoff and evidence/status protocols.
-- Reference library guidance, reserved UnityProject location and Unity .gitignore.
+The owner supplied and approved three official visual references and clarified their authority:
 
-The repository tree was verified through GitHub Contents API: root and all expected directories/files are present. The two existing branches, `main` and `feature/first-playable-prototype`, were synchronized to the same commit. The repository itself was not deleted and the previous Git history was not rewritten.
+1. **Reference 1 — defining building and style (MANDATORY):** a warm peach/orange three-storey mixed-use building with a ground-floor shop, cream rounded trim, blue-framed windows, small balconies with dark railings, flower boxes, red-orange awning, planters and a flat roof with parapet. Its polished, colorful, stylized 3D cartoon language defines the art direction for the entire game. Streets, characters, other buildings, props, lighting, materials and UI art must feel coherent with it.
+2. **Reference 2 — gameplay and camera (MANDATORY):** elevated third-person view behind the student, angled downward, no sky or distant skyline, nearby buildings enclosing the street view. This creates everyday-student immersion. Camera height/angle are nearly approved; owner prefers a very small move closer toward the character's head. Preserve current composition as baseline and test the micro-adjustment later.
+3. **Reference 3 — main menu (OPTIONAL / PROVISIONAL):** liked for organization and information hierarchy, but incomplete and not binding as a finished design. Add a dedicated Skins section. Explore an opening scene with protagonist asleep on a bed; pressing Play triggers the previously discussed iris-in/iris-out transition. The standing, back-facing pose is not the preferred final menu presentation.
 
-The original official visual reference image is not included because its exact source file was not available during this operation.
+The three uploaded images were available and inspected in this conversation. Their exact binary originals have **not yet been committed to GitHub**; only their specifications are recorded until the files can be added without substitution.
+
+## Previous work — repository memory foundation
+
+On 2026-12-23 the owner approved rebuilding GitHub as canonical memory for ideas, decisions, specifications and verified progress. The documentation structure and catalogues were created and the repository tree was verified.
 
 ## Current implementation evidence
 
-| Area | Status | Evidence / qualification |
+| Area | Status | Evidence |
 |---|---|---|
-| GitHub repository access | VERIFIED | Connected repository `zirconisgames-ai/Mom-Im-Late` accessed; write permission verified. |
-| Documentation foundation | CREATED / TREE VERIFIED | Root and all planned documentation/content directories checked through GitHub Contents API. |
-| AI onboarding | CREATED / NOT CROSS-TESTED | Portable onboarding and vendor-specific entry files exist; no external AI vendor ingestion test was performed. |
-| Branch synchronization | VERIFIED | `main` and `feature/first-playable-prototype` point to the same commit. |
-| Unity project | REPORTED_EXISTING | Local path/version reported by owner; not inspected in this operation. |
-| Chapter 2 Level 1 | PLANNED / PRIORITY | No claim that it is implemented or playable. |
+| GitHub access | VERIFIED | Repository accessed; ChatGPT write access verified. |
+| Documentation foundation | CREATED / TREE VERIFIED | Root and planned documentation/content directories checked. |
+| Repository write policy | APPROVED | ChatGPT sole AI writer; all others read-only. |
+| Official visual references | APPROVED / DESCRIBED | Three images supplied and inspected; original binaries not yet stored in GitHub. |
+| Unity project | REPORTED_EXISTING | Local Unity 6000.6.5f1 / URP 17.2.1 reported by owner; not inspected in this update. |
+| Chapter 2 Level 1 | PLANNED / PRIORITY | Not claimed implemented or playable. |
 | Chapter 1 tutorial | PLANNED | Five levels; lower priority than Chapter 2 Level 1. |
-| Unity tests / Android build | NOT_RUN | No compilation, play test or Android build was performed in this documentation task. |
+| Unity tests / Android build | NOT RUN | No compile, play test or Android build in this update. |
 
-## Fixed immediate priorities
+## Immediate priorities
 
-1. Add the exact official visual target screenshot when the owner provides the source file.
-2. Inspect the current local Unity project and decide the synchronization layout without overwriting or duplicating it.
+1. Add the three exact original images to References/Official_References/.
+2. Inspect local Unity project and decide synchronization layout without overwriting or duplicating it.
 3. Verify Unity/URP baseline and Android modules.
-4. Build the school, courtyard and single correct entry road.
-5. Build reusable road/intersection/roundabout and building prefabs.
-6. Assemble and test deterministic Chapter 2 Level 1.
-7. Build the five Chapter 1 tutorial levels afterwards.
+4. Build school, courtyard and single correct entry road.
+5. Build reusable road/intersection/roundabout and building prefabs using Reference 1's art direction.
+6. Assemble and test deterministic Chapter 2 Level 1 using Reference 2's camera language.
+7. Redesign menu using Reference 3 only as provisional layout inspiration; include skins and explore sleeping-on-bed/iris transition.
+8. Build five Chapter 1 tutorial levels afterwards.
 
 ## Working constraints
 
 - Owner prefers exact, copy-paste-ready PowerShell instructions, one action at a time.
-- Prefer free, reliable, simple tooling.
-- Avoid redundant backups and duplicate files.
-- Codex is primary implementer; Claude is read-only reviewer by default; ChatGPT coordinates.
+- Prefer free, reliable, simple tooling; avoid redundant backups and duplicate copies.
+- ChatGPT is the sole AI writer of this repository; all other AIs are read-only.
 - Never claim compilation, runtime behavior or visual validation without performing the relevant test.
-- Recheck local project paths and state before filesystem operations.
-- A repository URL does not guarantee every external AI assistant can automatically read the full repository. Assistants must verify access and follow `AI_START_HERE.md`.
+- Recheck local project paths before filesystem operations.
