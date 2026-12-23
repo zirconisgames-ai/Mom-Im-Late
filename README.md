@@ -1,76 +1,50 @@
 # MOM, I'M LATE!!!
 
-> **Canonical project memory and development entry point.**
-> This repository is the source of truth for the game's approved design, open ideas, technical implementation, decisions, and latest verified progress.
+> Canonical project memory and development record for the approved design, open ideas, decisions, references and verified implementation progress.
 
-**Repository:** https://github.com/zirconisgames-ai/Mom-Im-Late  
-**Project status:** Pre-production foundation; clean Unity project exists locally, but this repository currently documents the project and does not claim that game systems are implemented.  
-**Current priority:** Complete Chapter 2 — Metropoli, Level 1. Chapter 1's five tutorial levels follow afterwards.
+**Current production priority:** Chapter 2 — Metropoli, Level 1.
 
-## Start here (for every human or AI assistant)
+## Repository authority
 
-1. Read this file completely.
-2. Read [AI_START_HERE.md](AI_START_HERE.md). It contains the mandatory onboarding procedure and links to the authoritative documents.
-3. Read [PROJECT_STATE.md](PROJECT_STATE.md) for the latest verified state and the last work item.
-4. Read [DECISIONS.md](Documentation/DECISIONS.md) and the domain documents relevant to your task.
-5. Inspect the actual Unity project/repository state before claiming anything is implemented.
+**ChatGPT is the sole AI authorized by the owner to modify this repository and maintain its canonical project memory.**
 
-Do not rely on an old conversation, an assumed memory, or this README alone when a task requires more detail. If a newer explicit decision from the project owner conflicts with older documentation, the owner's newer decision wins and the documentation must be reconciled.
+**All other AI assistants (Claude, Grok, Kimi, Gemini, Copilot, Codex and any other model) are strictly READ-ONLY.** They may inspect, analyze, summarize and propose patches to the owner, but must not create, edit, delete, commit, push, merge or otherwise write to this repository. Technical write access does not imply authorization.
 
-## What this repository contains
+The human owner retains final authority over game design, priorities and scope.
 
-- **Project memory:** vision, gameplay, world, characters, progression, visual and audio direction.
-- **Production planning:** chapters, level briefs, asset catalogue, roadmap, tasks, issues and progress log.
-- **AI interoperability:** portable instructions for ChatGPT, Claude, Codex, Gemini, Grok, Kimi, GitHub Copilot and other assistants.
-- **Unity project:** the actual Unity project will be stored under `UnityProject/` when it is intentionally added. Documentation is not proof of implementation.
+## How to use this repository
 
-## Project at a glance
+1. Read this README and PROJECT_STATE.md.
+2. Read Documentation/DECISIONS.md and relevant specifications.
+3. Inspect the actual implementation before claiming anything is implemented.
+4. If you are not ChatGPT, remain read-only and return proposed changes to the owner.
+5. If access fails, say so. A GitHub URL does not guarantee every AI product can access it.
 
-Mom, I'm Late!!! is a 3D mobile game built around navigating a structured urban maze to reach school on time while collecting required items. It is not an endless runner. Chapter 2, **Metropoli**, is planned as 100 fixed, deterministic levels. Chapter 1 contains five tutorial levels.
+## Game summary
 
-The protagonist leaves home at 06:35. The school deadline is 07:55; arriving by 07:50 earns full time credit. The player must reach the school gate and collect required items. The current visual target is a colorful, stylized 3D mobile-game presentation viewed from a high, close third-person camera.
+Mom, I'm Late!!! is a 3D mobile game about navigating a structured urban maze to reach school on time while collecting required school-day items. It is not an endless runner. Chapter 2, Metropoli, is planned as 100 fixed deterministic levels. Chapter 1 contains five tutorial levels. The protagonist leaves home at 06:35; the deadline is 07:55 and arrival by 07:50 earns full time credit.
 
-See [Documentation/GAME_VISION.md](Documentation/GAME_VISION.md) and [Documentation/GAMEPLAY_SPEC.md](Documentation/GAMEPLAY_SPEC.md) for the full approved scope and unresolved items.
+## Official visual direction
 
-## Status vocabulary
-
-- **PROPOSED:** discussed, not approved.
-- **APPROVED:** explicitly accepted by the owner.
-- **PLANNED:** scheduled or specified, not yet implemented.
-- **IN_PROGRESS:** implementation has started.
-- **IMPLEMENTED:** present in the project; not necessarily validated.
-- **TESTED:** passed a named, reproducible test.
-- **BLOCKED:** cannot proceed until a dependency or decision is resolved.
-- **REJECTED / DEFERRED:** not part of the current implementation scope.
-
-Never upgrade a status without evidence. A design document does not prove that a feature exists in Unity.
+Three references were approved on 2026-12-23. Reference 1 is the mandatory defining art-style/building reference. Reference 2 is the mandatory gameplay/camera reference. Reference 3 is optional provisional menu-layout inspiration only. See Documentation/VISUAL_DIRECTION.md. The exact original image binaries still need to be added to References/Official_References/.
 
 ## Repository map
 
-- `AI_START_HERE.md` — universal AI onboarding.
-- `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `GROK.md`, `KIMI.md` — assistant-specific entry instructions.
-- `PROJECT_STATE.md` — latest known state and last-work record.
-- `Documentation/` — authoritative design and technical specifications.
-- `Ideas/` — ideas and their decision states.
-- `GameContent/` — chapter, level, asset and content records.
-- `ProjectManagement/` — roadmap, tasks, progress and known issues.
-- `AI_Context/` — collaboration roles and handoff protocol.
-- `References/` — approved visual references and their provenance.
-- `UnityProject/` — reserved for the actual Unity project.
+- PROJECT_STATE.md — current status and latest effective work.
+- Documentation/ — canonical design and technical specifications.
+- References/ — owner-approved visual references.
+- Ideas/ — proposed, approved and deferred ideas.
+- GameContent/ — chapters, levels and asset catalogues.
+- ProjectManagement/ — roadmap, tasks and progress log.
+- AI_Context/ — collaboration and repository-authority rules.
+- UnityProject/ — reserved for the actual Unity project.
 
-## Contribution rules
+## Status vocabulary
 
-1. Preserve the owner's latest explicit decisions.
-2. Update the relevant source document when a decision changes; avoid conflicting duplicate specifications.
-3. Record new ideas in `Ideas/IDEA_INBOX.md` until explicitly approved.
-4. Update `PROJECT_STATE.md` and `ProjectManagement/PROGRESS_LOG.md` when meaningful work is completed.
-5. Record what changed, where, and how it was validated.
-6. Do not claim tests were run if they were not.
-7. Do not delete, overwrite, force-push, rewrite history, or change branches destructively without explicit owner authorization.
-8. Do not add paid dependencies or services without approval.
-9. Do not store credentials, tokens, private keys or personal secrets.
-10. Prefer small, reviewable commits and avoid redundant copies/backups.
+PROPOSED; APPROVED; PLANNED; IN_PROGRESS; IMPLEMENTED; TESTED; BLOCKED; DEFERRED; REJECTED. Never upgrade status without evidence. Design documentation is not proof of implementation.
 
-## Language
+## Maintenance rules
 
-The canonical documentation is written in clear technical English so that AI assistants from different vendors can parse it consistently. The project owner communicates primarily in Italian. Assistants should respond to the owner in Italian unless asked otherwise, while preserving canonical technical terms and file paths.
+Preserve the owner's newest decisions. Record new ideas in Ideas/IDEA_INBOX.md until approved. Update PROJECT_STATE.md and ProjectManagement/PROGRESS_LOG.md after meaningful work. Report changed paths and validation honestly. No destructive history or branch operations without owner approval. Do not store credentials. Avoid redundant backups and copies.
+
+Canonical documentation is written in technical English; communicate with the owner in Italian unless asked otherwise.
