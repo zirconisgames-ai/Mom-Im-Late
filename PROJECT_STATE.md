@@ -1,44 +1,56 @@
 # Project State — Mom, I'm Late!!!
 
-**Last verified repository update:** 2026-12-23  
-**Overall state:** Project memory foundation being established.  
-**Unity implementation state:** A clean Unity 6 URP project was created locally at `C:\Users\Bruno\Documents\GitHub\Mom-Im-Late` using Unity 6000.6.5f1 and URP 17.2.1. The sample scene was initially empty. This local state is based on the owner's previously reported environment and has not been independently inspected in this repository update.  
+**Last repository update:** 2026-12-23  
+**Repository memory:** DOCUMENTATION FOUNDATION CREATED; final tree verification pending.  
+**Unity implementation:** A clean Unity 6 URP project was previously created locally at `C:\Users\Bruno\Documents\GitHub\Mom-Im-Late`, using Unity 6000.6.5f1 and URP 17.2.1, with an initially empty sample scene. This is owner-reported context; it was not inspected or synchronized during this GitHub documentation task.  
 **Current production priority:** Chapter 2 — Metropoli, Level 1.  
-**Next major milestone:** Complete a playable, visually validated foundation for Chapter 2 Level 1. Only afterwards build the five Chapter 1 tutorial levels.
+**Next major milestone:** complete a playable, visually validated foundation for Chapter 2 Level 1. Only then build Chapter 1's five tutorial levels.
 
-## Last work / latest known project activity
+## Latest work — 2026-12-23
 
-On 2026-12-23, the owner requested that the GitHub repository become the permanent shared memory for the entire game, not merely a code host. The owner explicitly approved rebuilding the repository with comprehensive design documentation, idea tracking, progress records, technical context, and vendor-neutral onboarding so different AI assistants can resume work from the repository link.
+The owner approved rebuilding this repository as the permanent, vendor-neutral memory for the entire game. The repository has been populated with:
+- A root README and universal AI onboarding procedure.
+- Vendor-specific entry instructions for Claude, Gemini, Grok and Kimi, plus general agent instructions.
+- Canonical game vision, gameplay, world, character, progression, visual, technical, asset, level and audio specifications.
+- Decision register and unresolved-question register.
+- Idea inbox, approved ideas and deferred/future idea registers.
+- Chapter, level, building, road, collectible, character and upgrade catalogues.
+- Roadmap, task list, progress log and known issues.
+- AI collaboration, roles, handoff and evidence/status protocols.
+- A reserved UnityProject location, reference library guidance and Unity .gitignore.
 
-Immediately before this memory rebuild, the repository was intentionally emptied on its current branches. The repository itself was not deleted and the old Git history was not rewritten. This new documentation foundation is the first work item after that reset.
+The repository itself was not deleted and the previous Git history was not rewritten. The original official visual reference image is not included because its exact source file was not available during this operation.
 
 ## Current implementation evidence
 
 | Area | Status | Evidence / qualification |
 |---|---|---|
-| Repository access | VERIFIED | GitHub connector accessed `zirconisgames-ai/Mom-Im-Late`; owner has admin/push permissions. |
-| Repository current files | IN_PROGRESS | This documentation foundation is being created. |
-| Unity project | REPORTED_EXISTING | Local path and Unity version were reported by owner in prior project context; not inspected in this GitHub operation. |
-| Chapter 2 Level 1 | PLANNED / PRIORITY | No claim that the level is implemented or playable. |
+| GitHub repository access | VERIFIED | Connected repository `zirconisgames-ai/Mom-Im-Late` was accessed; write permission verified. |
+| Documentation foundation | CREATED; VERIFY TREE | Files were created through GitHub Contents API. A complete final tree audit is still required. |
+| AI onboarding | CREATED; NOT CROSS-TESTED | Portable onboarding and vendor-specific entry files exist; no external AI vendor ingestion test was performed. |
+| Unity project | REPORTED_EXISTING | Local path/version were reported by owner; not inspected in this operation. |
+| Chapter 2 Level 1 | PLANNED / PRIORITY | No claim that it is implemented or playable. |
 | Chapter 1 tutorial | PLANNED | Five levels; lower priority than Chapter 2 Level 1. |
 | Asset library | PLANNED | Reusable deterministic assets before level assembly; old asset library was deleted during clean restart. |
-| Automated tests | NOT_VERIFIED | No Unity compilation or runtime test was performed during this documentation task. |
+| Unity tests / Android build | NOT_RUN | No compilation, play test or Android build was performed in this documentation task. |
 
 ## Fixed immediate priorities
 
-1. Establish and maintain the canonical project memory.
-2. Inspect the current clean Unity project before editing it.
-3. Build the school first, then its courtyard/entry road, then the roads/intersections/buildings for Chapter 2 Level 1.
-4. Create reusable deterministic prefabs rather than duplicating level-specific assets.
-5. Complete and test Chapter 2 Level 1.
-6. Build the five Chapter 1 tutorial levels afterwards.
+1. Finish verifying the repository tree and correct any missing files.
+2. Add the exact official visual target screenshot when the owner provides the source file.
+3. Inspect the current local Unity project and decide the synchronization layout without overwriting or duplicating it.
+4. Verify Unity/URP baseline and Android modules.
+5. Build the school, courtyard and single correct entry road.
+6. Build reusable road/intersection/roundabout and building prefabs.
+7. Assemble and test deterministic Chapter 2 Level 1.
+8. Build the five Chapter 1 tutorial levels afterwards.
 
-## Working assumptions and constraints
+## Working constraints
 
-- The owner is a beginner and prefers exact, copy-paste-ready PowerShell steps, one action at a time.
+- Owner prefers exact, copy-paste-ready PowerShell instructions, one action at a time.
 - Prefer free, reliable, simple tooling.
 - Avoid redundant backups and duplicate files.
-- Codex is the primary implementer; Claude is read-only reviewer by default; ChatGPT coordinates.
-- No Git commit/push/pull/reset/merge or destructive action without explicit authorization. (The owner has explicitly authorized this repository reconstruction.)
-- Do not claim Unity tests or visual validation unless actually performed.
-- The local Unity project path and environment must be rechecked before any filesystem operation; do not assume the GitHub repository is already synchronized with the local project.
+- Codex is primary implementer; Claude is read-only reviewer by default; ChatGPT coordinates.
+- Never claim compilation, runtime behavior or visual validation without performing the relevant test.
+- Recheck local project paths and state before filesystem operations.
+- A repository URL does not guarantee every external AI assistant can automatically read the full repository. Assistants must verify access and follow `AI_START_HERE.md`.
