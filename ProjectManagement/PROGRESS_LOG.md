@@ -1,16 +1,12 @@
 # Progress Log
 
-## 2026-12-23 — Rebuild canonical project memory
+## 2026-12-23 — Three official visual references and repository authority update
 
-- **Request:** rebuild the emptied GitHub repository as the permanent memory for all Mom, I'm Late!!! ideas, decisions, specifications and verified progress, understandable by multiple AI vendors.
-- **Work performed:** created root README, universal onboarding, assistant entry files, canonical design specifications, decision/open-question registers, idea management, content catalogues, roadmap/tasks, progress and issue records, AI collaboration/handoff protocols, reference guidance, Unity placeholder and .gitignore.
-- **Repository:** `zirconisgames-ai/Mom-Im-Late`.
-- **Validation:** repository access and write permissions verified; root and all expected directories were enumerated through GitHub Contents API; expected files were confirmed present; both existing branches were synchronized to the same commit.
-- **Not performed:** no Unity files modified; no Unity compilation, play test or Android build; no external AI vendor ingestion test.
-- **Not included:** the exact official visual target screenshot, because its original file was not available in this operation.
-- **Next:** add the official reference image when supplied; inspect local Unity project and synchronize deliberately; continue Chapter 2 Level 1.
-
-## Earlier owner-reported context (not independently validated in this task)
-- 2026-12-22: selected official visual target screenshot and refined apartment facade specification.
-- 2026-12-21: clarified deterministic 3D urban-maze gameplay and made Chapter 2 Level 1 the immediate priority.
-- Earlier: clean Unity 6 URP project created locally; see `PROJECT_STATE.md`.
+- **Owner decision:** ChatGPT is the only AI permitted to modify this repository. All other AI systems are read-only and may inspect/propose only.
+- **Automation request:** daily repository/project-state review in the morning around 09:00 Europe/Rome using a flexible schedule; this is not an exact-time guarantee.
+- **Reference 1 (mandatory):** defining building and art-direction reference. Warm peach/orange and cream architecture, blue windows, balconies/planters, rounded stylized geometry and polished colorful 3D cartoon rendering establish the visual language for the entire game.
+- **Reference 2 (mandatory):** gameplay/camera reference. Elevated close third-person view behind protagonist, angled downward, no sky or distant skyline, enclosed everyday street immersion. Camera is nearly correct; owner prefers a very small move closer toward the character's head.
+- **Reference 3 (optional/provisional):** main-menu layout inspiration only. Incomplete; add Skins section and explore sleeping protagonist on bed with iris-in/iris-out transition on Play. Standing back-facing pose is not the desired final concept.
+- **Files inspected:** three images supplied in this conversation. Exact binary originals have not yet been added to GitHub; do not claim they are stored there.
+- **Repository policy:** remove vendor-specific AI entry files; update README and AI collaboration policy to state ChatGPT is sole writer and all other AI assistants are read-only.
+- **Validation:** image dimensions and contents inspected; no Unity changes or tests performed.
