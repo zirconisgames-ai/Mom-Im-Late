@@ -12,11 +12,12 @@ The game should look detailed, clean and colorful, not pixelated or unnecessaril
 
 The building catalogue must use a modular shared-component system: create canonical reusable windows, doors, balconies, railings, cornices, roofs, awnings, shopfronts, materials and textures, then compose different building Prefabs that reference the same assets. Reuse must exist in the actual Blender-to-Unity asset references; visually similar, independently imported meshes are not automatically deduplicated.
 
-See:
-- `Documentation/ASSET_PIPELINE.md` — detailed modular building, Prefab, shared-asset and reuse rules.
-- `Documentation/TECHNICAL_ARCHITECTURE.md` — storage budget, offline scope, performance, optimization and measurement strategy.
-- `Documentation/DECISIONS.md` — dated owner-approved decisions and current size targets.
-- `PROJECT_STATE.md` — current effective project state and implementation evidence.
+Documentation is split by responsibility. Start at [Documentation/README.md](Documentation/README.md). The main specialist indexes are:
+- [Asset Pipeline](Documentation/ASSET_PIPELINE.md) and [Asset Library](Documentation/Assets/README.md).
+- [Unity Documentation](Documentation/Unity/README.md).
+- [Technical Documentation](Documentation/Technical/README.md).
+- [Decision Register](Documentation/DECISIONS.md).
+- [Current Project State](PROJECT_STATE.md).
 
 ## Repository authority and AI collaboration
 
@@ -56,7 +57,10 @@ The approved apartment/building reference establishes the mandatory visual famil
 ## Repository map
 
 - PROJECT_STATE.md — current status and latest effective work.
-- Documentation/ — canonical design, asset pipeline, Blender workflow and technical specifications.
+- Documentation/ — focused topic-specific specifications; begin at Documentation/README.md.
+  - Assets/ — Buildings, Characters and Audio.
+  - Unity/ — Unity baseline, Blender-to-Unity import and Android player settings.
+  - Technical/ — Android size/compression/profiling, Rendering, Memory, Delivery and Offline.
 - References/ — owner-approved visual references.
 - Ideas/ — proposed, approved and deferred ideas.
 - GameContent/ — chapters, levels and asset catalogues.
