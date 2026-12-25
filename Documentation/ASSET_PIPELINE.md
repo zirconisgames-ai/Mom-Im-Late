@@ -8,6 +8,9 @@ This file is the short entry point for asset production. Detailed rules live in 
 - [Unity Prefabs and shared asset identity](Assets/Buildings/PREFABS_AND_SHARED_REFERENCES.md)
 - [Blender authoring and import](Unity/BLENDER_TO_UNITY_IMPORT_PIPELINE.md)
 - [Character and skin reuse](Assets/Characters/CHARACTER_AND_SKIN_REUSE.md)
+- [Modular road asset system](Assets/Roads/ROAD_ASSET_SYSTEM.md)
+- [Environment prop reuse](Assets/Environment/ENVIRONMENT_PROP_REUSE.md)
+- [Character and skin reuse](Assets/Characters/CHARACTER_AND_SKIN_REUSE.md)
 - [Audio asset design](Assets/Audio/AUDIO_ASSET_DESIGN.md)
 
 ## Current production status
