@@ -4,10 +4,10 @@
 
 - Platform target: Android.
 - Runtime/game engine: Unity 6.
-- Known editor executable: C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.5f1\\Editor\\Unity.exe
+- Known editor executable: C:\Program Files\Unity\Hub\Editor\6000.6.5f1\Editor\Unity.exe
 - Known editor version: 6000.6.5f1.
 - Render pipeline: URP; package version 17.2.1 was reported.
-- Local Unity project path: C:\\Users\\Bruno\\Documents\\GitHub\\Mom-Im-Late
+- Local Unity project path: C:\Users\Bruno\Documents\GitHub\Mom-Im-Late
 - 3D creation and level-authoring environment: Blender 5.3.1.
 - Local project state has not been independently inspected during this documentation update. Verify before modifying or synchronizing it.
 
