@@ -37,6 +37,8 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 | D-031 | 2026-12-25 | Preserve detailed, clean, colorful stylized 3D quality while targeting very fluid Android performance. Do not lower visual quality pre-emptively; use shared assets, measured compression and profiling to find the balance. | APPROVED DIRECTION; device/FPS acceptance targets still to be defined |
 | D-032 | 2026-12-25 | Always measure and report download size, installed storage, runtime RAM/GPU memory and frame performance separately. LOD/culling are not to be presented as automatic download-size reductions. | APPROVED TECHNICAL RULE |
 
+| D-033 | 2026-12-25 | Organize project documentation into focused, single-purpose files with short index documents; split large mixed-topic documents rather than continually expanding them. | APPROVED |
+
 ## Change procedure
 
 When a decision changes:
