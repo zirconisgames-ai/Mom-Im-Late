@@ -23,7 +23,7 @@ All sound required for normal gameplay must be available locally once the game c
 Track the source and license for every audio asset. Do not include third-party tracks or sound recordings without the required rights.
 
 ## Measurement
-Record duration, channel count, sample rate, codec/bitrate, imported Unity size and measured Android build contribution. Compression settings are specified in Documentation/Technical/Android/AUDIO_COMPRESSION.md.
+Record duration, channel count, sample rate, codec/bitrate, imported Unity size and measured Android build contribution. Compression settings are specified in ../../Technical/Android/AUDIO_COMPRESSION.md.
 
 ## Open decisions
 - Gameplay music versus realistic ambient soundscape, or a controlled combination.
