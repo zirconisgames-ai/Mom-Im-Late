@@ -15,6 +15,12 @@ This directory contains focused specifications for reusable game assets. Read on
 ## Audio
 - [Audio Asset Design](Audio/AUDIO_ASSET_DESIGN.md) — sound categories, reusable audio assets, unresolved direction and scope.
 
+## Related technical documentation
+- [Android size budget](../Technical/Android/ANDROID_SIZE_BUDGET.md)
+- [Texture compression](../Technical/Android/TEXTURE_COMPRESSION.md)
+- [Rendering and LOD](../Technical/Rendering/README.md)
+- [Android profiling](../Technical/Android/ANDROID_PROFILING.md)
+
 ## Asset production rules
 - Blender 5.3.1 is the primary authoring environment.
 - Blender Asset Browser is the chosen library browser.
