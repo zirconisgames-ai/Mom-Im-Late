@@ -38,6 +38,7 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 | D-032 | 2026-12-25 | Always measure and report download size, installed storage, runtime RAM/GPU memory and frame performance separately. LOD/culling are not to be presented as automatic download-size reductions. | APPROVED TECHNICAL RULE |
 
 | D-033 | 2026-12-25 | Organize project documentation into focused, single-purpose files with short index documents; split large mixed-topic documents rather than continually expanding them. | APPROVED |
+| D-034 | 2026-12-25 | ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository. All other AI assistants are read-only and may inspect, analyze and propose changes, but must not modify or commit repository content. | CURRENT OWNER INSTRUCTION; supersedes D-027 |
 
 ## Change procedure
 
