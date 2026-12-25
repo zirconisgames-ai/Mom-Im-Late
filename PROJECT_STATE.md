@@ -20,7 +20,7 @@
 - The owner selected Blender Asset Browser as the asset-library workflow.
 - Current preferred workflow proposal: a reusable Blender asset-library file and a separate Blender file for the owner's Level 1 assembly. Validate the actual Asset Browser linking/placement workflow before treating the exact file layout as implemented.
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
-- All connected AI assistants may perform any project task, including repository edits, when instructed by the owner. There are no permanent fixed agent roles. Agents must coordinate to avoid conflicting edits and duplicated work.
+- **Repository write authority:** ChatGPT is the only AI authorized to modify this repository. Claude, Codex, Gemini, Grok, Kimi, Copilot and all other assistants are read-only: they may inspect, analyze and propose changes, but must not write, commit or push repository changes. This owner instruction supersedes the older D-027 policy.
 
 ## Latest storage, modular-asset and performance decisions — 2026-12-25
 
@@ -80,6 +80,11 @@ A C# Unity Editor script named MilBlockoutApartment01.cs was supplied in the con
 
 ### Character visual
 The owner accepts the current simple character appearance as a provisional visual starting point. The simple dummy in the blockout is only a scale/reference object, not the final rigged, animated protagonist.
+
+## Recent AI output reviewed — 2026-12-25
+
+- A Claude Sonnet 5.6 Blender-generation script sample was reviewed as part of a model/power comparison. The received code excerpt was incomplete and ended mid-loop; no `.blend` or `.png` artifact was available for independent inspection. Claude's reported Blender execution and 14 checks therefore remain unverified and are not counted as completed asset work or tests.
+- No implementation progress is inferred from this benchmark. The Blender Asset Browser proof, production building models, road kit and Level 1 assembly remain at their previously recorded statuses.
 
 ## Current implementation evidence
 
