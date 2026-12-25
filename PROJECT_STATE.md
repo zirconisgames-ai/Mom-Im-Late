@@ -37,6 +37,21 @@
 - Distinguish download size, installed storage, runtime RAM/GPU memory and rendering performance. LOD and culling primarily reduce rendering work and do not automatically reduce package size; additional LOD meshes can increase stored content.
 - Candidate optimizations include shared assets/materials, Android texture compression, mesh/audio compression, suitable LODs, frustum culling, tested occlusion culling, GPU instancing/SRP Batcher-compatible material organization and loading only the active level into runtime memory. Profile before enabling or standardizing them; some options can increase memory or CPU cost.
 
+## Documentation architecture — 2026-12-25
+
+The documentation repository has been reorganized into topic-specific files. Start from [Documentation/README.md](Documentation/README.md), then open the specialist specification for the relevant task.
+
+- Asset authoring: [Documentation/ASSET_PIPELINE.md](Documentation/ASSET_PIPELINE.md) and [Documentation/Assets/README.md](Documentation/Assets/README.md).
+- Modular buildings: separate documents for building system, component catalogue, Prefabs/shared references, materials/textures and geometry budget.
+- Character/audio assets: separate character/skin and audio specifications.
+- Unity: [Documentation/Unity/README.md](Documentation/Unity/README.md), including project baseline, Blender-to-Unity import and Android player configuration.
+- Technical architecture: [Documentation/TECHNICAL_ARCHITECTURE.md](Documentation/TECHNICAL_ARCHITECTURE.md) and [Documentation/Technical/README.md](Documentation/Technical/README.md).
+- Android: dedicated documents for size budget, texture/mesh/audio compression and profiling.
+- Rendering: dedicated documents for LOD, frustum culling, occlusion culling and batching/GPU instancing.
+- Runtime memory, Google Play delivery and offline requirements each have their own documents.
+
+The root asset/technical files are indexes, not duplicate full specifications. Keep every specialist document focused on one responsibility and update the indexes when adding new subjects. This reorganization changes documentation only; it does not mean Unity scenes, prefabs or player settings were modified.
+
 ## Previously approved game design
 
 - The game is a 3D urban maze played from an elevated third-person camera. It is not an endless runner.
