@@ -1,9 +1,7 @@
 # Agent Collaboration Model
 
-There are no permanent agent roles or exclusive responsibilities.
+ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository.
 
-ChatGPT, Claude, Codex and other connected assistants may perform any project activity when the owner requests it, including design, 3D modeling, programming, repository editing, testing and review.
+Claude, Codex, Gemini, Grok, Kimi, Copilot and all other AI assistants are read-only. They may inspect, analyze, review, research and propose changes, but must not create, edit, upload, commit or push repository content.
 
-The owner controls priorities and approves design decisions. Agents coordinate task scopes and files to prevent concurrent conflicting edits, duplicated work and overwritten changes.
-
-Task-specific assignments may be used for efficiency, but they do not establish permanent roles.
+The human owner controls project priorities, scope and approvals. ChatGPT must coordinate changes and avoid conflicting edits or duplicated work.
