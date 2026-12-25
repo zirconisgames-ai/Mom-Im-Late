@@ -1,5 +1,17 @@
 # Progress Log
 
+## 2026-12-25 — Documentation reorganized into focused specialist files
+
+- Reorganized the previous mixed-topic asset and technical specifications into dedicated files grouped by responsibility.
+- Added the central documentation map at Documentation/README.md.
+- Added separate asset documentation for modular buildings, component catalogue, Prefabs/shared asset references, building materials/textures, geometry budget, character/skin reuse and audio asset design.
+- Added separate Unity documentation for the reported project baseline, Blender-to-Unity asset import and Android player configuration. This is documentation only; the actual Unity Editor/project was not opened or modified.
+- Added separate technical documentation for complete-game size budget, texture/mesh/audio compression, Android profiling, LOD, frustum culling, occlusion culling, batching/instancing, runtime memory/level loading, Google Play delivery and offline requirements.
+- Converted Documentation/ASSET_PIPELINE.md and Documentation/TECHNICAL_ARCHITECTURE.md into short indexes to avoid duplicate long specifications.
+- Updated README.md and PROJECT_STATE.md to navigate the specialist documentation.
+- Recorded the owner-approved single-purpose documentation rule as D-033.
+- Verified that created/updated files can be fetched from the GitHub default branch. No Unity scene, prefab, script, Player setting, Android build or device test was modified or verified.
+
 ## 2026-12-25 — Modular building system, complete-game size target and Android performance principles
 
 - **Owner clarification:** The intended size target applies to the complete planned game, not just the first installation. Preferred total download for all planned chapters and required content is below 1.0 GB. Approximately 1.1–1.2 GB may be tolerated; above approximately 1.2 GB requires a serious optimization/re-scope review. The earlier 2 GB value is a provisional outer ceiling, not the target. The owner may revise these preferences.
