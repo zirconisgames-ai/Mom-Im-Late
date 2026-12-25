@@ -4,7 +4,7 @@
 
 - Reorganized the previous mixed-topic asset and technical specifications into dedicated files grouped by responsibility.
 - Added the central documentation map at Documentation/README.md.
-- Added separate asset documentation for modular buildings, component catalogue, Prefabs/shared asset references, building materials/textures, geometry budget, character/skin reuse and audio asset design.
+- Added separate asset documentation for modular buildings, component catalogue, Prefabs/shared asset references, building materials/textures, geometry budget, modular roads, environment props, character/skin reuse and audio asset design.
 - Added separate Unity documentation for the reported project baseline, Blender-to-Unity asset import and Android player configuration. This is documentation only; the actual Unity Editor/project was not opened or modified.
 - Added separate technical documentation for complete-game size budget, texture/mesh/audio compression, Android profiling, LOD, frustum culling, occlusion culling, batching/instancing, runtime memory/level loading, Google Play delivery and offline requirements.
 - Converted Documentation/ASSET_PIPELINE.md and Documentation/TECHNICAL_ARCHITECTURE.md into short indexes to avoid duplicate long specifications.
