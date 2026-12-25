@@ -2,7 +2,21 @@
 
 > Canonical project memory and development record for approved design, open ideas, decisions, references and verified implementation progress.
 
-**Current production priority:** Build the first reusable 3D asset library in Blender, then let the owner manually assemble Chapter 2 — Metropoli, Level 1.
+**Current production priority:** Build and validate the first Blender asset-library workflow, reach at least 11 urban building types, create a modular road kit, then let the owner manually assemble Chapter 2 — Metropoli, Level 1.
+
+## Current content-size and quality target
+
+The owner's current preference is for the **complete planned game** — all planned chapters, buildings, characters/skins, audio and other required content together — to require ideally **less than 1.0 GB of total download**. Approximately 1.1–1.2 GB may be tolerable if justified by the content; above approximately 1.2 GB triggers an optimization/re-scope review. The earlier 2 GB figure is a provisional outer ceiling, not the target. These are current owner preferences and can be revised; no Android build has yet been measured against them.
+
+The game should look detailed, clean and colorful, not pixelated or unnecessarily simplified, while remaining very fluid on Android. The initial release is offline; multiplayer/networking is out of scope.
+
+The building catalogue must use a modular shared-component system: create canonical reusable windows, doors, balconies, railings, cornices, roofs, awnings, shopfronts, materials and textures, then compose different building Prefabs that reference the same assets. Reuse must exist in the actual Blender-to-Unity asset references; visually similar, independently imported meshes are not automatically deduplicated.
+
+See:
+- `Documentation/ASSET_PIPELINE.md` — detailed modular building, Prefab, shared-asset and reuse rules.
+- `Documentation/TECHNICAL_ARCHITECTURE.md` — storage budget, offline scope, performance, optimization and measurement strategy.
+- `Documentation/DECISIONS.md` — dated owner-approved decisions and current size targets.
+- `PROJECT_STATE.md` — current effective project state and implementation evidence.
 
 ## Repository authority and AI collaboration
 
