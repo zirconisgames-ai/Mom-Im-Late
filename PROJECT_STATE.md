@@ -43,6 +43,7 @@ The documentation repository has been reorganized into topic-specific files. Sta
 
 - Asset authoring: [Documentation/ASSET_PIPELINE.md](Documentation/ASSET_PIPELINE.md) and [Documentation/Assets/README.md](Documentation/Assets/README.md).
 - Modular buildings: separate documents for building system, component catalogue, Prefabs/shared references, materials/textures and geometry budget.
+- Roads/environment: separate modular road-system and environment-prop specifications.
 - Character/audio assets: separate character/skin and audio specifications.
 - Unity: [Documentation/Unity/README.md](Documentation/Unity/README.md), including project baseline, Blender-to-Unity import and Android player configuration.
 - Technical architecture: [Documentation/TECHNICAL_ARCHITECTURE.md](Documentation/TECHNICAL_ARCHITECTURE.md) and [Documentation/Technical/README.md](Documentation/Technical/README.md).
