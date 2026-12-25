@@ -1,5 +1,9 @@
-# AI Roles
+# Agent Collaboration Model
 
-- Owner: product authority; approves design changes and priorities.
-- ChatGPT: sole AI repository maintainer and writer; coordinates work and maintains canonical project memory.
-- All other AI systems: read-only analysts/reviewers, including Claude, Codex, Gemini, Grok, Kimi, Copilot and any other model. They may inspect and propose; they must not modify GitHub.
+There are no permanent agent roles or exclusive responsibilities.
+
+ChatGPT, Claude, Codex and other connected assistants may perform any project activity when the owner requests it, including design, 3D modeling, programming, repository editing, testing and review.
+
+The owner controls priorities and approves design decisions. Agents coordinate task scopes and files to prevent concurrent conflicting edits, duplicated work and overwritten changes.
+
+Task-specific assignments may be used for efficiency, but they do not establish permanent roles.

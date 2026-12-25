@@ -3,15 +3,20 @@
 ## Protagonist
 
 - A 16-year-old boy.
-- Height exactly **1.70 m** in the agreed scale.
+- Height exactly 1.70 m in the agreed scale.
 - Normal human body proportions; must not appear unnaturally narrow or tall relative to buildings.
-- Current base concept: red hoodie and blue backpack.
+- Current accepted base appearance: red hoodie and blue backpack, with the simple character presentation in the recent apartment blockout/concept work accepted as a provisional visual starting point.
+- The current simple blockout dummy is only a scale/reference object. It is not the final production model, rig or animation.
 - In the official camera composition, the character is near the lower part of the frame and visibly running rather than walking.
 
 ## Gatekeeper
 
 - One gatekeeper NPC is planned at the school gate.
 - No other pedestrians or ambient NPCs in the initial level.
+
+## Production order
+
+A simple 1.70 m dummy can be used while designing buildings and assembling the map. The final protagonist model, rigging and animations are produced after the initial building library, road kit and owner-built Level 1 layout.
 
 ## Animation scope
 

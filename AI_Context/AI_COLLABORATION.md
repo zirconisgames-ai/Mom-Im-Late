@@ -1,24 +1,37 @@
-# Repository Collaboration and Access Policy
+# AI Collaboration and Repository Working Policy
 
-## Authority
-The human project owner makes final decisions about product design, priorities, scope and destructive or externally visible actions.
+## Owner authority
 
-## Repository write permissions
-- ChatGPT is the only AI authorized by the owner to write to this repository, under the owner's instructions and authorized maintenance tasks.
-- Every other AI system — Claude, Grok, Kimi, Gemini, Copilot, Codex and any other assistant — is strictly read-only. They may inspect, analyze, summarize and propose diffs or patches to the owner, but must never write to GitHub.
-- Technical write access or an available connector is not permission to use it.
+The human owner makes final decisions about game design, priorities, scope, approvals and externally visible or destructive actions.
 
-## ChatGPT responsibilities
-Maintain canonical specifications, decisions, references and progress. Compare recorded state with available evidence. Distinguish confirmed implementation from plans and assumptions. Do not overwrite history: move prior current-state entries into the progress log and update the latest state with verified facts.
+## No permanent agent roles
+
+There are no fixed or exclusive roles for ChatGPT, Claude, Codex or other connected AI assistants. Any agent may research, plan, design, model, program, review, test, document or modify repository files when the owner asks it to do so.
+
+The owner may assign a task to one or multiple agents. Task-specific assignments do not create permanent role restrictions.
+
+## Coordination rules
+
+- Before editing a file, check whether another agent or the owner is currently changing it.
+- Do not make concurrent conflicting edits to the same file or asset.
+- Agree the file/task scope when multiple agents contribute to one feature.
+- Inspect the current repository version before applying a proposed patch.
+- Do not overwrite newer owner decisions or work from another agent.
+- Avoid duplicate assets, duplicate documents and unnecessary backups.
+- Keep generated source assets editable and record where exports are used.
+- Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization.
+- Never store credentials, tokens, private keys or secrets.
 
 ## Source of truth
+
 1. Owner's newest explicit decision.
-2. Approved decision register.
+2. Current approved decision register.
 3. Current canonical specifications.
-4. Actual implementation and reproducible test evidence.
-5. Historical notes and proposals.
+4. Actual project files and reproducible test evidence.
+5. Historical notes and unapproved proposals.
 
-## External AI workflow
-Read the root README, PROJECT_STATE.md and relevant specifications. Inspect implementation if accessible. State missing access or uncertainty. Return suggestions or patches to the owner; do not modify this repository.
+## Evidence and reporting
 
-Never store credentials, tokens, private keys or secrets. Avoid redundant backups.
+Distinguish clearly between proposed, approved, created, imported, implemented and tested work. A render is not a source model; a Blender model is not proof of a Unity import; code inspection is not proof of compilation; a successful compile is not proof of device performance.
+
+Every handoff should state changed files, validation actually performed, remaining limitations and the next useful step.

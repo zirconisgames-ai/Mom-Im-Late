@@ -1,24 +1,36 @@
 # Decision Register
 
-This file records explicit owner-approved decisions. A proposal is not an approval. Newer owner instructions override older decisions where they conflict.
+This file records explicit owner-approved decisions. A proposal is not an approval. Newer owner instructions override older decisions where they conflict. Superseded decisions remain in the history.
 
 | ID | Date | Decision | Status / notes |
 |---|---|---|---|
 | D-001 | 2026-12-21 | The game is a 3D urban maze in elevated third-person view, focused on reaching school on time; it is not an endless runner. | APPROVED |
-| D-002 | 2026-12-21 | Immediate priority is Chapter 2, Level 1; Chapter 1's five tutorial levels follow. | APPROVED |
+| D-002 | 2026-12-21 | Immediate game priority is Chapter 2, Level 1; Chapter 1's five tutorial levels follow. | APPROVED |
 | D-003 | 2026-12-21 | Chapter 2 Metropoli is planned as 100 fixed deterministic levels. | APPROVED |
-| D-004 | 2026-12-21 | Gameplay starts at 06:35; full time credit by 07:50; deadline/failure at 07:55. | APPROVED; time conversion still requires Unity testing |
+| D-004 | 2026-12-21 | Gameplay starts at 06:35; full time credit by 07:50; deadline/failure at 07:55. | APPROVED; time conversion still requires testing |
 | D-005 | 2026-12-21 | Score is 0–10; stars are based on improvement over personal best; XP is cosmetic only. | APPROVED; formulas unresolved |
 | D-006 | 2026-12-21 | Initial foundation uses normal running; no sprint, jump, shops, leaderboards, procedural maps, interiors or moving vehicles. | APPROVED |
 | D-007 | 2026-12-21/22 | Initial environment contains no traffic or pedestrian crowds; only protagonist and gatekeeper are planned people. | APPROVED |
-| D-008 | 2026-12-22 | Official visual target: colorful stylized 3D mobile-game scene, elevated close third-person camera, no visible sky, running protagonist low in frame, one book ahead. | APPROVED; original image file still needs to be stored |
+| D-008 | 2026-12-22 | Official visual target: colorful stylized 3D mobile-game scene, elevated close third-person camera, no visible sky, running protagonist low in frame, one book ahead. | APPROVED |
 | D-009 | 2026-12-22 | Protagonist is a 16-year-old boy, 1.70 m tall; red hoodie and blue backpack are the current base concept. | APPROVED |
-| D-010 | 2026-12-22 | Build school first, then courtyard/entry road, then roads/intersections/buildings. | APPROVED |
-| D-011 | 2026-12-22 | Residential apartment facade #FED8B1, three floors, two windows per floor on main facade, reduced depth. | APPROVED; remaining dimensions need source reference |
+| D-010 | 2026-12-22 | Earlier proposal to build school first, then courtyard/entry road, then roads/intersections/buildings. | SUPERSEDED as the immediate production sequence by D-016–D-023; school remains a separate special building inside Level 1 |
+| D-011 | 2026-12-22 | Residential Apartment 01 facade #FED8B1, three floors, two windows per floor on the main facade, reduced depth. | APPROVED; exact full model dimensions require reference review |
 | D-012 | 2026-12-22 | Character upgrade concepts: shoes, lighter pants/hoodies, lighter backpack and humorous underwear upgrade improve speed. | APPROVED concept; detailed balance unresolved |
-| D-013 | 2026-12-23 | GitHub repository is the canonical cross-assistant memory for all project ideas, decisions, specifications and verified progress. | APPROVED |
-| D-014 | 2026-12-23 | Canonical documentation should use clear technical English and vendor-neutral AI onboarding so different AI assistants can recover project context. | APPROVED |
-| D-015 | 2026-12-23 | Maintain a concise latest-work section and a progress history, updating them as the project advances. | APPROVED |
+| D-013 | 2026-12-23 | GitHub repository is the canonical cross-assistant memory for project ideas, decisions, specifications and verified progress. | APPROVED |
+| D-014 | 2026-12-23 | Canonical documentation uses clear technical English and vendor-neutral AI onboarding. | APPROVED |
+| D-015 | 2026-12-23 | Maintain concise latest-work state and a progress history. | APPROVED |
+| D-016 | 2026-12-25 | Blender 5.3.1 is the primary environment for creating/organizing 3D assets and manually assembling maps; Unity 6 remains the runtime/game engine for gameplay, physics, collisions, UI, scene management and Android builds. | APPROVED |
+| D-017 | 2026-12-25 | The owner will manually assemble Chapter 2, Level 1 in Blender. AI agents must not choose or build its layout, building placement, road network, spawn or school placement on the owner's behalf. | APPROVED |
+| D-018 | 2026-12-25 | Level 1 is a finite, closed rectangular area of owner-determined dimensions. Spawn and school are both inside the boundary. The area outside the boundary remains empty. | APPROVED; exact dimensions/layout intentionally undecided |
+| D-019 | 2026-12-25 | Tall buildings strategically enclose the urban maze and block sightlines. Unity must also use reliable collision geometry/barriers to prevent exiting the playable area. | APPROVED |
+| D-020 | 2026-12-25 | Initial target is at least 11 distinct urban building types. The school is a separate special building and does not count among the 11. | APPROVED |
+| D-021 | 2026-12-25 | Current initial building concept set is Apartment 01, Bakery, Bookshop, Corner Café and Apartment 02. The four new PDF concepts are approved as visual direction, not as finished production assets. Six additional distinct types are to be proposed by Claude for owner review. | APPROVED / IN PROGRESS |
+| D-022 | 2026-12-25 | Long-term aspiration is approximately 200 building types; this is not a current delivery target. | PLANNED |
+| D-023 | 2026-12-25 | Buildings should be tall; facade length may vary, including long facades, while excessive depth should generally be avoided. The Corner Café's 5 × 5 m concept is accepted. Unapproved example measurements are not fixed requirements; designers propose dimensions and the owner reviews them. | APPROVED |
+| D-024 | 2026-12-25 | Road modules should integrate the carriageway and sidewalks where practical. Designers propose a useful variety of straight segments, curves, junctions, roundabouts and dead ends; exact dimensions are proposals for owner review. | APPROVED |
+| D-025 | 2026-12-25 | Blender Asset Browser is the chosen workflow for browsing and placing reusable assets. | APPROVED; working demonstration still required |
+| D-026 | 2026-12-25 | The current simple protagonist appearance is accepted as a provisional visual starting point; final character modeling, rigging and animation remain later work. | APPROVED as provisional direction |
+| D-027 | 2026-12-25 | All connected AI assistants may perform any project task, including repository edits, when instructed by the owner. No permanent role assignments; coordinate to avoid concurrent conflicting edits. | APPROVED |
 
 ## Change procedure
 

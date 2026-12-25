@@ -1,24 +1,42 @@
 # Development Roadmap
 
-## Phase 0 — Memory and clean foundation
-- [x] Establish GitHub as canonical project memory (reconstruction underway).
-- [ ] Add original official visual reference image.
+## Phase 0 — Canonical project foundation
+- [x] Establish GitHub as canonical project memory.
+- [x] Record latest Blender-first workflow and owner-controlled Level 1 assembly.
+- [ ] Add original official visual reference image(s) to References.
 - [ ] Inspect and verify local Unity project and repository synchronization.
 
-## Phase 1 — Chapter 2, Level 1 (current priority)
-1. Verify Unity baseline and Android target configuration.
-2. Establish scale, camera, protagonist movement and running animation.
-3. Build the school.
-4. Build enclosed courtyard and single correct entry road.
-5. Build reusable roads, intersections and roundabouts.
-6. Build apartment and supporting building prefabs.
-7. Assemble deterministic Level 1 route with meaningful wrong turns/dead ends.
-8. Add required collectibles (fourth item awaits owner decision).
-9. Add gatekeeper and success/failure flow.
-10. Test timing, route readability, collection, scoring and Android performance.
+## Phase 1 — Initial reusable asset library
 
-## Phase 2 — Chapter 1
-Build five tutorial levels after Chapter 2 Level 1 is complete.
+1. [ ] Translate the four-building concept PDF into English.
+2. [ ] Propose six additional distinct urban building concepts; owner reviews them.
+3. [ ] Validate Blender 5.3.1 Asset Browser with one real reusable test asset.
+4. [ ] Finalize the practical asset-library and level-assembly .blend workflow.
+5. [ ] Model and approve at least 11 distinct urban building types as editable Blender assets.
+6. [ ] Produce the separate special school building when its design is ready.
+7. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions are proposed by designers and reviewed by the owner.
+8. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
 
-## Later
-Additional Metropoli levels, expanded upgrades/audio/presentation, and other cities only when explicitly reprioritized.
+## Phase 2 — Owner assembles Chapter 2, Level 1
+
+1. [ ] Owner creates the finite rectangular map boundary in Blender.
+2. [ ] Owner places the buildings, roads, intersections, curves and roundabouts.
+3. [ ] Owner places spawn and school inside the boundary.
+4. [ ] Owner designs the route, branches, dead ends and collectible placement.
+5. [ ] Review the completed map visually with the owner; do not alter its layout without permission.
+
+## Phase 3 — Environment completion and Unity integration
+
+1. [ ] Add secondary props: trees, lamps, fire hydrants, benches, signs, bins and other approved street furniture.
+2. [ ] Create the final protagonist model, rig and required animations.
+3. [ ] Export/import the assembled Blender map and assets into Unity.
+4. [ ] Implement/validate movement, camera, collision boundaries, collectibles, timer, scoring and success/failure flow.
+5. [ ] Test performance and controls on Android.
+
+## Phase 4 — Chapter 1
+
+Build the five tutorial levels after Chapter 2, Level 1 is complete and verified.
+
+## Later expansion
+
+Expand the road/building catalogue and develop further Metropoli levels. Approximately 200 building types is a long-term aspiration only. Additional cities and large-scale expansion remain deferred unless the owner reprioritizes them.

@@ -1,31 +1,34 @@
 # Progress Log
 
+## 2026-12-25 — Blender-first asset workflow and Level 1 ownership
+
+- **Owner decision:** Blender 5.3.1 is the primary environment for modeling and assembling the maps. Unity 6 remains the runtime/game engine for mobile gameplay and Android builds.
+- **Owner decision:** Chapter 2, Level 1 will be assembled manually by the owner in Blender. The AI agents must not construct or decide its layout.
+- **Map boundary:** finite closed rectangle, exact dimensions TBD by owner; spawn and school inside; outside area empty. Buildings provide visual enclosure/sightline blocking, with reliable Unity collision barriers also required.
+- **Buildings:** at least 11 unique urban building types; school is separate. Five current concept types are Apartment 01, Bakery, Bookshop, Corner Café and Apartment 02. Four PDF concepts approved as visual direction, not as finished models. Claude is to propose six additional distinct types. Approximately 200 building types is a long-term aspiration only.
+- **Architectural guidance:** all buildings should be tall, with varied facade lengths and generally limited depth. The 5 × 5 m Corner Café is accepted. Designers may propose dimensions; owner reviews them.
+- **Road kit:** create after the initial building set. Carriageway and sidewalks integrated where practical. Designers propose module dimensions and variety; owner approves. No provisional example measurement becomes a fixed requirement without approval.
+- **Blender workflow:** owner selected Blender Asset Browser. A reusable asset-library file and a separate Level 1 assembly file are the current proposed working arrangement; verify the workflow with one test asset before treating it as implemented.
+- **Character:** current simple appearance accepted as provisional visual direction; final model/rig/animation is later. Use a simple 1.70 m scale dummy as needed.
+- **AI collaboration:** supersedes the older single-writer policy. All connected agents can perform any task when instructed. No permanent agent roles; coordinate edits and avoid concurrent writes to the same files.
+- **Existing Claude artifacts reviewed:** five-page PDF with four new building concepts; C# Apartment 01 blockout script and its preview images. The PDF is a concept document. The C# script was not verified in the actual Unity editor; do not claim successful Unity execution.
+- **No new Blender model, FBX export, Unity prefab, playable map, or Android build was created or verified in this update.**
+
 ## 2026-12-24 — Scheduled repository and project-state review
 
-- Read the live `PROJECT_STATE.md`, this progress log, the decision register, gameplay/world/visual specifications, asset pipeline, task list, known issues and status/evidence rules.
-- Checked the live repository tree and recent commit history on `main`. The documented design decisions and implementation evidence remain consistent with the available verified project context.
-- Confirmed that `References/` still contains only `README.md`; the three owner-approved original reference-image binaries have not yet been uploaded to GitHub.
-- Checked the live daily automation record: it is enabled and uses a flexible daily morning schedule with an approximate 09:00 Europe/Rome target. The 2026-12-23 entry below records the earlier 08:00 schedule observation and is retained as historical context; it is not the current configured target.
-- No new Unity asset, playable level, compile result, play-mode result or Android build was verified. No implementation status was promoted.
-- Updated `PROJECT_STATE.md` to reflect this review. No Unity files were accessed or changed.
+- Read the live project state, progress log, decision register, gameplay/world/visual specifications, asset pipeline, task list, known issues and status/evidence rules.
+- Confirmed that the three owner-approved original reference-image binaries were not yet stored in GitHub.
+- No new Unity asset, playable level, compile result, play-mode result or Android build was verified.
+- No implementation status was promoted.
 
 ## 2026-12-23 — Three official visual references and repository authority update
 
-- **Owner decision:** ChatGPT is the only AI permitted to modify this repository. All other AI systems are read-only and may inspect/propose only.
-- **Automation request:** daily repository/project-state review in the morning around 09:00 Europe/Rome using a flexible schedule; this is not an exact-time guarantee.
-- **Reference 1 (mandatory):** defining building and art-direction reference. Warm peach/orange and cream architecture, blue windows, balconies/planters, rounded stylized geometry and polished colorful 3D cartoon rendering establish the visual language for the entire game.
-- **Reference 2 (mandatory):** gameplay/camera reference. Elevated close third-person view behind protagonist, angled downward, no sky or distant skyline, enclosed everyday street immersion. Camera is nearly correct; owner prefers a very small move closer toward the character's head.
-- **Reference 3 (optional/provisional):** main-menu layout inspiration only. Incomplete; add Skins section and explore sleeping protagonist on bed with iris-in/iris-out transition on Play. Standing back-facing pose is not the desired final concept.
-- **Files inspected:** three images supplied in this conversation. Exact binary originals have not yet been added to GitHub; do not claim they are stored there.
-- **Repository policy:** remove vendor-specific AI entry files; update README and AI collaboration policy to state ChatGPT is sole writer and all other AI assistants are read-only.
-- **Validation:** image dimensions and contents inspected; no Unity changes or tests performed.
+- Owner approved three visual references and clarified their authority: a mandatory apartment/building art-direction reference, a mandatory gameplay/camera reference and a provisional main-menu layout reference.
+- The exact original reference-image binaries were not committed; only their specifications were documented.
+- At that time, the owner requested ChatGPT to be the sole repository writer and other AI assistants to remain read-only. This historical collaboration rule is superseded by the 2026-12-25 decision D-027 allowing all connected agents to work when instructed by the owner.
+- The repository documentation foundation and vendor-neutral AI onboarding were established.
 
-## 2026-12-23 — Repository access policy, official references and daily check
+## 2026-12-23 — Repository foundation
 
-- Removed the unnecessary root-level AI entry files (AGENTS.md, AI_START_HERE.md, CLAUDE.md, GEMINI.md, GROK.md and KIMI.md).
-- Updated README.md and AI_Context policy documents: ChatGPT is the sole AI authorized to write; all other AI assistants are strictly read-only.
-- Added Documentation/VISUAL_DIRECTION.md with the binding hierarchy and interpretation of all three owner-approved images.
-- Updated PROJECT_STATE.md to record the three visual references and their exact implications.
-- Created an active daily automation, “Controllo quotidiano Mom I'm Late”, using Europe/Rome and a flexible morning schedule. The system's next scheduled run is 08:00 on 2026-12-24; flexible scheduling cannot promise an exact 09:00 execution.
-- Exact image binaries remain uncommitted; the images were inspected and their visual specifications documented, but original files must still be added unchanged.
-- No Unity files were modified; no Unity compilation, play test or Android build was performed.
+- Created the canonical documentation structure, decision register, project-state record, progress history and initial asset/content catalogues.
+- No Unity implementation or Android build was verified.
