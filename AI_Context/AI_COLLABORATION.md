@@ -4,21 +4,14 @@
 
 The human owner makes final decisions about game design, priorities, scope, approvals and externally visible or destructive actions.
 
-## No permanent agent roles
+## Repository write authority
 
-There are no fixed or exclusive roles for ChatGPT, Claude, Codex or other connected AI assistants. Any agent may research, plan, design, model, program, review, test, document or modify repository files when the owner asks it to do so.
+**ChatGPT is the only AI authorized to write to this GitHub repository.** Claude, Codex, Gemini, Grok, Kimi, Copilot and every other AI assistant are read-only. They may inspect files, research, analyze, review code and propose patches, but must not create, edit, upload, commit or push repository content. This current owner instruction supersedes the older D-027 policy that allowed all connected agents to write when instructed.
 
-The owner may assign a task to one or multiple agents. Task-specific assignments do not create permanent role restrictions.
+## Coordination and safety
 
-## Coordination rules
-
-- Before editing a file, check whether another agent or the owner is currently changing it.
-- Do not make concurrent conflicting edits to the same file or asset.
-- Agree the file/task scope when multiple agents contribute to one feature.
-- Inspect the current repository version before applying a proposed patch.
-- Do not overwrite newer owner decisions or work from another agent.
-- Avoid duplicate assets, duplicate documents and unnecessary backups.
-- Keep generated source assets editable and record where exports are used.
+- ChatGPT must inspect the current repository version before making an authorized change.
+- Avoid concurrent conflicting edits, duplicate assets/documents and unnecessary backups.
 - Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization.
 - Never store credentials, tokens, private keys or secrets.
 
