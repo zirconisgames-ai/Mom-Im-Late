@@ -9,6 +9,12 @@ This directory contains focused specifications for reusable game assets. Read on
 - [Building Materials and Textures](Buildings/BUILDING_MATERIALS_AND_TEXTURES.md) — reusable material/texture strategy and controlled visual variation.
 - [Building Geometry Budget](Buildings/BUILDING_GEOMETRY_BUDGET.md) — triangles, silhouette, detail density and render/collision mesh separation.
 
+## Roads
+- [Modular Road Asset System](Roads/ROAD_ASSET_SYSTEM.md) — reusable straight/curved roads, intersections, roundabouts, pivots and collision handoff.
+
+## Environment props
+- [Environment Prop Reuse](Environment/ENVIRONMENT_PROP_REUSE.md) — trees, lamps, benches, signs and secondary detail reuse.
+
 ## Characters
 - [Character and Skin Reuse](Characters/CHARACTER_AND_SKIN_REUSE.md) — shared skeletons, animations, clothing, voices and incremental skin costs.
 
