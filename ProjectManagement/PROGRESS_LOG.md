@@ -1,5 +1,18 @@
 # Progress Log
 
+## 2026-12-25 — Modular building system, complete-game size target and Android performance principles
+
+- **Owner clarification:** The intended size target applies to the complete planned game, not just the first installation. Preferred total download for all planned chapters and required content is below 1.0 GB. Approximately 1.1–1.2 GB may be tolerated; above approximately 1.2 GB requires a serious optimization/re-scope review. The earlier 2 GB value is a provisional outer ceiling, not the target. The owner may revise these preferences.
+- **Offline scope:** Initial game is offline. No multiplayer, networking, servers or online-only systems are to be implemented now. The game must run offline after required game content is installed.
+- **Visual/performance target:** Keep a detailed, clean, colorful stylized 3D presentation; do not make assets pixelated or unnecessarily simple just to save space. The game should be very fluid on Android. No exact FPS target or minimum device matrix has yet been approved.
+- **Key owner insight:** Many different urban buildings share the same architectural mechanisms and parts. The project should create a shared modular component library and assemble distinct building Prefabs from canonical reused parts.
+- **Shared-asset rule:** Unity must reference the same canonical Mesh, Material and Texture assets across building Prefabs and instances. A hypothetical 1 MB window mesh used 200 times remains one shared mesh asset plus per-instance data; it does not automatically become 200 MB. Transform changes such as moving, rotating or scaling do not create new geometry. A genuinely changed shape saved as a new mesh adds incremental unique mesh data. Unity does not automatically deduplicate separate, visually similar mesh imports.
+- **Architecture direction:** Use Blender Asset Browser for source components, then preserve shared asset identity during Blender-to-Unity export/import. Use Nested Prefabs and Prefab Variants where useful. Test a small library (one window and at least two building Prefabs) before mass production.
+- **Performance principles:** Consider LOD, frustum culling, measured occlusion culling, shared materials, GPU instancing/SRP Batcher-compatible setup, texture/mesh/audio compression and selective level loading. LOD/culling chiefly reduce rendering work and do not automatically reduce download size. Static batching can increase memory/duplicate geometry; measure instead of applying it indiscriminately.
+- **Measurement rule:** Track compressed device-specific download size, installed storage, runtime RAM/GPU memory and CPU/GPU frame performance separately. User's example values of 1.5–2.5 MB per building are hypotheses, not measurements.
+- **Documentation updated:** README.md, PROJECT_STATE.md, Documentation/ASSET_PIPELINE.md, Documentation/TECHNICAL_ARCHITECTURE.md and Documentation/DECISIONS.md. Official Unity and Android documentation links were added to the technical specifications.
+- **No Blender model, FBX, Unity Prefab, Unity scene, playable level or Android build was created or tested in this documentation update.** Existing UnityProject folder remains a placeholder pending inspection of the local project.
+
 ## 2026-12-25 — Blender-first asset workflow and Level 1 ownership
 
 - **Owner decision:** Blender 5.3.1 is the primary environment for modeling and assembling the maps. Unity 6 remains the runtime/game engine for mobile gameplay and Android builds.
