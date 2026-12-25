@@ -1,3 +1,12 @@
+## 2026-12-25 — Chapter 2 Level 1 Attempt 01 PDF uploaded and verified
+
+- The owner manually uploaded the original five-page PDF to `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf`.
+- Verified the file in the GitHub `main` branch: 13,563,921 bytes, five-page source document.
+- The upload commit is `3323676907786b7f0cd69c182897449fbb0df2a6` (`Add files via upload`).
+- Updated the Attempt 01 README, the central References index and PROJECT_STATE.md to link the actual filename and report the binary as uploaded and verified.
+- The PDF was not renamed, compressed, duplicated or replaced. Future attempts must remain separate, sequentially numbered files.
+- This update records a reference upload only. It does not indicate that the map was rebuilt, that Blender/Unity assets were created, or that gameplay was implemented or tested.
+
 ## 2026-12-25 — Chapter 2 Level 1 Attempt 01 reference and updated gameplay presentation rules
 
 - Recorded the owner's five-page C2_L01_immagini.pdf as the planned versioned first-attempt reference under References/Gameplay/Chapter_2_Level_1/. The binary is not yet in GitHub; an optimized 375 KB review copy has been prepared separately.
