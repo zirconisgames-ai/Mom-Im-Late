@@ -1,3 +1,9 @@
+## 2026-12-25 — Repository write-authority correction and Claude output evidence
+
+- Owner reaffirmed that ChatGPT is the only AI authorized to write to this repository. All other assistants are read-only and may only inspect, analyze and propose changes. This supersedes D-027 and the earlier all-agents-write policy; the decision register and AI collaboration guidance were corrected accordingly.
+- Reviewed a Claude Sonnet 5.6 Blender script excerpt during a model/power comparison. The excerpt available in the conversation was incomplete; no `.blend` or `.png` output was independently available. Reported execution and 14 checks were not verified and are not counted as implementation or testing progress.
+- No Unity project, Blender asset, FBX, prefab, playable level or Android build was created or tested in this review.
+
 # Progress Log
 
 ## 2026-12-25 — Documentation reorganized into focused specialist files
