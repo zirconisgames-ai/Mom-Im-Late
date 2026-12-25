@@ -108,7 +108,8 @@ The owner accepts the current simple character appearance as a provisional visua
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
 | At least 11 urban building concepts | IN_PROGRESS / PLANNED | Five existing concepts; six additional concepts requested from Claude. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
-| Chapter 2 Level 1 visual reference | DOCUMENTED — BINARY PENDING | Five-page Attempt 01 is attached in the conversation; GitHub records its assessment and rules, but the PDF/JPG binary is not yet committed. |\n| Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
+| Chapter 2 Level 1 visual reference | DOCUMENTED — BINARY PENDING | Five-page Attempt 01 is attached in the conversation; GitHub records its assessment and rules, but the PDF/JPG binary is not yet committed. |
+| Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
 | Apartment 01 C# blockout | SUPPLIED / NOT TESTED IN UNITY | Script provided in conversation; actual editor test not yet verified. |
 | Final protagonist model and animations | PLANNED | Provisional appearance accepted; production model not yet available. |
 | Android build / playable level | NOT VERIFIED | No reproducible compile, play-mode or device test result recorded. |
