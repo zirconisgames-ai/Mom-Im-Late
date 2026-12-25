@@ -20,7 +20,7 @@ This is the central map of project documentation. Keep each specification focuse
 
 ## Production workflows
 - [Asset Pipeline Index](ASSET_PIPELINE.md) — entry point for asset production.
-- [Asset Library Index](Assets/README.md) — Buildings, Roads, Environment props, Characters and Audio. — building, character and audio asset specifications.
+- [Asset Library Index](Assets/README.md) — Buildings, Roads, Environment props, Characters and Audio.
 - [Blender Workflow](BLENDER_WORKFLOW.md) — authoring and Asset Browser workflow.
 - [Unity Documentation Index](Unity/README.md) — Unity project, import pipeline and Android player configuration.
 - [Technical Documentation Index](Technical/README.md) — Android size, compression, rendering, memory, offline and delivery.
