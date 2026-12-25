@@ -58,7 +58,7 @@ The approved apartment/building reference establishes the mandatory visual famil
 
 - PROJECT_STATE.md — current status and latest effective work.
 - Documentation/ — focused topic-specific specifications; begin at Documentation/README.md.
-  - Assets/ — Buildings, Characters and Audio.
+  - Assets/ — Buildings, Roads, Environment props, Characters and Audio.
   - Unity/ — Unity baseline, Blender-to-Unity import and Android player settings.
   - Technical/ — Android size/compression/profiling, Rendering, Memory, Delivery and Offline.
 - References/ — owner-approved visual references.
