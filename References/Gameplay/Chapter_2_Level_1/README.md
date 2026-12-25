@@ -2,15 +2,13 @@
 
 ## Attempt 01 — Foto di prova del gameplay, 1° tentativo
 
-**File:** 01_Foto_di_prova_del_gameplay_1_tentativo.pdf  
-**Original upload name:** C2_L01_immagini.pdf  
-**Received:** 2026-12-25  
+**File:** [C2_L01_immagini.pdf](./C2_L01_immagini.pdf)  
+**Uploaded to GitHub:** 2026-12-25  
 **Pages:** 5  
-**Status:** REFERENCE DOCUMENTED — BINARY UPLOAD PENDING
+**File size:** 13,563,921 bytes  
+**Status:** UPLOADED AND VERIFIED
 
-The original PDF is still attached to the ChatGPT conversation. A smaller review copy has been prepared, but neither the original nor the review-copy binary is currently present in this GitHub directory.
-
-This is the first visual test set currently representing Chapter 2, Level 1. It is a baseline to improve, not a final approved presentation.
+The original five-page PDF is committed in this directory under its original filename. It is the first visual test set currently representing Chapter 2, Level 1. It is a baseline to improve, not a final approved presentation.
 
 ### Page guide
 
