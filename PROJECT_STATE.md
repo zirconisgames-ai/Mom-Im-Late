@@ -22,6 +22,21 @@
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
 - All connected AI assistants may perform any project task, including repository edits, when instructed by the owner. There are no permanent fixed agent roles. Agents must coordinate to avoid conflicting edits and duplicated work.
 
+## Latest storage, modular-asset and performance decisions — 2026-12-25
+
+- The owner's current preferred target is for the **complete planned game** (all planned chapters, buildings, characters/skins, audio and other required content combined) to require ideally less than **1.0 GB of download**.
+- Approximately **1.1–1.2 GB** may be tolerable if the content justifies it. Above approximately **1.2 GB** should trigger a serious optimization/re-scope review and a clear report to the owner.
+- The earlier **2 GB** figure remains a provisional outer ceiling, not the target. The owner explicitly described these size expectations as current thoughts that may be revised.
+- The size target applies to the entire planned game, not only the initial installation. Splitting chapters into later downloads changes when data is downloaded, not the total bytes required to obtain every planned chapter.
+- The first release is offline. Do not implement multiplayer, networking or online-only services now. A future online mode is outside the present scope.
+- Visual target: detailed, clean, colorful stylized 3D; not pixelated or unnecessarily simplified. AAA/GTA 6-level visual complexity is not required.
+- Performance target: very fluid on Android. No fixed FPS target or minimum device matrix has been approved yet; define and test these on representative devices.
+- Adopt a modular building architecture: create a shared catalogue of windows, doors, balconies, railings, cornices, roofs, awnings, shopfronts, signs, materials and other recurring parts. Compose many distinct building Prefabs by referencing the same canonical Mesh, Material and Texture assets.
+- A 1 MB example window reused by 200 buildings is still one shared mesh asset plus per-instance/reference data, not automatically 200 MB. Moving/rotating/scaling an instance does not create a new mesh. A genuinely different shape that is saved as a new mesh adds incremental mesh data. Similar appearance alone does not cause automatic deduplication; shared asset references must be preserved through Blender export and Unity import.
+- The actual Blender-to-Unity shared-reference workflow is not yet validated. Test a small component kit and at least two building Prefabs before mass production.
+- Distinguish download size, installed storage, runtime RAM/GPU memory and rendering performance. LOD and culling primarily reduce rendering work and do not automatically reduce package size; additional LOD meshes can increase stored content.
+- Candidate optimizations include shared assets/materials, Android texture compression, mesh/audio compression, suitable LODs, frustum culling, tested occlusion culling, GPU instancing/SRP Batcher-compatible material organization and loading only the active level into runtime memory. Profile before enabling or standardizing them; some options can increase memory or CPU cost.
+
 ## Previously approved game design
 
 - The game is a 3D urban maze played from an elevated third-person camera. It is not an endless runner.
@@ -31,7 +46,7 @@
 - Score is 0–10; stars are based on improvement over personal best; XP is cosmetic only. Exact formulas remain unresolved.
 - Initial world has no traffic or pedestrian crowds; only the protagonist and school gatekeeper are planned people.
 - Protagonist is a 16-year-old boy, 1.70 m tall, with red hoodie and blue backpack as the approved base concept.
-- Collectibles currently include student card, daily book and transport card; the fourth required item remains undecided.
+- Collectibles currently include student card, daily book and transport card; the fourth required item remains undecided. The owner has asked not to make collectible objects a current asset-budget priority while their role is being reconsidered.
 
 ## Recent work reviewed — 2026-12-24/25
 
@@ -64,18 +79,23 @@ The owner accepts the current simple character appearance as a provisional visua
 | Apartment 01 C# blockout | SUPPLIED / NOT TESTED IN UNITY | Script provided in conversation; actual editor test not yet verified. |
 | Final protagonist model and animations | PLANNED | Provisional appearance accepted; production model not yet available. |
 | Android build / playable level | NOT VERIFIED | No reproducible compile, play-mode or device test result recorded. |
+| Modular building-component library | PLANNED | Design principle documented; no production component set verified. |
+| Android full-game size baseline | NOT MEASURED | No representative Android build/Play delivery report recorded. |
+| Android performance baseline | NOT MEASURED | No Profiler/device FPS, CPU/GPU or RAM measurements recorded. |
 
 ## Immediate production sequence
 
 1. Obtain six additional building concepts and translate the four-building PDF into English.
 2. Validate a simple Blender 5.3.1 Asset Browser workflow with one real test asset.
-3. Create and approve the first 11 urban building models as actual editable Blender files and suitable Unity exports.
-4. Design and produce the modular road kit with integrated sidewalks where practical.
-5. Owner manually assembles the entire Chapter 2, Level 1 map in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
-6. Add secondary environment props.
-7. Produce the final protagonist model, rig and required animations.
-8. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
-9. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
+3. Build a small modular component proof (for example one window, balcony and cornice) and verify that two or more building Prefabs share the same imported Mesh/Material/Texture references.
+4. Measure the first component kit and representative building in the Unity Android build; record download contribution, installed storage and runtime memory separately.
+5. Create and approve the first 11 urban building models as actual editable Blender files and suitable Unity exports.
+6. Design and produce the modular road kit with integrated sidewalks where practical.
+7. Owner manually assembles the entire Chapter 2, Level 1 map in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
+8. Add secondary environment props.
+9. Produce the final protagonist model, rig and required animations.
+10. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
+11. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
 
 ## Working constraints
 
