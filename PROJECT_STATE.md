@@ -22,6 +22,18 @@
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
 - **Repository write authority:** ChatGPT is the only AI authorized to modify this repository. Claude, Codex, Gemini, Grok, Kimi, Copilot and all other assistants are read-only: they may inspect, analyze and propose changes, but must not write, commit or push repository changes. This owner instruction supersedes the older D-027 policy.
 
+## New Chapter 2 Level 1 visual reference and gameplay refinements — 2026-12-25
+
+- Recorded the owner-uploaded five-page file as the planned **[C2_L01 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md)**. The source PDF is attached in the conversation; its binary is not yet uploaded to GitHub.
+- Page 2 shows the full city from an elevated isometric angle; page 3 shows the top-down plan with home/start, school, proposed item positions, route alternatives A/B/C and dead ends. The overall labyrinth structure and route topology are accepted as the current baseline. Improve the existing model; do not replace the maze or redesign its route network without explicit owner approval.
+- Page 1 shows exit from home, approach toward the roundabout and school gate; page 4 shows the school/courtyard; page 5 shows the street canyon.
+- The first attempt is not accepted as final visual quality. The protagonist looks too small relative to the buildings; building and road detail are insufficient; road markings and signage need substantial improvement.
+- Latest camera behavior: preserve the default elevated height and downward angle, but lock both vertical parameters. The player rotates the camera horizontally through finger swipes. Character turns must not auto-rotate or recenter the camera. The camera may track player position while keeping its viewing direction independent from character steering.
+- All future gameplay reference images must be landscape/horizontal, preferably 16:9; portrait gameplay views are not acceptable.
+- HUD: joystick bottom-left; minimap above the joystick; compact but legible current time top-left; objective list beneath it, hollow circles for uncollected items and filled circles for collected items; yellow school-bell/deadline time top-right; pause symbol farther right.
+- Future gameplay reference sets must be stored as sequentially numbered separate files. Never overwrite Attempt 01 when creating Attempt 02 or later.
+- These decisions are recorded in D-035–D-039 and the relevant gameplay, level-design and visual specifications.
+
 ## Latest storage, modular-asset and performance decisions — 2026-12-25
 
 - The owner's current preferred target is for the **complete planned game** (all planned chapters, buildings, characters/skins, audio and other required content combined) to require ideally less than **1.0 GB of download**.
@@ -96,7 +108,7 @@ The owner accepts the current simple character appearance as a provisional visua
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
 | At least 11 urban building concepts | IN_PROGRESS / PLANNED | Five existing concepts; six additional concepts requested from Claude. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
-| Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
+| Chapter 2 Level 1 visual reference | DOCUMENTED — BINARY PENDING | Five-page Attempt 01 is attached in the conversation; GitHub records its assessment and rules, but the PDF/JPG binary is not yet committed. |\n| Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
 | Apartment 01 C# blockout | SUPPLIED / NOT TESTED IN UNITY | Script provided in conversation; actual editor test not yet verified. |
 | Final protagonist model and animations | PLANNED | Provisional appearance accepted; production model not yet available. |
 | Android build / playable level | NOT VERIFIED | No reproducible compile, play-mode or device test result recorded. |

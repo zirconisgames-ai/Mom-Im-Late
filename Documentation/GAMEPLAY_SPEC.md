@@ -26,7 +26,7 @@ The currently identified items are:
 3. Public transport pass/card.
 4. Fourth item: **UNRESOLVED**.
 
-The owner has not finalized the fourth collectible. Do not silently choose one. The visual target screenshot shows one book collectible in front of the protagonist; it does not mean every required collectible is already visually finalized.
+The owner has not finalized the fourth collectible. Do not silently choose one.
 
 ## Movement and controls — initial foundation
 
@@ -34,8 +34,40 @@ The owner has not finalized the fourth collectible. Do not silently choose one. 
 - No sprint in the first foundation.
 - No jumping in the first foundation.
 - The protagonist should visibly run, not walk.
-- Exact input mapping, acceleration, speed, turning response and collision tolerances remain to be tested and specified.
-- Mobile input design must be finalized during the playable prototype.
+- Player movement direction is controlled independently from the camera viewing direction.
+- The movement joystick is positioned at the bottom-left of the landscape display.
+- Exact acceleration, speed, turning response and collision tolerances remain to be tested.
+
+## Camera control — latest owner direction
+
+- The default camera starts from the elevated, downward-angled third-person composition shown in the gameplay references.
+- The default camera height/elevation and downward tilt are fixed. The player cannot raise or lower the camera or change its vertical angle.
+- Horizontal camera rotation is controlled manually by the player through a finger swipe on an unobstructed screen area.
+- When the character turns left or right, the camera must **not automatically rotate to follow that turn**. The player chooses when and how to rotate the viewing direction by swiping.
+- The camera may continue tracking the player's world position so the character remains framed, but its horizontal viewing direction must remain independent from character steering unless the player changes it with a swipe.
+- Do not implement automatic recentering or auto-yaw as a response to character turns.
+- Swipe sensitivity, rotation limits and exact gesture zones remain implementation parameters to be tested; do not change the fixed camera height or tilt.
+
+## Display orientation
+
+- Gameplay is designed exclusively for a phone held horizontally (landscape).
+- All gameplay screenshots, mockups and reference renders must be landscape, preferably 16:9.
+- Portrait/vertical gameplay framing is not an acceptable target.
+
+## HUD layout — latest owner direction
+
+The future landscape gameplay screen must include:
+
+- **Bottom-left:** movement joystick.
+- **Above the joystick:** a compact, readable minimap.
+- **Top-left:** the current in-game time, small but clearly legible.
+- **Directly below the current time:** the required-object list. Each uncollected object has an empty circle; each collected object has a filled circle.
+- **Top-right:** school-bell/deadline time in yellow, compact but legible.
+- **Farther right on the top edge:** a visible pause symbol/button that lets the player suspend the game and continue later.
+
+Keep the HUD compact so it does not cover the road, protagonist or important intersections. Maintain clear spacing between the top-left time/objectives and the lower-left minimap/joystick. Do not add unapproved counters, coins, health bars, score widgets or extra action buttons.
+
+This is the latest requested HUD and supersedes earlier reference-image notes that prohibited a minimap. Exact visual styling, pixel sizes, safe-area margins and interaction behavior must be validated on Android.
 
 ## Route design
 

@@ -4,9 +4,19 @@
 
 Metropoli is planned as 100 fixed, authored and deterministic levels. Every player sees the same map and object placement for a given level.
 
-## Level 1 ownership
+## Level 1 ownership and current visual baseline
 
-The owner will build Chapter 2, Level 1 manually in Blender 5.3.1. AI agents may create assets, improve tools and review the completed map, but must not invent or assemble the first level layout.
+The owner will build Chapter 2, Level 1 manually in Blender 5.3.1. AI agents may create assets, improve tools and review the completed map, but must not independently choose or assemble the owner's final Blender layout.
+
+The five-page reference **[C2_L01 Gameplay Reference — Attempt 01](../References/Gameplay/Chapter_2_Level_1/README.md)** is the current visual baseline for the first level.
+
+- Page 2 presents the overall city from an elevated isometric view.
+- Page 3 presents the complete top-down maze plan, including the home/start, school, proposed collectible positions, three route alternatives (A/B/C) and marked dead ends.
+- The owner considers the overall maze structure and route topology successful and wants the existing model improved, not replaced with a newly invented labyrinth.
+- Preserve the current street topology, route structure, relative placement of start/school/important route elements, dead-end logic and overall map composition when preparing improved visual references.
+- Do not add or remove streets, rearrange the route network or redesign the labyrinth unless the owner explicitly requests it.
+- This approval concerns the current structural baseline. It does not mean that every building, road surface, sign, character proportion, camera behavior or HUD presentation in Attempt 01 is approved as final quality.
+- The page annotations for route lengths, dead-end count and approximate map dimensions are information present in the reference image; they are not independently validated Blender/Unity measurements.
 
 ## Level boundary
 

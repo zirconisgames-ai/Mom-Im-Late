@@ -40,6 +40,12 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 | D-033 | 2026-12-25 | Organize project documentation into focused, single-purpose files with short index documents; split large mixed-topic documents rather than continually expanding them. | APPROVED |
 | D-034 | 2026-12-25 | ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository. All other AI assistants are read-only and may inspect, analyze and propose changes, but must not modify or commit repository content. | CURRENT OWNER INSTRUCTION; supersedes D-027 |
 
+| D-035 | 2026-12-25 | Gameplay camera starts at the approved elevated height and downward angle, both vertically locked. Player manually rotates the camera horizontally by swiping; character turns must not automatically rotate or recenter the camera. Camera may track player position while keeping viewing direction independent from movement direction. | APPROVED |
+| D-036 | 2026-12-25 | Gameplay is landscape/horizontal only; the phone is held horizontally. All future gameplay mockups and screenshots must be landscape, preferably 16:9, never portrait. | APPROVED |
+| D-037 | 2026-12-25 | HUD layout: movement joystick bottom-left; minimap above it; compact readable timer top-left; objective list directly below with hollow/filled circles for uncollected/collected items; yellow school-bell/deadline time top-right; pause symbol farther right. | APPROVED; exact styling and dimensions to be tested |
+| D-038 | 2026-12-25 | The maze topology and overall composition in C2_L01 Gameplay Reference Attempt 01 are accepted as the current baseline. Improve the existing model's visual quality without redesigning the road network or route logic unless the owner explicitly requests it. | APPROVED; concept geometry is not yet a tested Blender/Unity level |
+| D-039 | 2026-12-25 | Store gameplay-reference attempts as sequentially numbered, separate files. Keep Attempt 01 unchanged as the record of the first test; later approved attempts receive new filenames and never overwrite earlier ones. | APPROVED |
+
 ## Change procedure
 
 When a decision changes:

@@ -1,3 +1,17 @@
+## 2026-12-25 — Chapter 2 Level 1 Attempt 01 reference and updated gameplay presentation rules
+
+- Recorded the owner's five-page C2_L01_immagini.pdf as the planned versioned first-attempt reference under References/Gameplay/Chapter_2_Level_1/. The binary is not yet in GitHub; an optimized 375 KB review copy has been prepared separately.
+- Preserved the five-page sequence: house exit/roundabout/school gate gameplay views; full isometric city view; top-down maze plan; school courtyard; elevated street-canyon view.
+- Owner assessment: overall maze structure and route topology are good and should be preserved. Future iteration should improve the existing model rather than redesigning the labyrinth.
+- Identified visual weaknesses for the next concept: protagonist appears too small relative to buildings; buildings lack variety and quality; road surface, lane markings, pedestrian crossings and road signage need more coherent detail.
+- Updated the camera rule: default elevated height and downward tilt remain fixed; horizontal camera rotation is controlled manually by finger swipe; character turns do not automatically rotate/recenter the camera. Camera may track player position but viewing direction stays independent from character steering.
+- Confirmed landscape/horizontal gameplay only, preferably 16:9. Portrait gameplay renders are no longer acceptable.
+- Recorded the new HUD layout: joystick bottom-left; minimap above joystick; compact readable time top-left; objective list below with hollow/filled state circles; yellow bell/deadline time top-right; pause button farther right.
+- Established sequential reference versioning: Attempt 01 remains preserved; future attempts are added as new numbered files.
+- Updated README, project state, gameplay spec, level-design standard, visual direction/guidelines, decision register and reference index.
+- Repository reference PDF was optimized for storage while retaining all five pages; the page images were downsampled to 96 dpi. The original conversation upload remains unchanged in the chat. The repository copy is a visual review reference, not a high-resolution source asset.
+- No Blender scene, production building model, road kit, Unity scene/prefab, playable level or Android build was created or tested by this documentation/reference update.
+
 ## 2026-12-25 — Repository write-authority correction and Claude output evidence
 
 - Owner reaffirmed that ChatGPT is the only AI authorized to write to this repository. All other assistants are read-only and may only inspect, analyze and propose changes. This supersedes D-027 and the earlier all-agents-write policy; the decision register and AI collaboration guidance were corrected accordingly.

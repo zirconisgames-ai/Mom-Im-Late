@@ -23,9 +23,9 @@ Documentation is split by responsibility. Start at [Documentation/README.md](Doc
 
 The human owner has final authority over game design, priorities, scope and repository changes.
 
-There are **no permanent AI role restrictions**. ChatGPT, Claude, Codex and other connected assistants may research, design, model, code, review and modify project files when the owner asks them to work on the project.
+**Current repository write authority (D-034, 2026-12-25): ChatGPT is the only AI authorized to modify repository content.** Claude, Codex, Gemini, Grok, Kimi, Copilot and other assistants are read-only for this repository: they may inspect, analyze, review, write proposals and generate deliverables outside the repository when asked, but they must not edit repository files or commit/push changes. A newer explicit owner decision is required to change this rule.
 
-Agents must coordinate before editing shared files. Avoid simultaneous conflicting changes, duplicate work and overwriting newer work. Technical access does not replace the owner's task instructions. Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization. Never store credentials or secrets.
+Agents must coordinate before editing shared files. Avoid simultaneous conflicting changes, duplicate work and overwriting newer work. Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization. Never store credentials or secrets.
 
 ## How to use this repository
 
@@ -52,7 +52,7 @@ Mom, I'm Late!!! is a 3D mobile game about navigating a structured urban maze to
 
 ## Official visual direction
 
-The approved apartment/building reference establishes the mandatory visual family: warm peach/orange and cream architecture, blue windows, dark railings, balconies/planters, rounded stylized geometry and colorful 3D cartoon rendering. The approved gameplay reference establishes the elevated third-person camera language. See Documentation/VISUAL_DIRECTION.md. The four additional building concepts in the five-page PDF supplied on 2026-12-24 are approved as the initial visual direction, not yet as completed Blender models or Unity prefabs.
+The approved apartment/building reference establishes the mandatory visual family: warm peach/orange and cream architecture, blue windows, dark railings, balconies/planters, rounded stylized geometry and colorful 3D cartoon rendering. The approved gameplay reference establishes the elevated third-person camera language. See Documentation/VISUAL_DIRECTION.md. The [Chapter 2 Level 1 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md) records the current five-page first attempt; its maze topology is accepted as the baseline, while camera behavior, landscape framing, character scale, buildings, roads, signage and HUD require improvement. The reference metadata is documented here, but the original PDF/JPG binaries are not yet stored in this repository. The four additional building concepts in the five-page PDF supplied on 2026-12-24 are approved as the initial visual direction, not yet as completed Blender models or Unity prefabs.
 
 ## Repository map
 
