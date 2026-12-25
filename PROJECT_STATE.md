@@ -24,7 +24,7 @@
 
 ## New Chapter 2 Level 1 visual reference and gameplay refinements — 2026-12-25
 
-- Recorded the owner-uploaded five-page file as the planned **[C2_L01 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md)**. The source PDF is attached in the conversation; its binary is not yet uploaded to GitHub.
+- Recorded the owner-uploaded five-page file as **[C2_L01 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md)**. The original PDF is now uploaded and verified in GitHub at [C2_L01_immagini.pdf](References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf) (13,563,921 bytes; five pages).
 - Page 2 shows the full city from an elevated isometric angle; page 3 shows the top-down plan with home/start, school, proposed item positions, route alternatives A/B/C and dead ends. The overall labyrinth structure and route topology are accepted as the current baseline. Improve the existing model; do not replace the maze or redesign its route network without explicit owner approval.
 - Page 1 shows exit from home, approach toward the roundabout and school gate; page 4 shows the school/courtyard; page 5 shows the street canyon.
 - The first attempt is not accepted as final visual quality. The protagonist looks too small relative to the buildings; building and road detail are insufficient; road markings and signage need substantial improvement.
@@ -108,7 +108,7 @@ The owner accepts the current simple character appearance as a provisional visua
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
 | At least 11 urban building concepts | IN_PROGRESS / PLANNED | Five existing concepts; six additional concepts requested from Claude. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
-| Chapter 2 Level 1 visual reference | DOCUMENTED — BINARY PENDING | Five-page Attempt 01 is attached in the conversation; GitHub records its assessment and rules, but the PDF/JPG binary is not yet committed. |
+| Chapter 2 Level 1 visual reference | UPLOADED AND VERIFIED | Five-page Attempt 01 PDF is committed at `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` (13,563,921 bytes); metadata and assessment are in the adjacent README. |
 | Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
 | Apartment 01 C# blockout | SUPPLIED / NOT TESTED IN UNITY | Script provided in conversation; actual editor test not yet verified. |
 | Final protagonist model and animations | PLANNED | Provisional appearance accepted; production model not yet available. |
