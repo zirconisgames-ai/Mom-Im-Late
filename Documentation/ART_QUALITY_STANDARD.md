@@ -109,6 +109,6 @@ A script is not a model. A render is not an editable source model. A Blender mod
 ## 9. Agent and owner boundaries
 
 - The owner controls approvals and manually assembles Chapter 2, Level 1. AI agents must not choose or place the level's buildings, streets, school, spawn or route layout.
-- ChatGPT is the only AI authorized to write to the canonical GitHub repository. Claude and other assistants are read-only: they may inspect, research, design, generate proposed local deliverables, review and suggest patches, but must not edit, upload, commit or push repository content.
+- Claude, Codex and ChatGPT are all authorized contributors to the canonical GitHub repository when assigned by the owner. Claude may perform both repository/documentation coordination and implementation work. Coordinate one active writer per task/file set; never overwrite newer work. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
 - Claude's immediate assignment is to help establish and demonstrate this quality standard with one Apartment 01 prototype—not to generate six more low-detail building blocks or assemble the level.
 - Do not create redundant backups or duplicate copies. Keep prototype outputs in a clearly separate review location until approved.
