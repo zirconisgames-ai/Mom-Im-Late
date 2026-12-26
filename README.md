@@ -2,7 +2,7 @@
 
 > Canonical project memory and development record for approved design, open ideas, decisions, references and verified implementation progress.
 
-**Current production priority:** Build and validate the first Blender asset-library workflow, reach at least 11 urban building types, create a modular road kit, then let the owner manually assemble Chapter 2 — Metropoli, Level 1.
+**Current production priority:** Produce and review one detailed Apartment 01 quality prototype against [ART_QUALITY_STANDARD.md](Documentation/ART_QUALITY_STANDARD.md). Do not mass-produce building types until this quality gate passes.
 
 ## Current content-size and quality target
 
@@ -23,7 +23,7 @@ Documentation is split by responsibility. Start at [Documentation/README.md](Doc
 
 The human owner has final authority over game design, priorities, scope and repository changes.
 
-**Current repository write authority (D-034, 2026-12-25): ChatGPT is the only AI authorized to modify repository content.** Claude, Codex, Gemini, Grok, Kimi, Copilot and other assistants are read-only for this repository: they may inspect, analyze, review, write proposals and generate deliverables outside the repository when asked, but they must not edit repository files or commit/push changes. A newer explicit owner decision is required to change this rule.
+**Current repository write authority (D-041, 2026-12-26): Claude, Codex and ChatGPT are all authorized to modify repository content and implement assigned work.** Assign one active writer per task/file set and coordinate changes to avoid conflicts. Destructive history operations and substantial destructive changes still require explicit owner approval.
 
 Agents must coordinate before editing shared files. Avoid simultaneous conflicting changes, duplicate work and overwriting newer work. Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization. Never store credentials or secrets.
 
@@ -35,6 +35,7 @@ Agents must coordinate before editing shared files. Avoid simultaneous conflicti
 4. Confirm which agent or person is currently editing a shared file before making conflicting changes.
 5. Distinguish proposals, approved designs, created files and tested implementation.
 6. If access or a test is unavailable, state the limitation.
+7. Read AI_Context/AGENT_ROLES.md and AI_Context/AI_COLLABORATION.md for the current contributor permissions.
 
 ## Game summary
 
@@ -46,13 +47,13 @@ Mom, I'm Late!!! is a 3D mobile game about navigating a structured urban maze to
 - **Unity 6 (6000.6.5f1, URP)** remains the runtime/game engine for gameplay, physics, collisions, UI, scene management and Android builds.
 - The assembled Blender map is exported/imported into Unity; Blender does not replace the mobile runtime engine.
 - The owner will manually build Chapter 2, Level 1 in Blender. AI agents must not decide or assemble that first map on the owner's behalf.
-- The initial asset target is at least 11 distinct urban building types. The school is a separate special building and does not count among the 11.
+- The initial asset target is at least 11 distinct urban building types. The school is a separate special building and does not count among the 11. First prove quality with one Apartment 01 prototype before mass production.
 - A modular road kit follows the building set. Road dimensions are proposed by the asset designer and reviewed by the owner; provisional examples are not fixed specifications.
 - The Blender Asset Browser is the chosen asset-library workflow.
 
 ## Official visual direction
 
-The approved apartment/building reference establishes the mandatory visual family: warm peach/orange and cream architecture, blue windows, dark railings, balconies/planters, rounded stylized geometry and colorful 3D cartoon rendering. The approved gameplay reference establishes the elevated third-person camera language. See Documentation/VISUAL_DIRECTION.md. The [Chapter 2 Level 1 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md) records the current five-page first attempt; its maze topology is accepted as the baseline, while camera behavior, landscape framing, character scale, buildings, roads, signage and HUD require improvement. The reference metadata is documented here, but the original PDF/JPG binaries are not yet stored in this repository. The four additional building concepts in the five-page PDF supplied on 2026-12-24 are approved as the initial visual direction, not yet as completed Blender models or Unity prefabs.
+The approved apartment/building reference establishes the mandatory visual family: warm peach/orange and cream architecture, blue windows, dark railings, balconies/planters, rounded stylized geometry and colorful 3D cartoon rendering. The approved gameplay visual direction and camera rules are documented in Documentation/VISUAL_DIRECTION.md and the gameplay/level specifications. A large five-page Attempt 01 PDF was removed from GitHub on 2026-12-26 at the owner's request because it was not usefully viewable. Previously approved maze-topology decisions remain documented in the specifications; the deleted PDF is not a current repository asset. The four additional building concepts in the five-page PDF supplied on 2026-12-24 are approved as the initial visual direction, not yet as completed Blender models or Unity prefabs.
 
 ## Repository map
 
