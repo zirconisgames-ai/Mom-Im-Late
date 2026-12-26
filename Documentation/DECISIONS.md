@@ -46,6 +46,8 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 | D-038 | 2026-12-25 | The maze topology and overall composition in C2_L01 Gameplay Reference Attempt 01 are accepted as the current baseline. Improve the existing model's visual quality without redesigning the road network or route logic unless the owner explicitly requests it. | APPROVED; concept geometry is not yet a tested Blender/Unity level |
 | D-039 | 2026-12-25 | Store gameplay-reference attempts as sequentially numbered, separate files. Keep Attempt 01 unchanged as the record of the first test; later approved attempts receive new filenames and never overwrite earlier ones. | APPROVED |
 
+| D-040 | 2026-12-26 | Raise the production art-quality bar: detailed, polished stylized 3D assets built with genuine modeling, considered materials/shading and appropriate lighting/rendering; reject primitive box buildings and placeholder-like character models as production assets. Establish a representative Apartment 01 prototype as a quality gate before mass-producing buildings. Apply advanced rendering techniques selectively and validate the actual Blender-to-Unity URP result and Android cost. | APPROVED DIRECTION; quality prototype and technical pipeline still need to be produced and tested |
+
 ## Change procedure
 
 When a decision changes:
