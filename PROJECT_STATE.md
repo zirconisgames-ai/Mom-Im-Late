@@ -104,7 +104,7 @@ The owner accepts the current simple character appearance as a provisional visua
 | Apartment 01 visual reference | APPROVED | Owner-approved project reference; original image binary still needs to be stored in References. |
 | Four additional building concepts | APPROVED AS CONCEPTS | Five-page PDF supplied in conversation; no .blend/.fbx/prefab confirmed. |
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
-| At least 11 urban building concepts | IN_PROGRESS / PLANNED | Five existing concepts; six additional concepts requested from Claude. |
+| At least 11 urban building concepts | PLANNED AFTER QUALITY GATE | Five initial concepts are recorded; any additional typologies and mass production follow owner approval of the Apartment 01 quality prototype. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
 | Chapter 2 Level 1 visual reference | REMOVED FROM GITHUB | The 13.6 MB Attempt 01 PDF and its folder README were deleted on 2026-12-26 at the owner's request because the file was not viewable/useful in GitHub. Previously approved maze decisions remain documented in the specifications. |
 | Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
