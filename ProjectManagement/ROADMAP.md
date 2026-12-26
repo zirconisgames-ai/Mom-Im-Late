@@ -6,13 +6,13 @@
 - [ ] Add original official visual reference image(s) to References.
 - [ ] Inspect and verify local Unity project and repository synchronization.
 
-## Phase 1 — Initial reusable asset library
+## Phase 1 — Prove production asset quality
 
-1. [ ] Translate the four-building concept PDF into English.
-2. [ ] Propose six additional distinct urban building concepts; owner reviews them.
+1. [ ] Produce one detailed Apartment 01 prototype to the acceptance criteria in `Documentation/ART_QUALITY_STANDARD.md`.
+2. [ ] Review the editable .blend source, multi-angle renders, architectural geometry, materials and measured technical data; owner approval is required.
 3. [ ] Validate Blender 5.3.1 Asset Browser with one real reusable test asset.
 4. [ ] Finalize the practical asset-library and level-assembly .blend workflow.
-5. [ ] Model and approve at least 11 distinct urban building types as editable Blender assets.
+5. [ ] Only after the quality gate passes, model and approve at least 11 distinct urban building types as editable Blender assets.
 6. [ ] Produce the separate special school building when its design is ready.
 7. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions are proposed by designers and reviewed by the owner.
 8. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
