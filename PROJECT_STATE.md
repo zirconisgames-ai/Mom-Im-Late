@@ -1,7 +1,7 @@
 # Project State — Mom, I'm Late!!!
 
 **Last updated:** 2026-12-26  
-**Current production priority:** Build and validate the first Blender asset-library workflow, reach at least 11 urban building types, create a modular road kit, then let the owner assemble Chapter 2 — Metropoli, Level 1 manually in Blender.  
+**Current production priority:** Establish and pass the detailed stylized-3D asset quality gate with one Apartment 01 prototype; validate the Blender Asset Browser and Blender-to-Unity workflow; then continue the distinct building catalogue and modular road kit before the owner assembles Chapter 2 — Metropoli, Level 1 manually in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
 
@@ -149,3 +149,15 @@ The owner accepts the current simple character appearance as a provisional visua
 - Repository history contains commit `98d73dc1c6b4442f006c36175c61430c32e8bf5a` titled `Add Attempt 01 gameplay photo: C2_L01_camera_di_gioco.jpg (owner request)`. The expected path `References/Gameplay/Chapter_2_Level_1/C2_L01_camera_di_gioco.jpg` could not be fetched (404), so the image is **not** counted here as a verified stored reference. Its actual repository path/content remains unresolved.
 - No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review.
 - The current single-writer rule (ChatGPT only) and D-034 remain consistent across the decision register and AI collaboration documents.
+
+
+## Art-quality direction update — 2026-12-26
+
+- The owner reviewed the second Claude visual attempt and the three graphics-technique tutorial videos. The attempt improved road markings, signs, labels and some facade accessories, but did not meet the required modeling quality for buildings or protagonist. Flat box-like facades and line-like windows are explicitly rejected as production-quality assets.
+- The target remains the approved colorful, polished stylized 3D cartoon direction—not photorealism and not minimalist low-poly. The required improvement is in actual geometry, architectural depth, component craftsmanship, materials, shading, lighting and rendering quality.
+- New canonical acceptance specification: [Documentation/ART_QUALITY_STANDARD.md](Documentation/ART_QUALITY_STANDARD.md). D-040 records this direction.
+- Production sequence is changed: first create and review one detailed Apartment 01 quality prototype; do not mass-produce more building types or proceed to broad asset production until this quality gate passes. Keep the approved facade color (#FED8B1), three floors, two main-facade windows per floor, reduced depth and established design reference.
+- The final protagonist must eventually be a fully designed 3D character with proper anatomy, clothing volume/details, hair/face, backpack and shoes. The 1.70 m dummy remains a temporary scale reference only.
+- The three tutorial videos are technique references, not a requirement to copy every effect. Apply suitable modeling, shading, PBR, lighting and optimization techniques selectively. Displacement, subsurface scattering, volumetrics and costly real-time effects require a demonstrated visual benefit and Android profiling before adoption.
+- Claude's immediate task is now a single Apartment 01 quality prototype and a concrete, evidence-based production workflow. Claude remains read-only with respect to the GitHub repository. The owner retains all Chapter 2 Level 1 layout decisions and assembly.
+- No new production model, Blender execution, Unity import or Android performance test is claimed by this documentation update.
