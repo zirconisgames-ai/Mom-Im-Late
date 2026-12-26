@@ -98,3 +98,8 @@ The main-menu storyboard is only a provisional separate direction. It does not d
 ## Asset provenance and versioning
 
 Store exact owner-provided references and clearly label their purpose and approval status. Keep every gameplay-reference attempt as a separate sequentially numbered file. Never overwrite an earlier attempt: Attempt 01 remains the record of the first test, Attempt 02 is added as a new file, and so on. A newer attempt may become the latest visual baseline only after the owner reviews it.
+
+
+## Updated production quality bar — 2026-12-26
+
+The owner explicitly requires a substantial quality improvement over the second Claude visual attempt. The target remains the approved colorful stylized 3D cartoon art direction, but buildings and the final protagonist must be detailed, deliberately modeled assets—not primitive blocks with flat color and line-like windows. Real architectural depth, convincing components, carefully authored materials, coherent lighting and polished shading are required. Road markings, traffic signs, shop names and HUD details are useful but do not compensate for weak building or character models. Use the dedicated [Art Quality Standard](ART_QUALITY_STANDARD.md) as the production acceptance specification. Do not interpret “higher quality” as photorealism or indiscriminately add expensive effects from tutorials; preserve the approved style and validate the actual Unity URP / Android result.
