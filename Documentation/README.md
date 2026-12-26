@@ -19,6 +19,7 @@ This is the central map of project documentation. Keep each specification focuse
 - [Visual Guidelines](VISUAL_GUIDELINES.md) — practical visual consistency rules.
 
 ## Production workflows
+- [Art Quality Standard](ART_QUALITY_STANDARD.md) — measurable modeling, material, rendering and quality-gate requirements for detailed stylized 3D assets.
 - [Asset Pipeline Index](ASSET_PIPELINE.md) — entry point for asset production.
 - [Asset Library Index](Assets/README.md) — Buildings, Roads, Environment props, Characters and Audio.
 - [Blender Workflow](BLENDER_WORKFLOW.md) — authoring and Asset Browser workflow.
