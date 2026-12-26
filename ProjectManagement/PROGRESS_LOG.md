@@ -95,3 +95,12 @@
 
 - Created the canonical documentation structure, decision register, project-state record, progress history and initial asset/content catalogues.
 - No Unity implementation or Android build was verified.
+
+## 2026-12-26 — Remove oversized unreadable gameplay PDF and reconcile repository indexes
+
+- Deleted `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` (13,563,921 bytes) at the owner's explicit request because it was not usefully viewable in GitHub.
+- Deleted the PDF-only `References/Gameplay/Chapter_2_Level_1/README.md` and removed the Attempt 01 section from `References/README.md`. The now-empty `References/Gameplay/Chapter_2_Level_1/` directory is no longer expected to exist in GitHub.
+- Updated `PROJECT_STATE.md` to mark the PDF as removed, preserve previously approved maze-topology decisions in text specifications, correct the current art-quality production sequence, and remove stale claims that the PDF remains stored or that ChatGPT is the sole writer.
+- Updated `ProjectManagement/TASKS.md` and `ProjectManagement/ROADMAP.md`: Apartment 01 quality prototype and owner review now precede mass production of the building catalogue.
+- Updated `ProjectManagement/KNOWN_ISSUES.md` and root `README.md` to reflect the current reference status, production priority and D-041 contributor permissions.
+- Repository tree and key documentation were reviewed. No Unity scenes, scripts, Blender assets, prefabs or gameplay implementation were modified. No Unity/Blender build or runtime test was performed.
