@@ -3,6 +3,7 @@
 This file is the short entry point for asset production. Detailed rules live in focused specialist documents.
 
 ## Main indexes
+- [Art Quality Standard](ART_QUALITY_STANDARD.md) — required asset quality, modeling and visual validation gates.
 - [All asset documentation](Assets/README.md)
 - [Building assets](Assets/Buildings/MODULAR_BUILDING_SYSTEM.md)
 - [Unity Prefabs and shared asset identity](Assets/Buildings/PREFABS_AND_SHARED_REFERENCES.md)
