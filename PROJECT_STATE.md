@@ -14,7 +14,7 @@
 - Tall, strategically placed buildings form the visible maze boundary and block distant sightlines. Unity must also provide reliable collision geometry/barriers so the player cannot leave the playable area through gaps or exploits.
 - The initial urban asset target is **at least 11 distinct building types**. The school is a separate special building and does not count toward the 11.
 - Five building concepts currently form the starting set: Apartment 01, Bakery, Bookshop, Corner Café and Apartment 02. The four concepts in the PDF supplied on 2026-12-24 are approved as visual direction. They are not yet confirmed as actual Blender source models, FBX exports or Unity prefabs.
-- The first Claude task is to propose six additional visually distinct building types and present them for owner review. Long-term expansion toward approximately 200 building types is an aspiration, not a current production requirement.
+- Immediate asset task: produce and review one detailed Apartment 01 quality prototype under `Documentation/ART_QUALITY_STANDARD.md`. Only after the owner accepts this quality gate should production resume on the remaining distinct building catalogue. Long-term expansion toward approximately 200 building types is an aspiration, not a current production requirement.
 - Buildings should be tall, may have short or very long facades, and should generally avoid excessive depth. Do not treat unapproved example dimensions as fixed rules. The 5 × 5 m Corner Café is accepted.
 - The road kit follows the initial building set. Road designers may propose sensible measurements and modular types; the owner will review the results. Road surface and sidewalks should be integrated in the modules where practical.
 - The owner selected Blender Asset Browser as the asset-library workflow.
@@ -22,17 +22,15 @@
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
 - **AI contributor permissions (updated 2026-12-26):** Claude, Codex and ChatGPT are all authorized to modify the canonical repository and perform implementation work when assigned. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. Assign one active writer per task/file set and coordinate to avoid conflicts. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
 
-## New Chapter 2 Level 1 visual reference and gameplay refinements — 2026-12-25
+## Chapter 2 Level 1 gameplay decisions — 2026-12-25
 
-- Recorded the owner-uploaded five-page file as **[C2_L01 Gameplay Reference — Attempt 01](References/Gameplay/Chapter_2_Level_1/README.md)**. The original PDF is now uploaded and verified in GitHub at [C2_L01_immagini.pdf](References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf) (13,563,921 bytes; five pages).
-- Page 2 shows the full city from an elevated isometric angle; page 3 shows the top-down plan with home/start, school, proposed item positions, route alternatives A/B/C and dead ends. The overall labyrinth structure and route topology are accepted as the current baseline. Improve the existing model; do not replace the maze or redesign its route network without explicit owner approval.
-- Page 1 shows exit from home, approach toward the roundabout and school gate; page 4 shows the school/courtyard; page 5 shows the street canyon.
-- The first attempt is not accepted as final visual quality. The protagonist looks too small relative to the buildings; building and road detail are insufficient; road markings and signage need substantial improvement.
+- The owner previously reviewed a five-page gameplay reference and approved its broad maze organization and route topology as a design baseline. The original PDF and its associated reference-folder notes were subsequently removed from GitHub at the owner's request on 2026-12-26 because the 13.6 MB PDF was not useful/viewable in the repository. Do not treat that removed PDF as an available project artifact or rely on it as the current visual-quality reference.
+- Preserve the owner-approved maze organization and route logic already captured in the current level/gameplay specifications unless the owner explicitly changes them. The removal of the PDF does not itself revoke those recorded design decisions.
+- The first visual attempt was not accepted as final visual quality: the protagonist looked too small relative to buildings, and building/road detail needed substantial improvement.
 - Latest camera behavior: preserve the default elevated height and downward angle, but lock both vertical parameters. The player rotates the camera horizontally through finger swipes. Character turns must not auto-rotate or recenter the camera. The camera may track player position while keeping its viewing direction independent from character steering.
 - All future gameplay reference images must be landscape/horizontal, preferably 16:9; portrait gameplay views are not acceptable.
 - HUD: joystick bottom-left; minimap above the joystick; compact but legible current time top-left; objective list beneath it, hollow circles for uncollected items and filled circles for collected items; yellow school-bell/deadline time top-right; pause symbol farther right.
-- Future gameplay reference sets must be stored as sequentially numbered separate files. Never overwrite Attempt 01 when creating Attempt 02 or later.
-- These decisions are recorded in D-035–D-039 and the relevant gameplay, level-design and visual specifications.
+- Future reference material should be added only when it is useful, viewable and approved by the owner; do not retain large opaque files that cannot be inspected in the repository.
 
 ## Latest storage, modular-asset and performance decisions — 2026-12-25
 
@@ -108,7 +106,7 @@ The owner accepts the current simple character appearance as a provisional visua
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
 | At least 11 urban building concepts | IN_PROGRESS / PLANNED | Five existing concepts; six additional concepts requested from Claude. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
-| Chapter 2 Level 1 visual reference | UPLOADED AND VERIFIED | Five-page Attempt 01 PDF is committed at `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` (13,563,921 bytes); metadata and assessment are in the adjacent README. |
+| Chapter 2 Level 1 visual reference | REMOVED FROM GITHUB | The 13.6 MB Attempt 01 PDF and its folder README were deleted on 2026-12-26 at the owner's request because the file was not viewable/useful in GitHub. Previously approved maze decisions remain documented in the specifications. |
 | Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
 | Apartment 01 C# blockout | SUPPLIED / NOT TESTED IN UNITY | Script provided in conversation; actual editor test not yet verified. |
 | Final protagonist model and animations | PLANNED | Provisional appearance accepted; production model not yet available. |
@@ -119,17 +117,15 @@ The owner accepts the current simple character appearance as a provisional visua
 
 ## Immediate production sequence
 
-1. Obtain six additional building concepts and translate the four-building PDF into English.
-2. Validate a simple Blender 5.3.1 Asset Browser workflow with one real test asset.
-3. Build a small modular component proof (for example one window, balcony and cornice) and verify that two or more building Prefabs share the same imported Mesh/Material/Texture references.
-4. Measure the first component kit and representative building in the Unity Android build; record download contribution, installed storage and runtime memory separately.
-5. Create and approve the first 11 urban building models as actual editable Blender files and suitable Unity exports.
-6. Design and produce the modular road kit with integrated sidewalks where practical.
-7. Owner manually assembles the entire Chapter 2, Level 1 map in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
-8. Add secondary environment props.
-9. Produce the final protagonist model, rig and required animations.
-10. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
-11. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
+1. Produce one detailed Apartment 01 prototype that meets `Documentation/ART_QUALITY_STANDARD.md`, with editable Blender source and verifiable multi-angle renders.
+2. Review and approve or reject the prototype against the quality gate. Do not mass-produce building types before approval.
+3. Validate a Blender 5.3.1 Asset Browser workflow with one real test asset and prove shared Mesh/Material/Texture references across at least two building Prefabs.
+4. Resume the distinct building catalogue and modular road kit using the approved modeling/material workflow.
+5. Measure representative assets in Unity Android builds; record download contribution, installed storage, runtime memory and performance separately.
+6. Owner manually assembles Chapter 2, Level 1 in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
+7. Add secondary environment props and produce the final protagonist model, rig and required animations.
+8. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
+9. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
 
 ## Working constraints
 
@@ -145,10 +141,10 @@ The owner accepts the current simple character appearance as a provisional visua
 ## Repository verification — 2026-12-26
 
 - Re-read the current project state, progress history, decision register, AI collaboration policy, agent roles, status/evidence rules, documentation index and asset-pipeline index from the GitHub default branch.
-- Independently fetched the canonical five-page file at `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` from the current branch. The file is present and retrievable; the prior upload record remains valid. A later cleanup commit titled `Remove corrupted upload (binary transfer not supported); will be re-uploaded manually` does not make this canonical path unavailable.
+- The owner subsequently requested removal of `C2_L01_immagini.pdf` because it was a large file that could not be viewed usefully in GitHub. It and its dedicated folder README were deleted in commits `63306e7` and `dc4501f`; the PDF must no longer be described as present or verified.
 - Repository history contains commit `98d73dc1c6b4442f006c36175c61430c32e8bf5a` titled `Add Attempt 01 gameplay photo: C2_L01_camera_di_gioco.jpg (owner request)`. The expected path `References/Gameplay/Chapter_2_Level_1/C2_L01_camera_di_gioco.jpg` could not be fetched (404), so the image is **not** counted here as a verified stored reference. Its actual repository path/content remains unresolved.
 - No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review.
-- The current single-writer rule (ChatGPT only) and D-034 remain consistent across the decision register and AI collaboration documents.
+- AI write permissions were expanded by D-041: Claude, Codex and ChatGPT are authorized contributors, with one active writer per task/file set.
 
 
 ## Art-quality direction update — 2026-12-26
@@ -161,3 +157,11 @@ The owner accepts the current simple character appearance as a provisional visua
 - The three tutorial videos are technique references, not a requirement to copy every effect. Apply suitable modeling, shading, PBR, lighting and optimization techniques selectively. Displacement, subsurface scattering, volumetrics and costly real-time effects require a demonstrated visual benefit and Android profiling before adoption.
 - Claude's immediate task is now a single Apartment 01 quality prototype and a concrete, evidence-based production workflow. Claude is authorized to modify GitHub and perform implementation work when assigned, alongside Codex and ChatGPT. The owner retains all Chapter 2 Level 1 layout decisions and assembly.
 - No new production model, Blender execution, Unity import or Android performance test is claimed by this documentation update.
+
+
+## Repository cleanup — 2026-12-26
+
+- Removed `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` (13,563,921 bytes) at the owner's request because it was not usefully viewable in GitHub. Removed its now-obsolete folder README and the dedicated Attempt 01 section from `References/README.md`.
+- The approved maze-topology and gameplay decisions derived from the owner's earlier review remain recorded in the gameplay/level specifications; deleting the PDF does not delete those decisions.
+- The folder `References/Gameplay/Chapter_2_Level_1/` is expected to disappear automatically because it no longer contains tracked files.
+- This was a documentation/reference cleanup only. No Unity project, Blender asset or gameplay implementation was modified.
