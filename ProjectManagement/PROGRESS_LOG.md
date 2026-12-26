@@ -1,3 +1,12 @@
+## 2026-12-26 — Repository verification and reference-file reconciliation
+
+- Re-read the current project state, decision register, progress history, collaboration policy, agent roles, evidence rules, documentation index and asset-pipeline index from GitHub.
+- Fetched `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` successfully from the current default branch. The five-page canonical PDF remains present despite a later cleanup commit whose message refers to removing a corrupted upload; that cleanup did not make this canonical path unavailable.
+- Reconciled the earlier same-day progress entry that said the PDF binary was not yet in GitHub: that statement described the earlier point in time and was superseded by the later upload entry/commit `3323676907786b7f0cd69c182897449fbb0df2a6`.
+- Repository history contains commit `98d73dc1c6b4442f006c36175c61430c32e8bf5a` titled `Add Attempt 01 gameplay photo: C2_L01_camera_di_gioco.jpg (owner request)`, but the expected path `References/Gameplay/Chapter_2_Level_1/C2_L01_camera_di_gioco.jpg` returned 404. The photo's actual path and contents were not verified and are not counted as stored.
+- No Blender/Unity implementation, compilation, playable-level test, Android build or device-performance test was verified.
+- Confirmed D-034 and the collaboration documents consistently reserve repository write access to ChatGPT alone.
+
 ## 2026-12-25 — Chapter 2 Level 1 Attempt 01 PDF uploaded and verified
 
 - The owner manually uploaded the original five-page PDF to `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf`.
@@ -9,7 +18,7 @@
 
 ## 2026-12-25 — Chapter 2 Level 1 Attempt 01 reference and updated gameplay presentation rules
 
-- Recorded the owner's five-page C2_L01_immagini.pdf as the planned versioned first-attempt reference under References/Gameplay/Chapter_2_Level_1/. The binary is not yet in GitHub; an optimized 375 KB review copy has been prepared separately.
+- At the time this entry was first written, the five-page PDF binary had not yet been uploaded. This status was superseded later on 2026-12-25 by the separate upload recorded in the entry above (commit `3323676907786b7f0cd69c182897449fbb0df2a6`); the canonical PDF is retrievable from the current branch as rechecked on 2026-12-26.
 - Preserved the five-page sequence: house exit/roundabout/school gate gameplay views; full isometric city view; top-down maze plan; school courtyard; elevated street-canyon view.
 - Owner assessment: overall maze structure and route topology are good and should be preserved. Future iteration should improve the existing model rather than redesigning the labyrinth.
 - Identified visual weaknesses for the next concept: protagonist appears too small relative to buildings; buildings lack variety and quality; road surface, lane markings, pedestrian crossings and road signage need more coherent detail.
