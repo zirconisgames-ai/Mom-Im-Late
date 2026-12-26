@@ -20,7 +20,7 @@
 - The owner selected Blender Asset Browser as the asset-library workflow.
 - Current preferred workflow proposal: a reusable Blender asset-library file and a separate Blender file for the owner's Level 1 assembly. Validate the actual Asset Browser linking/placement workflow before treating the exact file layout as implemented.
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
-- **Repository write authority:** ChatGPT is the only AI authorized to modify this repository. Claude, Codex, Gemini, Grok, Kimi, Copilot and all other assistants are read-only: they may inspect, analyze and propose changes, but must not write, commit or push repository changes. This owner instruction supersedes the older D-027 policy.
+- **AI contributor permissions (updated 2026-12-26):** Claude, Codex and ChatGPT are all authorized to modify the canonical repository and perform implementation work when assigned. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. Assign one active writer per task/file set and coordinate to avoid conflicts. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
 
 ## New Chapter 2 Level 1 visual reference and gameplay refinements — 2026-12-25
 
@@ -159,5 +159,5 @@ The owner accepts the current simple character appearance as a provisional visua
 - Production sequence is changed: first create and review one detailed Apartment 01 quality prototype; do not mass-produce more building types or proceed to broad asset production until this quality gate passes. Keep the approved facade color (#FED8B1), three floors, two main-facade windows per floor, reduced depth and established design reference.
 - The final protagonist must eventually be a fully designed 3D character with proper anatomy, clothing volume/details, hair/face, backpack and shoes. The 1.70 m dummy remains a temporary scale reference only.
 - The three tutorial videos are technique references, not a requirement to copy every effect. Apply suitable modeling, shading, PBR, lighting and optimization techniques selectively. Displacement, subsurface scattering, volumetrics and costly real-time effects require a demonstrated visual benefit and Android profiling before adoption.
-- Claude's immediate task is now a single Apartment 01 quality prototype and a concrete, evidence-based production workflow. Claude remains read-only with respect to the GitHub repository. The owner retains all Chapter 2 Level 1 layout decisions and assembly.
+- Claude's immediate task is now a single Apartment 01 quality prototype and a concrete, evidence-based production workflow. Claude is authorized to modify GitHub and perform implementation work when assigned, alongside Codex and ChatGPT. The owner retains all Chapter 2 Level 1 layout decisions and assembly.
 - No new production model, Blender execution, Unity import or Android performance test is claimed by this documentation update.
