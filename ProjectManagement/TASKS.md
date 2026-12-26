@@ -2,11 +2,11 @@
 
 ## Highest priority — reusable asset foundation
 
-- [ ] Translate the existing four-building concept PDF into English.
-- [ ] Propose six additional visually distinct building typologies; owner approval required.
+- [ ] Produce one detailed Apartment 01 quality prototype that meets `Documentation/ART_QUALITY_STANDARD.md`.
+- [ ] Review its editable .blend source, multi-angle renders, geometry, materials and evidence; owner approval is required.
 - [ ] Demonstrate a working Blender 5.3.1 Asset Browser workflow with one real test asset.
 - [ ] Confirm reusable asset-library and separate level-assembly .blend workflow.
-- [ ] Produce and review at least 11 editable urban building models; school is separate.
+- [ ] After the quality gate passes, produce and review at least 11 editable urban building models; school is separate.
 - [ ] Design a modular road kit with integrated sidewalks where practical; designer proposes dimensions for owner review.
 
 ## After initial asset approval
