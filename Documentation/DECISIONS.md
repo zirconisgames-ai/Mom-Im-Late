@@ -48,6 +48,8 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 
 | D-040 | 2026-12-26 | Raise the production art-quality bar: detailed, polished stylized 3D assets built with genuine modeling, considered materials/shading and appropriate lighting/rendering; reject primitive box buildings and placeholder-like character models as production assets. Establish a representative Apartment 01 prototype as a quality gate before mass-producing buildings. Apply advanced rendering techniques selectively and validate the actual Blender-to-Unity URP result and Android cost. | APPROVED DIRECTION; quality prototype and technical pipeline still need to be produced and tested |
 
+| D-041 | 2026-12-26 | Authorize Claude, Codex and ChatGPT as full project contributors. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. All may edit the canonical repository and commit/push assigned work. Coordinate one active writer per task/file set; destructive history operations and substantial destructive changes still require explicit owner approval. | APPROVED; supersedes D-034 and the exclusive-write restriction in D-040 |
+
 ## Change procedure
 
 When a decision changes:
