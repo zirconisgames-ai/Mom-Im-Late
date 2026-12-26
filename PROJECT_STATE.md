@@ -1,6 +1,6 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2026-12-25  
+**Last updated:** 2026-12-26  
 **Current production priority:** Build and validate the first Blender asset-library workflow, reach at least 11 urban building types, create a modular road kit, then let the owner assemble Chapter 2 — Metropoli, Level 1 manually in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
@@ -140,3 +140,12 @@ The owner accepts the current simple character appearance as a provisional visua
 - Prefer free, reliable, simple tooling.
 - Avoid redundant backups and duplicate copies.
 - Never claim compilation, rendering, import, runtime behavior or device validation without performing the corresponding test.
+
+
+## Repository verification — 2026-12-26
+
+- Re-read the current project state, progress history, decision register, AI collaboration policy, agent roles, status/evidence rules, documentation index and asset-pipeline index from the GitHub default branch.
+- Independently fetched the canonical five-page file at `References/Gameplay/Chapter_2_Level_1/C2_L01_immagini.pdf` from the current branch. The file is present and retrievable; the prior upload record remains valid. A later cleanup commit titled `Remove corrupted upload (binary transfer not supported); will be re-uploaded manually` does not make this canonical path unavailable.
+- Repository history contains commit `98d73dc1c6b4442f006c36175c61430c32e8bf5a` titled `Add Attempt 01 gameplay photo: C2_L01_camera_di_gioco.jpg (owner request)`. The expected path `References/Gameplay/Chapter_2_Level_1/C2_L01_camera_di_gioco.jpg` could not be fetched (404), so the image is **not** counted here as a verified stored reference. Its actual repository path/content remains unresolved.
+- No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review.
+- The current single-writer rule (ChatGPT only) and D-034 remain consistent across the decision register and AI collaboration documents.
