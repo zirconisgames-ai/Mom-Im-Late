@@ -3,7 +3,8 @@
 ## Highest priority — reusable asset foundation
 
 - [x] Receive Claude's preliminary Apartment 01 `.blend` candidate and five renders (2026-12-27; receipt only, not technical validation or production approval).
-- [ ] Validate and refine the candidate until it meets `Documentation/ART_QUALITY_STANDARD.md` and the separate Apartment 01 specification. Verify Blender 5.3.1 opening, pack/resolve texture dependencies, measure geometry, confirm facade dimensions and resolve the ground-floor shopfront discrepancy. Owner approval is required.
+- [ ] Refine Claude's selected `A01 three quarter` candidate: remove the red fabric entrance awning, keep the accepted ground-floor openings, and correct/harmonize first- and second-floor windows. Preserve all other approved design features unless a genuine specification conflict is found.
+- [ ] Verify the candidate opens in Blender 5.3.1, pack/resolve texture dependencies, measure the actual geometry and compare it with Claude's proposed dimensions. Owner approval is required before production acceptance.
 - [ ] Demonstrate a working Blender 5.3.1 Asset Browser workflow with one real test asset.
 - [ ] Confirm reusable asset-library and separate level-assembly .blend workflow.
 - [ ] After the quality gate passes, produce and review at least 11 editable urban building models; school is separate.
