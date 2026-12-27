@@ -1,7 +1,7 @@
 # Project State — Mom, I'm Late!!!
 
 **Last updated:** 2026-12-27  
-**Current production priority:** Establish and pass the detailed stylized-3D asset quality gate with one Apartment 01 prototype; validate the Blender Asset Browser and Blender-to-Unity workflow; then continue the distinct building catalogue and modular road kit before the owner assembles Chapter 2 — Metropoli, Level 1 manually in Blender.  
+**Current production priority:** Validate and refine Claude's received Apartment 01 candidate until it passes the detailed stylized-3D quality gate; verify the Blender Asset Browser and Blender-to-Unity workflow; then continue the distinct building catalogue and modular road kit before the owner assembles Chapter 2 — Metropoli, Level 1 manually in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
 
