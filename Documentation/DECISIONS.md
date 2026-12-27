@@ -50,6 +50,9 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 
 | D-041 | 2026-12-26 | Authorize Claude, Codex and ChatGPT as full project contributors. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. All may edit the canonical repository and commit/push assigned work. Coordinate one active writer per task/file set; destructive history operations and substantial destructive changes still require explicit owner approval. | SUPERSEDED by D-042 on 2026-12-27 |
 
+| D-042 | 2026-12-27 | ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository. Claude, Codex and all other AI assistants are strictly read-only: they may inspect, analyze and propose changes, but must not edit repository files, upload content or create commits. | APPROVED; supersedes D-041 and restores the exclusive-write rule from D-034 |
+| D-043 | 2026-12-27 | The owner approves the ChatGPT-generated image `Strada mediterranea colorata.webp` as the primary city-level streetscape/art-direction reference. Its five building identities (peach apartment, bakery, bookshop, terracotta corner café, lavender apartment), detailed stylized 3D quality, sidewalks/curbs/asphalt, dark street lamps, greenery and low black ornamental pedestrian railing guide the initial urban asset families. The image is a visual/street composition reference, not an exact level plan or fixed building-placement blueprint; maze gameplay topology and owner-controlled Level 1 assembly remain in force. | APPROVED; original image binary is currently attached in conversation and is not yet committed to GitHub |
+
 ## Change procedure
 
 When a decision changes:
@@ -59,4 +62,4 @@ When a decision changes:
 4. Explain the effect on existing implementation and content.
 
 
-| D-042 | 2026-12-27 | ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository. Claude, Codex and all other AI assistants are strictly read-only: they may inspect, analyze and propose changes, but must not edit repository files, upload content or create commits. | APPROVED; supersedes D-041 and restores the exclusive-write rule from D-034 |
+
