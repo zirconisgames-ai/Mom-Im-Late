@@ -3,7 +3,7 @@
 ## Phase 0 — Canonical project foundation
 - [x] Establish GitHub as canonical project memory.
 - [x] Record latest Blender-first workflow and owner-controlled Level 1 assembly.
-- [ ] Add original official visual reference image(s) to References.
+- [ ] Add the original `Strada mediterranea colorata.webp` streetscape image binary to References when it can be committed unchanged; its approved visual specification is already documented.
 - [ ] Inspect and verify local Unity project and repository synchronization.
 
 ## Phase 1 — Prove production asset quality
@@ -16,7 +16,7 @@
 6. [ ] Produce the separate special school building when its design is ready.
 7. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions are proposed by designers and reviewed by the owner.
 8. [ ] Model the low black ornamental pedestrian railing from Streetscape Reference 01 as a reusable environment asset; dimensions remain subject to owner review.
-8. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
+9. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
 
 ## Phase 2 — Owner assembles Chapter 2, Level 1
 
