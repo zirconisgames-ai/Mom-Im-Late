@@ -48,7 +48,7 @@ This file records explicit owner-approved decisions. A proposal is not an approv
 
 | D-040 | 2026-12-26 | Raise the production art-quality bar: detailed, polished stylized 3D assets built with genuine modeling, considered materials/shading and appropriate lighting/rendering; reject primitive box buildings and placeholder-like character models as production assets. Establish a representative Apartment 01 prototype as a quality gate before mass-producing buildings. Apply advanced rendering techniques selectively and validate the actual Blender-to-Unity URP result and Android cost. | APPROVED DIRECTION; quality prototype and technical pipeline still need to be produced and tested |
 
-| D-041 | 2026-12-26 | Authorize Claude, Codex and ChatGPT as full project contributors. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. All may edit the canonical repository and commit/push assigned work. Coordinate one active writer per task/file set; destructive history operations and substantial destructive changes still require explicit owner approval. | APPROVED; supersedes D-034 and the exclusive-write restriction in D-040 |
+| D-041 | 2026-12-26 | Authorize Claude, Codex and ChatGPT as full project contributors. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. All may edit the canonical repository and commit/push assigned work. Coordinate one active writer per task/file set; destructive history operations and substantial destructive changes still require explicit owner approval. | SUPERSEDED by D-042 on 2026-12-27 |
 
 ## Change procedure
 
@@ -57,3 +57,6 @@ When a decision changes:
 2. Update the canonical domain specification.
 3. Update open questions and roadmap/tasks as needed.
 4. Explain the effect on existing implementation and content.
+
+
+| D-042 | 2026-12-27 | ChatGPT is the only AI authorized to write to the Mom, I'm Late!!! GitHub repository. Claude, Codex and all other AI assistants are strictly read-only: they may inspect, analyze and propose changes, but must not edit repository files, upload content or create commits. | APPROVED; supersedes D-041 and restores the exclusive-write rule from D-034 |
