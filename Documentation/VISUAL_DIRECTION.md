@@ -2,20 +2,35 @@
 
 ## Authority order
 
-1. **Building/art-style reference:** definitive architectural language and overall 3D cartoon rendering target.
-2. **Gameplay screenshot reference:** starting camera composition, perspective and gameplay-art baseline, updated by the latest manual camera-control and landscape rules below.
-3. **C2_L01 Attempt 01 reference:** current maze-layout/topology baseline for Chapter 2, Level 1. The map structure is accepted as a basis to improve, not as a final visual-quality target.
-4. **Main-menu storyboard:** separate provisional menu inspiration; it does not define gameplay camera or map layout.
+1. **Urban Streetscape Reference 01 — Mediterranean Colorful Street:** primary city-level reference for the appearance and coherence of streets, initial building families, sidewalks, road edges, greenery, street lamps and low black ornamental railing.
+2. **Apartment 01 building reference:** specific architectural and dimensional reference for `MIL_Building_Residential_Apartment_01`; its exact constraints remain binding.
+3. **Gameplay screenshot reference:** elevated third-person gameplay composition, camera and HUD rules.
+4. **Chapter 2 Level 1 textual design baseline:** previously approved maze structure and route logic remain in project specifications. The original five-page Attempt 01 PDF was removed from GitHub on 2026-12-26 and is not a current repository asset.
+5. **Main-menu storyboard:** separate provisional menu inspiration; it does not define gameplay camera or map layout.
 
-Owner-supplied originals and versioned attempts are stored under the References directory. Do not replace source references with internet images or generated substitutes.
+See [References/README.md](../References/README.md) for the reference index. The approved streetscape image binary is currently supplied as a conversation attachment but has not yet been committed to GitHub. Do not replace it with an internet image or regenerated substitute.
 
-## Reference 1 — Defining building and overall art style (MANDATORY)
+## Reference 1 — Urban Streetscape Reference 01 (MANDATORY; OWNER-APPROVED 2026-12-27)
+
+**Source record:** [Urban Streetscape Reference 01](../References/URBAN_STREETSCAPE_REFERENCE_01.md), supplied as `Strada mediterranea colorata.webp`.
+
+This image is the primary art-direction reference for the city streetscape. It shows five distinct but coherent building identities: peach residential apartment, ochre bakery with red/cream striped awning, deep green/teal bookshop, terracotta corner café with awning, and lavender residential apartment. The street treatment includes paved sidewalks, curb transitions, asphalt, traditional dark street lamps, planted greenery and a low black ornamental metal pedestrian railing.
+
+The owner explicitly approved the image as the visual target for the game. Its role is to define the appearance, quality and coherence of the city and its reusable asset families—not to dictate exact world dimensions or a complete level plan.
+
+**Binding rule:** use this image as the city-wide visual guide. Do not copy the displayed straight row as the complete map. Chapter 2 Level 1 remains a navigable maze with connected roads, branches, intersections, curves/roundabouts and dead ends. Preserve the existing gameplay/layout constraints and owner control of placement.
+
+The low black metal railing near the left street lamp is an approved reusable asset concept. Build it as a low pedestrian/streetscape railing, not a tall security fence. Exact dimensions and placement require review.
+
+The presentation image shows sky and a lower street-level camera; this does not change the separate elevated gameplay camera rule or the no-visible-sky gameplay framing.
+
+## Reference 2 — Defining Apartment 01 architecture and supporting art style (MANDATORY)
 
 The approved building reference depicts a stylized 3D cartoon urban building with warm peach/orange facade; cream/off-white rounded architectural trim; blue window frames and glazing; small balconies with dark railings, flower boxes and greenery; a red-orange shop awning; street-level planters; flat roof with a low parapet and small rooftop utility details. Rendering is bright, polished and colorful, with clean geometry, rounded forms, soft light and saturated but controlled colors.
 
 **Binding rule:** this building defines the visual language of the entire game. Streets, sidewalks, school, protagonist, other buildings, vegetation, street furniture, collectibles, lighting, materials and UI art must feel coherent with this stylized world. Avoid photorealism, gritty realism, low-poly minimalism or unrelated cartoon styles. Other buildings should vary architecturally; do not duplicate this exact building everywhere.
 
-## Reference 2 — Gameplay composition and default camera (MANDATORY)
+## Reference 3 — Gameplay composition and default camera (MANDATORY)
 
 The original gameplay screenshot defines an elevated third-person view behind the protagonist, angled downward to show roads and upcoming navigation. The character is toward the lower part of the frame; nearby buildings and sidewalks form the street corridor. No visible sky or horizon.
 
@@ -27,22 +42,13 @@ The latest owner camera-control decision modifies how this camera behaves:
 - Character steering must not automatically rotate the camera. The camera's horizontal direction changes only when the player deliberately swipes.
 - The camera can track the protagonist's position to maintain framing, but the camera's viewing direction must remain independent from the character's turn direction.
 
-## Reference 3 — Chapter 2 Level 1 layout and first visual attempt
+## Reference 4 — Chapter 2 Level 1 maze and gameplay decisions (TEXTUAL BASELINE)
 
-**Source:** [Foto di prova del gameplay — 1° tentativo](../References/Gameplay/Chapter_2_Level_1/README.md).
+The owner previously reviewed a five-page Attempt 01 reference and approved its broad maze organization and route logic. The original PDF and its PDF-only README were removed from GitHub on 2026-12-26 at the owner's request because the file was large and not usefully viewable. Do not link to, depend on or claim that PDF is available.
 
-This five-page file records the current first visual attempt:
-- **Page 1:** three gameplay views labelled “Uscita di casa”, “Verso la rotonda” and “Cancello della scuola”.
-- **Page 2:** the full city/maze in elevated isometric view.
-- **Page 3:** a top-down plan showing “CASA (partenza)”, “SCUOLA”, object locations, three colored route alternatives A/B/C and 18 marked dead ends; the drawing also prints route lengths and an approximate city size.
-- **Page 4:** the school building and enclosed courtyard/approach.
-- **Page 5:** a closer elevated view of the street canyon and surrounding buildings.
+The approved maze-structure and gameplay decisions remain documented in `PROJECT_STATE.md`, `GAMEPLAY_SPEC.md` and `LEVEL_DESIGN.md`. Preserve those decisions unless the owner explicitly changes them. The streetscape reference added on 2026-12-27 defines visual appearance, not the exact maze plan.
 
-**What is accepted:** the overall maze composition and road-network topology shown on pages 2–3. Preserve the existing model and improve its visual execution. Do not replace the labyrinth with an unrelated layout or change its route logic without owner approval.
-
-**What still needs improvement:** the character appears too small relative to nearby buildings; buildings and road surfaces are visually under-detailed; the road lacks enough coherent markings and road-sign information; the gameplay examples are portrait/vertical rather than landscape; and the camera currently reads as a fixed/automatically aligned view rather than a player-rotated view. These are known weaknesses, not approved final features.
-
-The first attempt is a baseline, not the final art target. Future reference images must be landscape/horizontal, preferably 16:9, and show the latest approved camera and HUD.
+Known visual corrections from the first gameplay attempt remain relevant: improve protagonist-to-building scale readability, building detail, road treatment, markings and signage; use landscape presentation; and retain the manually controlled horizontal camera behavior.
 
 ## Character scale and readability
 
@@ -80,7 +86,7 @@ Do not add moving traffic, parked vehicles or pedestrian crowds; they remain out
 - Required HUD composition: movement joystick at bottom-left; minimap directly above it; small but readable current time at top-left; objective list under the time using hollow circles for uncollected items and filled circles for collected items; yellow school-bell/deadline time at top-right; pause symbol farther right.
 - The HUD must not cover the protagonist, road choices, crossings or important road signs.
 
-## Reference 4 — Main menu (PROVISIONAL)
+## Reference 5 — Main menu (PROVISIONAL)
 
 The main-menu storyboard is only a provisional separate direction. It does not define the gameplay camera, HUD or maze. Keep menu decisions separate from gameplay revisions.
 
@@ -103,3 +109,14 @@ Store exact owner-provided references and clearly label their purpose and approv
 ## Updated production quality bar — 2026-12-26
 
 The owner explicitly requires a substantial quality improvement over the second Claude visual attempt. The target remains the approved colorful stylized 3D cartoon art direction, but buildings and the final protagonist must be detailed, deliberately modeled assets—not primitive blocks with flat color and line-like windows. Real architectural depth, convincing components, carefully authored materials, coherent lighting and polished shading are required. Road markings, traffic signs, shop names and HUD details are useful but do not compensate for weak building or character models. Use the dedicated [Art Quality Standard](ART_QUALITY_STANDARD.md) as the production acceptance specification. Do not interpret “higher quality” as photorealism or indiscriminately add expensive effects from tutorials; preserve the approved style and validate the actual Unity URP / Android result.
+
+## New owner-approved city-level visual direction — 2026-12-27
+
+The owner selected the ChatGPT-generated streetscape image `Strada mediterranea colorata.webp` as the visual reference that most accurately represents the intended game. Its five building identities and public-realm details are binding visual guidance for the initial city asset set. See `References/URBAN_STREETSCAPE_REFERENCE_01.md` for the full breakdown.
+
+Claude's Apartment 01 candidate renders show meaningful improvement in architectural depth and component detail. They are a candidate for review, not final production approval. Specifically verify:
+- The main facade still satisfies the approved Apartment 01 specification (three floors and exactly two windows per floor on its main facade).
+- The ground-floor shopfront/red awning visible in one render is not silently treated as an approved Apartment 01 design change.
+- The 1.70 m scale reference is proportionate.
+- All material/texture dependencies are portable and packed or supplied; the Blender file must not depend on unavailable absolute paths from the creator's machine.
+- Actual Blender opening, measured geometry, export/import and Android tests are still required before production approval.
