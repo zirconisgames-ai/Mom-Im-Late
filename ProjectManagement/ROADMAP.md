@@ -8,13 +8,14 @@
 
 ## Phase 1 — Prove production asset quality
 
-1. [ ] Produce one detailed Apartment 01 prototype to the acceptance criteria in `Documentation/ART_QUALITY_STANDARD.md`.
-2. [ ] Review the editable .blend source, multi-angle renders, architectural geometry, materials and measured technical data; owner approval is required.
+1. [x] Receive a candidate Apartment 01 .blend and five visual renders from Claude for owner review (2026-12-27; receipt does not imply technical validation or production approval).
+2. [ ] Open and validate the candidate in Blender 5.3.1; resolve/pack texture paths, measure geometry, and verify Apartment 01 facade requirements and ground-floor design before owner approval.
 3. [ ] Validate Blender 5.3.1 Asset Browser with one real reusable test asset.
 4. [ ] Finalize the practical asset-library and level-assembly .blend workflow.
 5. [ ] Only after the quality gate passes, model and approve at least 11 distinct urban building types as editable Blender assets.
 6. [ ] Produce the separate special school building when its design is ready.
 7. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions are proposed by designers and reviewed by the owner.
+8. [ ] Model the low black ornamental pedestrian railing from Streetscape Reference 01 as a reusable environment asset; dimensions remain subject to owner review.
 8. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
 
 ## Phase 2 — Owner assembles Chapter 2, Level 1
