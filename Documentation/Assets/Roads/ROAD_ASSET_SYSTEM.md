@@ -47,3 +47,11 @@ Record module ID, dimensions, pivot/connection points, mesh/material references,
 
 ## Status
 Road-system direction is approved at a high level. Exact catalogue, dimensions and Unity prefabs remain to be designed, reviewed and tested.
+
+## Free module combination and connection compatibility
+
+Road modules are independent of building typology. A road segment, curve, junction, roundabout, dead end or transition is not reserved for a particular building category or storefront. There are no prescribed sequences such as one road type only following another specific type.
+
+The owner may combine road modules in any layout that serves the authored maze. Connection geometry still has to meet physically: road widths, curb/sidewalk edges, elevations, lane surfaces and connector/pivot positions must line up. This is a geometric fit requirement, not a semantic pairing or zoning rule.
+
+Do not encode forced building-to-road pairings or fixed road-type sequences in the asset library.
