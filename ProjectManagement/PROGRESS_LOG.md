@@ -113,3 +113,12 @@
 - Added D-042 to supersede D-041 and updated the current-state and AI collaboration documents. The historical D-041 entry is retained and marked superseded.
 - No new production asset, Blender source, FBX, Unity Prefab/scene, playable level, compilation, Android build or device test was verified. The Claude Blender script excerpt available in recent context remains incomplete and has no independently inspectable `.blend` or `.png` artifact; it is not counted as completed work.
 - No Unity-local files were accessed or changed.
+
+## 2026-12-27 — Owner approves Mediterranean streetscape reference and submits Claude Apartment 01 candidate
+
+- Owner approved the ChatGPT-generated `Strada mediterranea colorata.webp` as the primary city-level streetscape/art-direction reference. Its five building identities, road/sidewalk treatment, trees/planters, street lamps and low black ornamental metal railing are now documented in D-043 and `References/URBAN_STREETSCAPE_REFERENCE_01.md`.
+- The streetscape image is currently an attachment in the conversation; its binary is not yet committed to GitHub. The repository records its approved content and purpose without claiming to contain the image.
+- Clarified in visual specifications that the streetscape is not a top-down level plan and must not be copied as one straight row for the full maze. Gameplay route structure and owner-controlled Level 1 assembly remain unchanged. The presentation image's sky/lower street-level camera does not change gameplay camera rules.
+- Received Claude's Apartment 01 candidate file and five renders in the conversation. Static inspection shows a Blender 5.3 file structure and named building/component/material datablocks, but the .blend was not opened in Blender here. Candidate is visually promising, not yet approved as a production asset.
+- Texture path strings include absolute paths under `/home/claude/apt/textures/`; verify that textures are packed or portable. Check the visible commercial ground-floor shopfront/red awning against Apartment 01's approved residential facade constraints before acceptance.
+- Added explicit candidate-validation and low railing tasks to the task list/roadmap. No Unity import, Prefab creation, Android build or device test is claimed.
