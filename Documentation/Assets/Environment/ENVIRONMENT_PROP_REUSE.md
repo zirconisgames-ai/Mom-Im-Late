@@ -16,6 +16,7 @@ Environment props are a later priority than the first building set and modular r
 - Signs and street-name plates.
 - Fountains.
 - Bollards and barriers.
+- Low ornamental pedestrian railings; the owner approved the black low railing shown in Urban Streetscape Reference 01 as a reusable design concept (`MIL_Railing_Pedestrian_Low_01`).
 - Roadworks/parade/event blockers if approved for specific levels.
 
 ## Reuse rules
@@ -34,4 +35,4 @@ Use the actual elevated gameplay camera to decide which details deserve geometry
 Record mesh and texture sizes, triangle count, renderer/material count, collider needs, LOD if justified and Android build contribution.
 
 ## Status
-These families are candidates, not an approved final prop list. Building and road foundations take priority.
+The low black ornamental pedestrian railing is approved as a visual/asset concept, but no production model or dimensions have been approved yet. Other families remain candidates. Building and road foundations take priority.
