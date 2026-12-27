@@ -69,3 +69,19 @@ For MIL_Building_Residential_Apartment_01, the main facade color is exactly #FED
 - The original gameplay screenshot and the five-page Level 1 Attempt 01 reference are separate sources with separate roles.
 - Attempt 01's maze topology is the current baseline to preserve; its under-detailed buildings, roads, character proportions, portrait framing and fixed-camera behavior are known issues.
 - Preserve original references and add future attempts as separate numbered files. Do not overwrite or silently replace an earlier reference.
+
+## City streetscape reference — owner-approved 2026-12-27
+
+Use [Urban Streetscape Reference 01](../References/URBAN_STREETSCAPE_REFERENCE_01.md) as the primary guide for city appearance. The desired initial streetscape combines:
+- Peach residential apartment with balconies and blue windows.
+- Ochre bakery with red/cream striped awning and visible shopfront identity.
+- Deep green/teal bookshop with visible books and signage.
+- Terracotta corner café with corner architecture and striped awning.
+- Lavender residential apartment with balconies and blue windows.
+- Paved sidewalks, clear curbs, asphalt, traditional dark street lamps, planted greenery and a low black ornamental metal railing.
+
+The image is an art-direction/street composition reference, not a complete plan. Do not copy its straight row as the full maze. Maintain road branches, intersections, turns, roundabouts and dead ends under the owner's level-design decisions.
+
+The low black railing near the left lamp is an approved reusable prop concept. It must remain low and leave pedestrian/player routes clear.
+
+The reference image's sky and presentation camera do not alter gameplay framing: gameplay remains elevated third-person with no visible sky in the normal view.
