@@ -28,7 +28,7 @@ The presentation image shows sky and a lower street-level camera; this does not 
 
 The approved building reference depicts a stylized 3D cartoon urban building with warm peach/orange facade; cream/off-white rounded architectural trim; blue window frames and glazing; small balconies with dark railings, flower boxes and greenery; a red-orange shop awning; street-level planters; flat roof with a low parapet and small rooftop utility details. Rendering is bright, polished and colorful, with clean geometry, rounded forms, soft light and saturated but controlled colors.
 
-**Binding rule:** this building defines the visual language of the entire game. Streets, sidewalks, school, protagonist, other buildings, vegetation, street furniture, collectibles, lighting, materials and UI art must feel coherent with this stylized world. Avoid photorealism, gritty realism, low-poly minimalism or unrelated cartoon styles. Other buildings should vary architecturally; do not duplicate this exact building everywhere.
+**Binding rule:** this building defines the specific architectural language and constraints for Apartment 01 and is a key part of the wider art direction. The owner-approved Urban Streetscape Reference 01 defines broader city-wide variety and streetscape composition. Streets, sidewalks, school, protagonist, other buildings, vegetation, street furniture, collectibles, lighting, materials and UI art must feel coherent with this stylized world. Avoid photorealism, gritty realism, low-poly minimalism or unrelated cartoon styles. Other buildings should vary architecturally; do not duplicate this exact building everywhere.
 
 ## Reference 3 — Gameplay composition and default camera (MANDATORY)
 
