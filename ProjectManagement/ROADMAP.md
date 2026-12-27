@@ -9,7 +9,7 @@
 ## Phase 1 — Prove production asset quality
 
 1. [x] Receive a candidate Apartment 01 .blend and five visual renders from Claude for owner review (2026-12-27; receipt does not imply technical validation or production approval).
-2. [ ] Open and validate the candidate in Blender 5.3.1; resolve/pack texture paths, measure geometry, and verify Apartment 01 facade requirements and ground-floor design before owner approval.
+2. [ ] Use Claude's candidate as the working source. Remove the red fabric entrance awning, retain the accepted ground-floor openings, correct/harmonize first- and second-floor windows, then validate in Blender 5.3.1; resolve/pack texture paths and measure the actual geometry against Claude's proposed dimensions.
 3. [ ] Validate Blender 5.3.1 Asset Browser with one real reusable test asset.
 4. [ ] Finalize the practical asset-library and level-assembly .blend workflow.
 5. [ ] Only after the quality gate passes, model and approve at least 11 distinct urban building types as editable Blender assets.
