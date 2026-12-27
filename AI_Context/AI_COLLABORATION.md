@@ -4,14 +4,11 @@
 
 The human owner makes final decisions about game design, priorities, scope, approvals and externally visible or destructive actions.
 
-## Authorized contributors
+## Authorized AI access
 
-The owner explicitly authorizes **Claude, Codex and ChatGPT** to contribute to the canonical GitHub repository and to perform implementation work when assigned.
-
-- Claude may perform repository/documentation work previously coordinated by ChatGPT as well as implementation work previously assigned to Codex.
-- Codex remains an authorized implementation agent.
-- ChatGPT may coordinate, review, specify and implement.
-- These roles are capabilities, not a requirement that every agent work on every task. The owner or coordinating agent should assign a clear task and active writer.
+- **ChatGPT is the only AI authorized to write** to the canonical GitHub repository. ChatGPT may edit files and create commits when the owner requests or the task explicitly authorizes the update.
+- **Claude, Codex and every other AI assistant are read-only.** They may inspect repository content, analyze it and propose changes, but must not edit files, upload content, create commits or push changes.
+- This rule reflects the owner's latest explicit instruction (2026-12-27) and is recorded as D-042. It supersedes the broader contributor permissions in D-041.
 
 ## Coordination and safety
 
@@ -19,7 +16,7 @@ The owner explicitly authorizes **Claude, Codex and ChatGPT** to contribute to t
 - Assign one active writer per file/task to prevent conflicting concurrent changes.
 - Communicate exact files being changed when multiple agents are involved.
 - Do not overwrite newer owner decisions or another agent's changes.
-- Claude and Codex may create/edit files and commit/push changes for assigned work.
+- Only ChatGPT may create/edit repository files and commit/push changes, within the owner's authorization.
 - Do not perform destructive history operations (reset, force-push, history rewrite) or delete substantial project content without explicit owner approval.
 - Avoid redundant backups, duplicate assets and unnecessary copies.
 - Never store credentials, tokens, private keys or secrets.
