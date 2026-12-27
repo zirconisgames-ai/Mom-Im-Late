@@ -1,6 +1,6 @@
 # Agent Collaboration Model
 
-**Last updated:** 2026-12-26 — owner-approved role expansion.
+**Last updated:** 2026-12-27 — exclusive ChatGPT write authority reaffirmed.
 
 ## Owner authority
 
@@ -8,14 +8,14 @@ The human owner has final authority over priorities, scope, game design, accepta
 
 ## Authorized AI capabilities
 
-- **Claude:** Full project contributor. May inspect and modify the canonical GitHub repository, create/edit files, commit and push changes, implement code and tooling, create Blender assets/scripts, work on Unity implementation, test, debug and review. Claude may perform both repository/documentation coordination work previously handled by ChatGPT and implementation work previously handled by Codex.
-- **Codex:** Full project implementer. May inspect and modify project files, implement code/tooling, create assets, test, debug and review. Coordinate with Claude to avoid overlapping edits.
-- **ChatGPT:** Project coordinator, technical adviser, reviewer and implementer when assigned. May inspect and modify the canonical GitHub repository, prepare specifications, coordinate work, review evidence and perform implementation tasks. ChatGPT is no longer the exclusive GitHub writer.
-- **Other assistants:** May contribute within the capabilities and permissions explicitly granted by the owner and must follow the same project constraints.
+- **ChatGPT:** Sole AI authorized to modify the canonical GitHub repository, create/edit files and create commits when assigned or required by an owner-authorized task. May coordinate, specify, review and implement.
+- **Claude, Codex and all other assistants:** Read-only. May inspect, analyze, review and propose changes, but must not edit repository files, upload content, commit or push.
+
+This rule follows the owner's latest explicit instruction dated 2026-12-27 and is recorded as D-042, superseding D-041.
 
 ## GitHub and Git workflow
 
-Claude and Codex are explicitly authorized to write to the canonical repository when the owner assigns the task. This includes creating and editing files and committing/pushing changes when needed for the assigned work.
+Only ChatGPT is authorized to write to the canonical repository. Claude, Codex and all other assistants are read-only and may not create or edit repository files, upload content, commit or push.
 
 - Before editing, inspect the current branch and latest relevant file state.
 - Do not overwrite newer owner decisions or another agent's work.
