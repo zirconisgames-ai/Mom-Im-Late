@@ -54,3 +54,11 @@ The image is a streetscape presentation and may show sky and a lower street-leve
 - Apply the same art direction to school surroundings, sidewalks, street furniture and road assets.
 - Review Claude's Apartment 01 candidate against both this city-wide style and the separate Apartment 01 specification. A candidate render is not approval of the source model, asset portability, Unity import or Android performance.
 - Keep this image's binary unchanged when it is eventually added to the repository. Do not replace it with an internet image or a regenerated substitute.
+
+## Placement interpretation — no fixed adjacency rules
+
+The sequence of buildings shown in the image is only an example of a coherent streetscape. It does not impose any rule about which business or residential typology must be next to another. Any building type may be adjacent to any other building type; no mandatory shop pairings, residential/commercial zoning or fixed groupings exist.
+
+Likewise, road modules are not tied to particular building categories. Their combination is unrestricted by semantics; only physical geometric continuity at joins is necessary. The image is not a map, zoning plan or prescribed street/building sequence.
+
+In this project, 'free/random adjacency' means no forced category pairing. It does not authorize procedural/random generation of the authored levels: Chapter 2 levels remain fixed and deterministic, and the owner manually chooses the final Level 1 arrangement.
