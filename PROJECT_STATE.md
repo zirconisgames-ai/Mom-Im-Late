@@ -144,7 +144,7 @@ The owner accepts the current simple character appearance as a provisional visua
 - The owner subsequently requested removal of `C2_L01_immagini.pdf` because it was a large file that could not be viewed usefully in GitHub. It and its dedicated folder README were deleted in commits `63306e7` and `dc4501f`; the PDF must no longer be described as present or verified.
 - Repository history contains commit `98d73dc1c6b4442f006c36175c61430c32e8bf5a` titled `Add Attempt 01 gameplay photo: C2_L01_camera_di_gioco.jpg (owner request)`. The expected path `References/Gameplay/Chapter_2_Level_1/C2_L01_camera_di_gioco.jpg` could not be fetched (404), so the image is **not** counted here as a verified stored reference. Its actual repository path/content remains unresolved.
 - No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review.
-- AI write permissions were expanded by D-041: Claude, Codex and ChatGPT are authorized contributors, with one active writer per task/file set.
+- At that 2026-12-26 checkpoint, D-041 had expanded AI write permissions to Claude, Codex and ChatGPT. This historical state was superseded on 2026-12-27 by D-042, which restores ChatGPT as the sole AI repository writer.
 
 
 ## Art-quality direction update — 2026-12-26
