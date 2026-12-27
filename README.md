@@ -23,7 +23,7 @@ Documentation is split by responsibility. Start at [Documentation/README.md](Doc
 
 The human owner has final authority over game design, priorities, scope and repository changes.
 
-**Current repository write authority (D-041, 2026-12-26): Claude, Codex and ChatGPT are all authorized to modify repository content and implement assigned work.** Assign one active writer per task/file set and coordinate changes to avoid conflicts. Destructive history operations and substantial destructive changes still require explicit owner approval.
+**Current repository write authority (D-042, 2026-12-27): ChatGPT is the only AI authorized to modify repository content or create commits. Claude, Codex and all other AI assistants are read-only and may inspect, analyze and propose changes, but must not edit, upload, commit or push.**
 
 Agents must coordinate before editing shared files. Avoid simultaneous conflicting changes, duplicate work and overwriting newer work. Do not perform destructive history operations or Git commit/push/pull/reset/merge operations without the owner's explicit authorization. Never store credentials or secrets.
 
