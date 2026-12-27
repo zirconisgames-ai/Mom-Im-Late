@@ -66,9 +66,9 @@ For MIL_Building_Residential_Apartment_01, the main facade color is exactly #FED
 
 ## Reference provenance
 
-- The original gameplay screenshot and the five-page Level 1 Attempt 01 reference are separate sources with separate roles.
-- Attempt 01's maze topology is the current baseline to preserve; its under-detailed buildings, roads, character proportions, portrait framing and fixed-camera behavior are known issues.
-- Preserve original references and add future attempts as separate numbered files. Do not overwrite or silently replace an earlier reference.
+- Urban Streetscape Reference 01 defines city-level building/street appearance; the Apartment 01 reference defines that building's specific facade requirements; the gameplay screenshot defines camera composition.
+- The original five-page Chapter 2 Level 1 Attempt 01 PDF was removed from GitHub on 2026-12-26 because it was not usefully viewable. Previously approved maze decisions remain in textual specifications and must not be treated as depending on that deleted file.
+- Preserve retained original references. Add future gameplay reference attempts as separate numbered files; do not overwrite or silently replace an earlier retained reference.
 
 ## City streetscape reference — owner-approved 2026-12-27
 
