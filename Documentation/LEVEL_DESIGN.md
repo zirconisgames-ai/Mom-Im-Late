@@ -8,15 +8,13 @@ Metropoli is planned as 100 fixed, authored and deterministic levels. Every play
 
 The owner will build Chapter 2, Level 1 manually in Blender 5.3.1. AI agents may create assets, improve tools and review the completed map, but must not independently choose or assemble the owner's final Blender layout.
 
-The five-page reference **[C2_L01 Gameplay Reference — Attempt 01](../References/Gameplay/Chapter_2_Level_1/README.md)** is the current visual baseline for the first level.
+The owner previously reviewed a five-page Attempt 01 gameplay reference and approved its broad maze organization and route logic. The original PDF and its PDF-only README were removed from GitHub on 2026-12-26 because the file was large and not usefully viewable. Do not link to or depend on the deleted file.
 
-- Page 2 presents the overall city from an elevated isometric view.
-- Page 3 presents the complete top-down maze plan, including the home/start, school, proposed collectible positions, three route alternatives (A/B/C) and marked dead ends.
-- The owner considers the overall maze structure and route topology successful and wants the existing model improved, not replaced with a newly invented labyrinth.
-- Preserve the current street topology, route structure, relative placement of start/school/important route elements, dead-end logic and overall map composition when preparing improved visual references.
-- Do not add or remove streets, rearrange the route network or redesign the labyrinth unless the owner explicitly requests it.
-- This approval concerns the current structural baseline. It does not mean that every building, road surface, sign, character proportion, camera behavior or HUD presentation in Attempt 01 is approved as final quality.
-- The page annotations for route lengths, dead-end count and approximate map dimensions are information present in the reference image; they are not independently validated Blender/Unity measurements.
+- Preserve the maze structure and route decisions that remain documented in this file and `PROJECT_STATE.md`; do not infer missing dimensions or placements from the deleted PDF.
+- The new Urban Streetscape Reference 01 defines visual appearance and asset families only. Its straight row of buildings is not the Level 1 plan or a placement template.
+- Building typologies have unrestricted adjacency: any building type may be placed next to any other. There are no mandatory residential/commercial zones or building-pairing rules.
+- Road modules are not tied to particular building categories and have no prescribed sequence. The owner may combine them freely, subject only to physically valid road/sidewalk/elevation connections.
+- The owner still personally chooses the complete street layout and all building placements during Blender assembly.
 
 ## Level boundary
 
@@ -62,3 +60,7 @@ Each level should specify:
 - The current official gameplay reference shows a single book collectible in front of the protagonist.
 
 Do not invent a finished map layout or claim Level 1 is playable until the owner has assembled it and it has been imported and tested.
+
+## Unrestricted building and road adjacency — owner clarification 2026-12-27
+
+Do not design the city around fixed building categories, zones or mandatory neighbors. Any typology may be beside any other typology. Similarly, do not reserve road modules for certain building categories or force a fixed sequence of road types. The asset kit must be flexible; only geometric continuity at actual road-module joins is required. The owner decides the final layout.
