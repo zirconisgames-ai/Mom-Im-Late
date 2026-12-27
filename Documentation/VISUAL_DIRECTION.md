@@ -120,3 +120,12 @@ Claude's Apartment 01 candidate renders show meaningful improvement in architect
 - The 1.70 m scale reference is proportionate.
 - All material/texture dependencies are portable and packed or supplied; the Blender file must not depend on unavailable absolute paths from the creator's machine.
 - Actual Blender opening, measured geometry, export/import and Android tests are still required before production approval.
+
+## Free building and road adjacency — owner clarification 2026-12-27
+
+The streetscape image's left-to-right sequence is not prescriptive. Any building type may be placed beside any other building type; do not enforce business pairings, residential/commercial zoning or fixed groupings. Road modules are not reserved for a building category and have no required semantic sequence. Only physical geometry at road joins must fit. The owner chooses placements manually. This is freedom of adjacency, not procedural map generation; authored levels remain fixed and deterministic.
+## Apartment 01 first production candidate — owner clarification 2026-12-27
+
+The owner considers Claude's `A01 three quarter` render almost visually correct and selects it as the primary visual basis for the first Apartment 01 production asset. Use the supplied Claude `.blend` as the working source rather than restarting from scratch.
+
+The owner-requested refinement is limited and specific: remove the red fabric awning above the entrance; replace it with a restrained residential architectural treatment if needed; retain the ground-floor openings/windows as currently shown; correct the visual imbalance in the first- and second-floor window assemblies. Coordinate the upper window proportions, frames and glazing divisions without casually redesigning the rest of the building. Preserve the approved Apartment 01 constraints and verify Claude's proposed dimensions in Blender before locking them.
