@@ -2,7 +2,7 @@
 
 > Canonical project memory and development record for approved design, open ideas, decisions, references and verified implementation progress.
 
-**Current production priority:** Produce and review one detailed Apartment 01 quality prototype against [ART_QUALITY_STANDARD.md](Documentation/ART_QUALITY_STANDARD.md). Do not mass-produce building types until this quality gate passes.
+**Current production priority:** Validate and refine Claude's received Apartment 01 candidate against [ART_QUALITY_STANDARD.md](Documentation/ART_QUALITY_STANDARD.md). Do not mass-produce building types until the owner approves this quality gate.
 
 ## Current content-size and quality target
 
