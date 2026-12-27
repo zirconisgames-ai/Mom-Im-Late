@@ -112,3 +112,16 @@ A script is not a model. A render is not an editable source model. A Blender mod
 - Claude, Codex and ChatGPT are all authorized contributors to the canonical GitHub repository when assigned by the owner. Claude may perform both repository/documentation coordination and implementation work. Coordinate one active writer per task/file set; never overwrite newer work. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
 - Claude's immediate assignment is to help establish and demonstrate this quality standard with one Apartment 01 prototype—not to generate six more low-detail building blocks or assemble the level.
 - Do not create redundant backups or duplicate copies. Keep prototype outputs in a clearly separate review location until approved.
+
+## 10. Current Apartment 01 candidate — owner-directed first production asset
+
+The owner has selected Claude's `A01 three quarter` render and supplied `MIL_Building_Residential_Apartment_01.blend` as the starting basis for the first production Apartment 01 asset. Do not discard the candidate and restart without a demonstrated reason.
+
+Required refinement pass:
+- Remove the red fabric awning above the residential entrance. Prefer a restrained cream architectural doorway surround/ projecting drip cornice and a small wall light, not another shop-style canopy.
+- Keep the ground-floor window/opening design as shown in the selected render unless a measured specification conflict is discovered and reported.
+- Correct the first- and second-floor window assemblies. The current visible mismatch between balcony-style full-height glazed doors and the smaller cross-mullioned window makes the facade rhythm feel unbalanced. Coordinate their outer proportions, frame depth, mullion treatment and alignment while retaining the approved balcony/planter design intent.
+- Preserve the Apartment 01 binding requirements: facade #FED8B1, three floors, exactly two window assemblies per floor on the main facade, reduced depth, blue glazing, cream trim, dark balcony railings, planters, blue entrance door and flat roof/parapet with rooftop utility details.
+- Use Claude's proposed dimensional values as the working baseline, but measure and verify the actual Blender object dimensions before declaring them final. Do not invent missing dimensions from perspective renders.
+
+This candidate is the start of the production asset workflow, not yet a production-approved asset. Verify Blender opening, texture portability/packing, measured geometry, view consistency and subsequent Unity import.
