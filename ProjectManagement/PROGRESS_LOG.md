@@ -122,3 +122,11 @@
 - Received Claude's Apartment 01 candidate file and five renders in the conversation. Static inspection shows a Blender 5.3 file structure and named building/component/material datablocks, but the .blend was not opened in Blender here. Candidate is visually promising, not yet approved as a production asset.
 - Texture path strings include absolute paths under `/home/claude/apt/textures/`; verify that textures are packed or portable. Check the visible commercial ground-floor shopfront/red awning against Apartment 01's approved residential facade constraints before acceptance.
 - Added explicit candidate-validation and low railing tasks to the task list/roadmap. No Unity import, Prefab creation, Android build or device test is claimed.
+
+## 2026-12-27 — Free adjacency clarification and Apartment 01 production direction
+
+- Owner corrected the interpretation of Streetscape Reference 01: the pictured building order is incidental and carries no zoning or adjacency rules. Any building typology may sit beside any other; road modules are not paired with building categories and have no fixed semantic sequences. Actual road joins must still be geometrically continuous.
+- Clarified that free adjacency does not mean procedural level generation. Authored levels remain deterministic and the owner manually chooses the Level 1 layout.
+- Owner selected Claude's `A01 three quarter` render and `MIL_Building_Residential_Apartment_01.blend` as the starting basis for the first production Apartment 01 asset. The owner's requested refinement is to remove the red entrance awning, retain accepted ground-floor openings, and correct/harmonize the first- and second-floor window assemblies.
+- Claude's dimensions remain provisional values to measure and verify in Blender; the file has not yet been opened in Blender in this environment. No Unity import or Android performance test is claimed.
+- Added D-044 and D-045 and updated the modular building, road, level-design, visual-direction, reference, art-quality, task and roadmap documents.
