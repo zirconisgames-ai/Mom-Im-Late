@@ -20,7 +20,7 @@
 - The owner selected Blender Asset Browser as the asset-library workflow.
 - Current preferred workflow proposal: a reusable Blender asset-library file and a separate Blender file for the owner's Level 1 assembly. Validate the actual Asset Browser linking/placement workflow before treating the exact file layout as implemented.
 - Props such as trees, lamps, fire hydrants, benches and signs are a later priority. The final protagonist model/rig/animations are also later; a simple 1.70 m dummy is sufficient as a temporary scale reference.
-- **AI contributor permissions (updated 2026-12-26):** Claude, Codex and ChatGPT are all authorized to modify the canonical repository and perform implementation work when assigned. Claude may perform both GitHub/documentation coordination previously handled by ChatGPT and implementation previously handled by Codex. Assign one active writer per task/file set and coordinate to avoid conflicts. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
+- **AI repository write authority (owner reaffirmation, 2026-12-27):** ChatGPT is the only AI authorized to write to this repository. Claude, Codex and every other AI assistant are read-only: they may inspect, analyze and propose, but must not edit files, upload content or create commits. This latest explicit owner instruction supersedes D-041. See `Documentation/DECISIONS.md`, `AI_Context/AI_COLLABORATION.md` and `AI_Context/AGENT_ROLES.md`.
 
 ## Chapter 2 Level 1 gameplay decisions — 2026-12-25
 
@@ -165,3 +165,11 @@ The owner accepts the current simple character appearance as a provisional visua
 - The approved maze-topology and gameplay decisions derived from the owner's earlier review remain recorded in the gameplay/level specifications; deleting the PDF does not delete those decisions.
 - The folder `References/Gameplay/Chapter_2_Level_1/` is expected to disappear automatically because it no longer contains tracked files.
 - This was a documentation/reference cleanup only. No Unity project, Blender asset or gameplay implementation was modified.
+
+
+## Repository authority verification — 2026-12-27
+
+- Re-read the current state, progress history, decision register and AI collaboration documents on `main`.
+- Found that D-041 and both AI collaboration documents still authorized Claude and Codex to write. This conflicts with the owner's latest explicit instruction in the current request: ChatGPT is the sole AI repository writer; all other assistants are read-only.
+- Corrected the decision register with D-042 and aligned the project state and AI collaboration documents. D-041 is retained as historical and marked superseded.
+- No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review. The recent Claude Blender code excerpt remains incomplete in the available conversation and no independently inspectable `.blend`/`.png` artifact was supplied; no implementation progress is credited from it.
