@@ -1,6 +1,6 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2026-12-26  
+**Last updated:** 2026-12-27  
 **Current production priority:** Establish and pass the detailed stylized-3D asset quality gate with one Apartment 01 prototype; validate the Blender Asset Browser and Blender-to-Unity workflow; then continue the distinct building catalogue and modular road kit before the owner assembles Chapter 2 — Metropoli, Level 1 manually in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
@@ -173,3 +173,19 @@ The owner accepts the current simple character appearance as a provisional visua
 - Found that D-041 and both AI collaboration documents still authorized Claude and Codex to write. This conflicts with the owner's latest explicit instruction in the current request: ChatGPT is the sole AI repository writer; all other assistants are read-only.
 - Corrected the decision register with D-042 and aligned the project state and AI collaboration documents. D-041 is retained as historical and marked superseded.
 - No new Blender model, FBX, Unity Prefab, Unity scene, playable level, compilation, Android build or device test was verified in this review. The recent Claude Blender code excerpt remains incomplete in the available conversation and no independently inspectable `.blend`/`.png` artifact was supplied; no implementation progress is credited from it.
+
+## New owner-approved streetscape reference — 2026-12-27
+
+- The owner explicitly approved the ChatGPT-generated image supplied as `Strada mediterranea colorata.webp` as the primary city-level visual reference for Mom, I'm Late!!!. The five visible building identities are: peach residential apartment, ochre bakery with red/cream striped awning, deep green/teal bookshop, terracotta corner café and lavender residential apartment.
+- The image also establishes the intended public-realm finish: paved sidewalks, curb transitions, asphalt, traditional dark street lamps, planted greenery and a low black ornamental pedestrian railing. The low railing near the left lamp is approved as a reusable asset concept; exact dimensions and placement are not yet fixed.
+- Reference metadata and full interpretation are recorded in `References/URBAN_STREETSCAPE_REFERENCE_01.md`, `Documentation/VISUAL_DIRECTION.md` and D-043. The image binary itself remains a conversation attachment and is not yet committed to GitHub; do not claim it is stored there.
+- The image is an art-direction/street composition reference, not a top-down map or exact building-placement plan. It does not replace the maze gameplay, existing approved route logic, the elevated no-sky gameplay camera, or the owner's control of Level 1 dimensions and manual assembly.
+
+## Claude Apartment 01 candidate received — 2026-12-27
+
+- The owner supplied five Claude renders and the file `MIL_Building_Residential_Apartment_01.blend` for review. The visible renders show substantial improvement over the earlier primitive-block attempt: recessed/deep window assemblies, cream trim, balcony slabs/railings, planters, facade relief, entrance details and rooftop parapet/equipment.
+- Static inspection of the supplied 19 MB compressed file revealed a Blender 5.3 file header after decompression and named datablocks/components for windows, balconies, doors, awning, roof elements, plants, facade components and multiple materials. This is evidence of a structured candidate file, not proof that Blender successfully opens it or that its geometry/materials are production-ready.
+- Texture path strings include absolute creator-machine paths under `/home/claude/apt/textures/` alongside relative `//textures/` paths. Portability/packing must be verified by opening the file on another machine and checking missing textures; pack resources or deliver the complete dependency set before approval.
+- One front render appears to show a commercial ground-floor shopfront and red awning. Verify this against the approved Apartment 01 main-facade requirements (three floors, exactly two windows per floor, facade #FED8B1, reduced depth). Do not silently change the residential building into a mixed-use/shop building without owner approval.
+- Candidate status: RECEIVED / VISUALLY PROMISING / NOT YET APPROVED AS PRODUCTION ASSET. Blender opening, exact geometry counts, texture portability, Blender Asset Browser behavior, Unity import and Android performance remain unverified.
+- The .blend and five renders were supplied in the conversation and are not currently recorded as committed repository assets. No Unity or Android implementation is inferred from them.
