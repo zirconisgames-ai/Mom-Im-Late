@@ -43,3 +43,11 @@ Create one canonical window component, one balcony/railing component, two visual
 - Do not generate or assemble the owner's Chapter 2, Level 1 layout.
 - Do not pursue a fixed 200-building count before the initial 11 are validated.
 - Do not lower visual quality pre-emptively to hit an unmeasured per-building MB estimate.
+
+## Placement independence — no required neighboring typologies
+
+Building assets are independent modules. There is **no zoning, adjacency or business/residential pairing rule**: any building typology may be placed next to any other typology at the owner's discretion. A perfume shop may sit beside an apartment, a clothing shop, a bakery or another unrelated building; no category is required to have a particular neighbor.
+
+The streetscape reference demonstrates visual style and example assets only. Its pictured left-to-right sequence is not a placement rule, street block template or required commercial district.
+
+The owner decides all actual building placements during manual Level 1 assembly. Do not generate rules that force particular building pairs or groups.
