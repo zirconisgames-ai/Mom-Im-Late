@@ -104,3 +104,12 @@
 - Updated `ProjectManagement/TASKS.md` and `ProjectManagement/ROADMAP.md`: Apartment 01 quality prototype and owner review now precede mass production of the building catalogue.
 - Updated `ProjectManagement/KNOWN_ISSUES.md` and root `README.md` to reflect the current reference status, production priority and D-041 contributor permissions.
 - Repository tree and key documentation were reviewed. No Unity scenes, scripts, Blender assets, prefabs or gameplay implementation were modified. No Unity/Blender build or runtime test was performed.
+
+
+## 2026-12-27 — Restore exclusive ChatGPT repository write authority
+
+- Re-read `PROJECT_STATE.md`, this progress log, `Documentation/DECISIONS.md`, `AI_Context/AI_COLLABORATION.md` and `AI_Context/AGENT_ROLES.md` on the default branch.
+- Found a direct conflict: D-041 and the AI collaboration documents authorized Claude and Codex to write, while the owner's latest explicit instruction requires ChatGPT to be the only AI writer. The current owner instruction takes precedence.
+- Added D-042 to supersede D-041 and updated the current-state and AI collaboration documents. The historical D-041 entry is retained and marked superseded.
+- No new production asset, Blender source, FBX, Unity Prefab/scene, playable level, compilation, Android build or device test was verified. The Claude Blender script excerpt available in recent context remains incomplete and has no independently inspectable `.blend` or `.png` artifact; it is not counted as completed work.
+- No Unity-local files were accessed or changed.
