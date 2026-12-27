@@ -55,6 +55,9 @@ Mom, I'm Late!!! is a 3D mobile game about navigating a structured urban maze to
 
 The owner-approved [Urban Streetscape Reference 01](References/URBAN_STREETSCAPE_REFERENCE_01.md), supplied as `Strada mediterranea colorata.webp`, is the primary city-level visual guide: peach and lavender apartments, ochre bakery, deep green/teal bookshop, terracotta corner café, detailed sidewalks, street lamps, planted greenery and low black ornamental railing. The separate Apartment 01 reference still defines that building's specific facade and dimensional requirements. The approved gameplay visual direction and camera rules are documented in Documentation/VISUAL_DIRECTION.md and the gameplay/level specifications. A large five-page Attempt 01 PDF was removed from GitHub on 2026-12-26 at the owner's request because it was not usefully viewable. Previously approved maze-topology decisions remain documented in the specifications; the deleted PDF is not a current repository asset. The four additional building concepts in the five-page PDF supplied on 2026-12-24 are approved as the initial visual direction, not yet as completed Blender models or Unity prefabs.
 
+
+**Placement rule:** building types may be adjacent in any combination; no business pairings or zoning are required. Road modules are also reusable without fixed sequences or building-category restrictions, subject only to geometric continuity at joins. This is freedom of placement, not procedural generation: the owner manually assembles fixed deterministic levels.
+
 ## Repository map
 
 - PROJECT_STATE.md — current status and latest effective work.
