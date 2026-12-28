@@ -136,7 +136,7 @@
 - Owner approved the current `MIL_Building_Residential_Apartment_01.blend` as the completed first building source model; no further aesthetic edits unless explicitly requested.
 - The approved source is stored at `C:\Users\Bruno\Documents\MIL_Rebuild_Source\MIL_Building_Residential_Apartment_01.blend`.
 - Blender inspection reported 53 mesh objects, root location/rotation zero and scale one, and overall dimensions approximately 5.277 × 5.334 × 10.032 m.
-- FBX export completed to `UnityProject/Assets/_Project/Art/Models/Buildings/Residential/MIL_Building_Residential_Apartment_01.fbx`; reported file size 1,127,132 bytes and 54 selected objects.
+- FBX export completed to `Assets/_Project/Art/Models/Buildings/Residential/MIL_Building_Residential_Apartment_01.fbx`; reported file size 1,127,132 bytes and 54 selected objects.
 - Export emitted warnings about shared material slots. This is an item to inspect, not proof of a broken export.
 - Unity import, hierarchy/material validation, Prefab creation, URP visual review, compilation, runtime and Android/device tests have not been verified. No such success is claimed.
 - The next task is Unity import and validation of this FBX. Do not alter the approved Blender source unless the owner requests it.
