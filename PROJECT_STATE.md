@@ -1,7 +1,7 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2026-12-27  
-**Current production priority:** Validate and refine Claude's received Apartment 01 candidate until it passes the detailed stylized-3D quality gate; verify the Blender Asset Browser and Blender-to-Unity workflow; then continue the distinct building catalogue and modular road kit before the owner assembles Chapter 2 — Metropoli, Level 1 manually in Blender.  
+**Last updated:** 2026-12-28  
+**Current production priority:** Import and validate the exported Apartment 01 FBX in the Unity project, inspect material-slot/shared-material behavior and confirm the resulting model visually; then validate the Blender Asset Browser and reusable shared-asset workflow before producing additional building types and the modular road kit. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
 
@@ -137,6 +137,16 @@ The owner accepts the current simple character appearance as a provisional visua
 - Avoid redundant backups and duplicate copies.
 - Never claim compilation, rendering, import, runtime behavior or device validation without performing the corresponding test.
 
+
+## Apartment 01 source approval and FBX export — 2026-12-28
+
+- The owner approved the current version of `MIL_Building_Residential_Apartment_01.blend` as the first completed building source model. No further aesthetic changes are authorized unless the owner explicitly requests them.
+- Approved source file location: `C:\\Users\\Bruno\\Documents\\MIL_Rebuild_Source\\MIL_Building_Residential_Apartment_01.blend`.
+- A Blender inspection reported the root object at zero location/rotation with unit scale, 53 mesh objects, and overall dimensions of approximately 5.277 × 5.334 × 10.032 m. These are the inspected model values, not newly approved design constraints for other buildings.
+- FBX export was completed to `UnityProject/Assets/_Project/Art/Models/Buildings/Residential/MIL_Building_Residential_Apartment_01.fbx` (1,127,132 bytes; 54 selected objects). The export reported warnings concerning shared material slots.
+- **Not yet verified:** importing the FBX into Unity, resulting hierarchy/material assignments, prefab creation, render appearance in Unity URP, compilation, runtime behavior or Android performance.
+- The next concrete task is to inspect the exported FBX and import it into Unity, resolving only demonstrated technical issues. Do not modify the approved Blender source model without a new owner request.
+- No Level 1 layout or placement decisions were made by AI; the owner retains responsibility for assembling that map.
 
 ## Repository verification — 2026-12-26
 
