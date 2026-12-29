@@ -141,3 +141,17 @@
 - Unity import, hierarchy/material validation, Prefab creation, URP visual review, compilation, runtime and Android/device tests have not been verified. No such success is claimed.
 - The next task is Unity import and validation of this FBX. Do not alter the approved Blender source unless the owner requests it.
 - No changes were made to the owner-controlled Chapter 2, Level 1 layout.
+
+
+## 2026-12-29 — Apartment 01 Unity pipeline verified; vegetation revised; next-building brief added
+
+- The new local Unity project was opened in Unity 6 Editor 6000.6.5f1 / URP 17.2.1.
+- The Apartment 01 FBX was re-imported into Blender for round-trip inspection. Audit results: 54 total objects (53 meshes + 1 Empty), 18 unique materials, 29,118 faces, zero invalid material indices, bounds approximately 5.277 × 5.334 × 10.032 m.
+- The project contained 36 PNG texture maps. A Unity Editor builder created 18 URP Lit materials from the albedo/normal pairs and inspected Blender metallic/roughness parameters. Log evidence: `MIL MATERIAL BUILDER COMPLETED: 18 materials`.
+- Created `Assets/_Project/Prefabs/Buildings/Residential/MIL_Building_Residential_Apartment_01.prefab`. The Unity builder verified that all renderer material slots reference the intended project materials; log evidence: `MIL PREFAB VERIFICATION: PASS`. The owner dragged the Prefab into a Unity scene and confirmed that the building appeared. Scene-save status remains unknown.
+- The FBX and Prefab in Unity are still based on the earlier Blender source, before the 2026-12-29 vegetation revisions. They must be refreshed after the owner accepts the latest Blender appearance.
+- The owner requested fewer, simpler, clearly recognizable plants for Apartment 01. The latest Blender script successfully saved the source after rebuilding five vegetation mesh groups, retaining 10 plant objects, removing one trailing plant, generating approximately 34 simple leaf shapes and assigning the facade plaster material `MIL_Mat_Plaster_Peach` to vegetation/flower slots. The latest visual result is **not yet reviewed or approved**. Backup versions were disabled and no backup was created.
+- The Apartment 01 architecture remains the first-building quality benchmark; the last vegetation pass is pending visual review and must not be presented as final-approved.
+- Added `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner explicitly named a Pharmacy and a Salumeria/Macelleria as desired next city buildings. Four additional candidate types are clearly marked as proposals to reach the initial minimum of 11; they are not yet individual owner approvals. The brief directs the next single asset prototype to be a Pharmacy, then owner review before broader production.
+- Claude remains read-only for canonical GitHub content under D-042. The handoff can request local Blender deliverables outside the repository; ChatGPT remains the only repository writer.
+- No Blender Asset Browser proof, new building source beyond Apartment 01, new Unity Prefab for the latest vegetation, Android build/performance test or Level 1 map assembly is claimed.
