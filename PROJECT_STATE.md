@@ -1,7 +1,7 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2026-12-28  
-**Current production priority:** Import and validate the exported Apartment 01 FBX in the Unity project, inspect material-slot/shared-material behavior and confirm the resulting model visually; then validate the Blender Asset Browser and reusable shared-asset workflow before producing additional building types and the modular road kit. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
+**Last updated:** 2026-12-29  
+**Current production priority:** Visually review the latest Apartment 01 vegetation revision; if accepted, refresh its FBX and Unity Prefab from the current Blender source. The Apartment 01 FBX round-trip, 18 URP materials, 36 textures and Prefab assignment were already validated against the earlier pre-vegetation FBX. The next new building prototype is the Pharmacy, followed by the owner-requested Salumeria/Macelleria and other proposed neighborhood types under `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
 
@@ -103,8 +103,10 @@ The owner accepts the current simple character appearance as a provisional visua
 | GitHub canonical memory | IMPLEMENTED | Current repository documentation and history. |
 | Apartment 01 visual reference | APPROVED | Owner-approved project reference; original image binary still needs to be stored in References. |
 | Four additional building concepts | APPROVED AS CONCEPTS | Five-page PDF supplied in conversation; no .blend/.fbx/prefab confirmed. |
+| Apartment 01 Unity import/material/Prefab pipeline | TESTED | FBX round-trip audit passed; 18 URP materials created; Prefab verification passed. This is the pre-vegetation FBX/Prefab and must be refreshed after the current Blender source is approved. |
+| Apartment 01 latest vegetation revision | IN_PROGRESS / NOT VISUALLY APPROVED | Blender source saved on 2026-12-29; 10 simplified plant objects, trailing plant removed and foliage/petals temporarily use the facade plaster material. Owner has not yet reviewed the latest result. |
 | Blender Asset Browser pipeline | PLANNED | Owner selected this workflow; working demonstration not yet verified. |
-| At least 11 urban building concepts | PLANNED AFTER QUALITY GATE | Five initial concepts are recorded; any additional typologies and mass production follow owner approval of the Apartment 01 quality prototype. |
+| Initial urban building catalogue (minimum 11 types) | IN_PROGRESS / PARTLY PROPOSED | Five starting concepts are recorded. Pharmacy and Salumeria/Macelleria are owner-named next candidates; four additional neighborhood typologies are proposals in `NEXT_BUILDINGS_PRODUCTION_BRIEF.md`, not yet individually approved. |
 | Road asset kit | PLANNED | Measurements and final module catalogue not yet approved. |
 | Chapter 2 Level 1 visual reference | REMOVED FROM GITHUB | The 13.6 MB Attempt 01 PDF and its folder README were deleted on 2026-12-26 at the owner's request because the file was not viewable/useful in GitHub. Previously approved maze decisions remain documented in the specifications. |
 | Chapter 2 Level 1 map | OWNER TO ASSEMBLE | No final layout exists in the repository; owner will build it manually in Blender. |
@@ -117,15 +119,16 @@ The owner accepts the current simple character appearance as a provisional visua
 
 ## Immediate production sequence
 
-1. Produce one detailed Apartment 01 prototype that meets `Documentation/ART_QUALITY_STANDARD.md`, with editable Blender source and verifiable multi-angle renders.
-2. Review and approve or reject the prototype against the quality gate. Do not mass-produce building types before approval.
-3. Validate a Blender 5.3.1 Asset Browser workflow with one real test asset and prove shared Mesh/Material/Texture references across at least two building Prefabs.
-4. Resume the distinct building catalogue and modular road kit using the approved modeling/material workflow.
-5. Measure representative assets in Unity Android builds; record download contribution, installed storage, runtime memory and performance separately.
-6. Owner manually assembles Chapter 2, Level 1 in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
-7. Add secondary environment props and produce the final protagonist model, rig and required animations.
-8. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
-9. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
+1. Review the latest Apartment 01 vegetation revision visually. It is saved in the current Blender source but has not yet been accepted by the owner.
+2. After owner approval, re-export the updated Blender source to FBX, re-import it into Unity and refresh the existing Prefab. The current Unity FBX/Prefab still represent the earlier vegetation.
+3. Validate the Blender Asset Browser/shared-component workflow with one real canonical component and at least two distinct building Prefabs. This remains unproven.
+4. Produce the Pharmacy as the next distinct building prototype using `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`; submit it for owner review before batching more models.
+5. After review, proceed with Salumeria/Macelleria and the remaining proposed typologies needed to reach at least 11 distinct urban building types. The school is separate.
+6. Complete the modular road kit and reusable environment props after the initial building set is established.
+7. Measure representative assets in Unity Android builds; record download contribution, installed storage, runtime memory and performance separately.
+8. Owner manually assembles Chapter 2, Level 1 in Blender, including the enclosed rectangle, spawn, school, streets and roundabouts.
+9. Import the assembled map and assets into Unity; implement gameplay, collisions, interface, success/failure flow and Android builds.
+10. Build Chapter 1's five tutorial levels after Chapter 2, Level 1 is complete.
 
 ## Working constraints
 
@@ -207,3 +210,18 @@ The owner accepts the current simple character appearance as a provisional visua
 - The owner considers Claude's `A01 three quarter` render almost visually correct and chooses it plus the submitted `MIL_Building_Residential_Apartment_01.blend` as the starting basis for the first production Apartment 01 asset. Keep the candidate's proposed dimensions as provisional values and measure them in Blender before finalizing.
 - Required Apartment 01 refinements: remove the red fabric awning above the entrance and replace it with a restrained residential entrance detail if needed; keep the ground-floor openings/windows as shown; correct the visually unbalanced first- and second-floor window assemblies while preserving the general facade, balconies, planters and other accepted features.
 - This is approval of the direction and starting candidate, not final production acceptance. Blender opening, texture packing/portability, geometry measurements and later Unity import remain to be verified.
+
+
+## 2026-12-29 — Apartment 01 Unity pipeline verified; vegetation revised; next-building scope
+
+- The owner opened the newly created Unity project at `C:\\Users\\Bruno\\Documents\\GitHub\\Mom-Im-Late` using Unity 6 Editor 6000.6.5f1 / URP 17.2.1.
+- The Apartment 01 FBX was re-imported in Blender for a round-trip audit: 54 total objects (53 mesh objects + 1 Empty), 18 unique materials, 29,118 faces and zero invalid material indices. Audited bounds were approximately 5.277 × 5.334 × 10.032 m.
+- The 36 source PNG textures were present in Unity. A Unity Editor builder created 18 URP Lit materials using the corresponding albedo/normal pairs and the inspected metallic/roughness values; the log reported `MIL MATERIAL BUILDER COMPLETED: 18 materials`.
+- A Unity Prefab was created at `Assets/_Project/Prefabs/Buildings/Residential/MIL_Building_Residential_Apartment_01.prefab`. The builder reported `MIL PREFAB VERIFICATION: PASS`, including renderer material-slot checks. The owner dragged the Prefab into a Unity scene and visually confirmed that the building appeared. Whether that scene instance was saved is unconfirmed.
+- **Important source/runtime distinction:** the Unity FBX and Prefab were created from the earlier Apartment 01 source before the 2026-12-29 vegetation edits. They do not yet include the latest vegetation. Do not describe the current Blender revision as imported into Unity.
+- The owner explicitly requested a simpler, reduced-quantity plant treatment for Apartment 01: recognizable basic plants, no highly detailed individual foliage, no melted/blobby masses, and temporarily the same plaster/peach material as the building while color is deferred.
+- The latest Blender script completed and saved the source successfully. It rebuilt five plant mesh groups, retained 10 plant objects, removed one trailing plant, generated approximately 34 simple leaf shapes, and recolored nine flower material slots to `MIL_Mat_Plaster_Peach`. This latest visual result has **not yet been reviewed or approved** by the owner. Blender backup versions were disabled; no backup was created.
+- The approved architectural model remains the quality benchmark. The vegetation revision is a pending visual review, not a fully accepted final treatment.
+- The owner requested development of the next urban buildings, specifically naming a Pharmacy and Salumeria/Macelleria. A new handoff brief was added at `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. It records the Pharmacy as the next single prototype, the Salumeria/Macelleria as the next owner-named candidate, and four other proposed typologies to complete the minimum initial 11. Those four additional types are proposals, not owner-approved decisions.
+- Repository policy D-042 remains in force: ChatGPT is the sole AI repository writer. Claude may be given an asset-production brief for local deliverables outside the repository but must remain read-only for GitHub files, uploads and commits.
+- No new building beyond Apartment 01, no Blender Asset Browser proof, no Android build/performance test, and no Chapter 2 Level 1 map assembly is claimed.
