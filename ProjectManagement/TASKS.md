@@ -1,14 +1,18 @@
 # Current Tasks
 
-## Highest priority — reusable asset foundation
+## Highest priority — Apartment 01 completion and next building assets
 
-- [x] Receive Claude's preliminary Apartment 01 `.blend` candidate and five renders (2026-12-27; receipt only, not technical validation or production approval).
-- [ ] Refine Claude's selected `A01 three quarter` candidate: remove the red fabric entrance awning, keep the accepted ground-floor openings, and correct/harmonize first- and second-floor windows. Preserve all other approved design features unless a genuine specification conflict is found.
-- [ ] Verify the candidate opens in Blender 5.3.1, pack/resolve texture dependencies, measure the actual geometry and compare it with Claude's proposed dimensions. Owner approval is required before production acceptance.
-- [ ] Demonstrate a working Blender 5.3.1 Asset Browser workflow with one real test asset.
-- [ ] Confirm reusable asset-library and separate level-assembly .blend workflow.
-- [ ] After the quality gate passes, produce and review at least 11 editable urban building models; school is separate.
-- [ ] Design a modular road kit with integrated sidewalks where practical; designer proposes dimensions for owner review.
+- [x] Create and inspect the Apartment 01 Blender source as the first architectural quality benchmark; owner accepted the architecture as the first completed building.
+- [x] Export and round-trip audit the Apartment 01 FBX: 54 objects (53 mesh + 1 Empty), 18 materials, 29,118 faces, zero invalid material indices.
+- [x] Import the earlier FBX into Unity and create 18 URP materials from 36 PNG textures.
+- [x] Create and verify `MIL_Building_Residential_Apartment_01.prefab`; the owner visually confirmed the building appears when placed into a Unity scene.
+- [ ] Owner visually reviews the latest Apartment 01 vegetation revision. The source is saved, but this pass is not yet approved.
+- [ ] After vegetation approval, re-export the current Blender source, refresh the Unity FBX import and update/rebuild the existing Prefab. Current Unity FBX/Prefab still contain the earlier vegetation.
+- [ ] Verify the Blender 5.3.1 Asset Browser/shared-component workflow with one canonical component and at least two distinct building Prefabs.
+- [ ] Build the Pharmacy as the next single building prototype, following `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`; submit renders and measured .blend evidence for owner review.
+- [ ] After Pharmacy review, build the owner-requested Salumeria/Macelleria and then select the remaining proposed typologies needed to reach at least 11 urban building types.
+- [ ] Create the separate special school building; it does not count among the 11.
+- [ ] Design the modular road kit with integrated sidewalks where practical; designer proposes dimensions for owner review.
 - [ ] Create `MIL_Railing_Pedestrian_Low_01`, a low black ornamental metal railing based on Streetscape Reference 01; propose dimensions for owner review.
 
 ## After initial asset approval
