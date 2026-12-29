@@ -2,7 +2,7 @@
 
 > Canonical project memory and development record for approved design, open ideas, decisions, references and verified implementation progress.
 
-**Current production priority:** Validate and refine Claude's received Apartment 01 candidate against [ART_QUALITY_STANDARD.md](Documentation/ART_QUALITY_STANDARD.md). Do not mass-produce building types until the owner approves this quality gate.
+**Current production priority:** Review the latest owner-requested Apartment 01 vegetation revision, then refresh its FBX and Unity Prefab from the approved Blender source. The Apartment 01 architecture and first Unity material/Prefab pipeline have been validated. The next building prototype is the Pharmacy; see [Next Building Production Brief](Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md). The owner retains control of Chapter 2, Level 1 assembly.
 
 ## Current content-size and quality target
 
@@ -47,7 +47,7 @@ Mom, I'm Late!!! is a 3D mobile game about navigating a structured urban maze to
 - **Unity 6 (6000.6.5f1, URP)** remains the runtime/game engine for gameplay, physics, collisions, UI, scene management and Android builds.
 - The assembled Blender map is exported/imported into Unity; Blender does not replace the mobile runtime engine.
 - The owner will manually build Chapter 2, Level 1 in Blender. AI agents must not decide or assemble that first map on the owner's behalf.
-- The initial asset target is at least 11 distinct urban building types. The school is a separate special building and does not count among the 11. First prove quality with one Apartment 01 prototype before mass production.
+- The initial asset target is at least 11 distinct urban building types. The school is separate. Apartment 01 is the first owner-accepted architectural source model and the initial Unity FBX/material/Prefab pipeline has been verified; its latest vegetation revision still needs owner visual approval and the Unity FBX/Prefab must then be refreshed. The next building prototype is the Pharmacy, followed by the owner-requested Salumeria/Macelleria and other proposed neighborhood typologies. See the [next-building production brief](Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md).
 - A modular road kit follows the building set. Road dimensions are proposed by the asset designer and reviewed by the owner; provisional examples are not fixed specifications.
 - The Blender Asset Browser is the chosen asset-library workflow.
 
