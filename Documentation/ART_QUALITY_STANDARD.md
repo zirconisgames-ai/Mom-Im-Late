@@ -109,8 +109,8 @@ A script is not a model. A render is not an editable source model. A Blender mod
 ## 9. Agent and owner boundaries
 
 - The owner controls approvals and manually assembles Chapter 2, Level 1. AI agents must not choose or place the level's buildings, streets, school, spawn or route layout.
-- Claude, Codex and ChatGPT are all authorized contributors to the canonical GitHub repository when assigned by the owner. Claude may perform both repository/documentation coordination and implementation work. Coordinate one active writer per task/file set; never overwrite newer work. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
-- Claude's immediate assignment is to help establish and demonstrate this quality standard with one Apartment 01 prototype—not to generate six more low-detail building blocks or assemble the level.
+- ChatGPT is the only AI authorized to edit the canonical GitHub repository or create commits. Claude, Codex and all other assistants are read-only for repository content. An owner-assigned agent may deliver local prototype assets outside the repository, but must not edit/upload/commit repository files. See `AI_Context/AGENT_ROLES.md` and `AI_Context/AI_COLLABORATION.md`.
+- Apartment 01 is now the first owner-accepted architectural source-model benchmark. Its 2026-12-29 vegetation revision still requires owner visual review, and its Unity FBX/Prefab must be refreshed after approval. The next distinct building prototype is the Pharmacy; follow `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`.
 - Do not create redundant backups or duplicate copies. Keep prototype outputs in a clearly separate review location until approved.
 
 ## 10. Current Apartment 01 candidate — owner-directed first production asset
