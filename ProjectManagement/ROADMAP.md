@@ -6,17 +6,20 @@
 - [ ] Add the original `Strada mediterranea colorata.webp` streetscape image binary to References when it can be committed unchanged; its approved visual specification is already documented.
 - [ ] Inspect and verify local Unity project and repository synchronization.
 
-## Phase 1 — Prove production asset quality
+## Phase 1 — Complete the Apartment 01 pipeline and extend the building catalogue
 
-1. [x] Receive a candidate Apartment 01 .blend and five visual renders from Claude for owner review (2026-12-27; receipt does not imply technical validation or production approval).
-2. [ ] Use Claude's candidate as the working source. Remove the red fabric entrance awning, retain the accepted ground-floor openings, correct/harmonize first- and second-floor windows, then validate in Blender 5.3.1; resolve/pack texture paths and measure the actual geometry against Claude's proposed dimensions.
-3. [ ] Validate Blender 5.3.1 Asset Browser with one real reusable test asset.
-4. [ ] Finalize the practical asset-library and level-assembly .blend workflow.
-5. [ ] Only after the quality gate passes, model and approve at least 11 distinct urban building types as editable Blender assets.
-6. [ ] Produce the separate special school building when its design is ready.
-7. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions are proposed by designers and reviewed by the owner.
-8. [ ] Model the low black ornamental pedestrian railing from Streetscape Reference 01 as a reusable environment asset; dimensions remain subject to owner review.
-9. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
+1. [x] Complete the first Apartment 01 architectural source model and accept it as the first-building quality benchmark.
+2. [x] Export and round-trip audit the Apartment 01 FBX (54 objects: 53 meshes + 1 Empty; 18 unique materials; 29,118 faces; zero invalid material indices).
+3. [x] Import the earlier FBX into Unity, create 18 URP Lit materials from 36 PNG textures, and create/verify the Apartment 01 Prefab.
+4. [ ] Review and approve the latest simplified Apartment 01 vegetation pass. The current Blender source is saved; the visual treatment is not yet owner-approved.
+5. [ ] After approval, refresh the FBX and Unity Prefab from the current Blender source. Existing Unity assets predate the latest vegetation edit.
+6. [ ] Validate Blender 5.3.1 Asset Browser and actual shared Mesh/Material references before broad catalogue production.
+7. [ ] Build a Pharmacy as the next single building prototype using `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`; owner review is the next quality checkpoint.
+8. [ ] Build the owner-requested Salumeria/Macelleria after the Pharmacy review, then select remaining neighborhood typologies to reach at least 11 distinct urban building types. Additional proposed types are not approved until reviewed by the owner.
+9. [ ] Produce the separate special school building; it does not count among the 11.
+10. [ ] Create the modular road kit with integrated sidewalks where practical; dimensions remain proposals until owner review.
+11. [ ] Model the low black ornamental pedestrian railing from Streetscape Reference 01 as a reusable environment asset; dimensions remain subject to owner review.
+12. [ ] Record asset dimensions, pivot/orientation, geometry counts, materials and export status.
 
 ## Phase 2 — Owner assembles Chapter 2, Level 1
 
