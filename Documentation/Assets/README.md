@@ -4,6 +4,7 @@ This directory contains focused specifications for reusable game assets. Read on
 
 ## Buildings
 - [Modular Building System](Buildings/MODULAR_BUILDING_SYSTEM.md) — overall rules for creating many distinct buildings from a shared architectural kit.
+- [Next Building Production Brief](Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md) — owner-requested next typologies, Pharmacy-first handoff and modeling/deliverable rules.
 - [Building Component Catalogue](Buildings/BUILDING_COMPONENTS.md) — reusable windows, doors, balconies, roof parts, shopfronts and component families.
 - [Prefabs and Shared Asset References](Buildings/PREFABS_AND_SHARED_REFERENCES.md) — how Blender assets must become genuinely shared Unity Mesh, Material and Texture references.
 - [Building Materials and Textures](Buildings/BUILDING_MATERIALS_AND_TEXTURES.md) — reusable material/texture strategy and controlled visual variation.
