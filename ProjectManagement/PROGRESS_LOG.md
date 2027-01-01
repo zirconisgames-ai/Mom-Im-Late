@@ -1,3 +1,12 @@
+## 2027-01-01 — Record subsequent Apartment 01 vegetation refinement
+
+- Compared the current repository state with the owner's recent project-session information.
+- The owner reported a subsequent 2026-12-29 refinement of the Apartment 01 vegetation in the existing Blender source: individual leaves were replaced with more compact vegetation masses.
+- The owner reported that the corrected Blender script completed successfully and saved the change in the original `MIL_Building_Residential_Apartment_01.blend` source. This records the reported source update, not an independent visual inspection in this check.
+- The latest vegetation result remains pending the owner's visual approval. The FBX and Unity Prefab still represent the earlier vegetation revision; no updated export/import or Prefab refresh is verified.
+- Earlier counts/details for the previous vegetation pass are retained as historical evidence and are not applied to the latest revision.
+- No new building, Asset Browser proof, Level 1 map, Android build or device test is claimed. No Unity local project files were accessed or modified.
+
 ## 2026-12-26 — Repository verification and reference-file reconciliation
 
 - Re-read the current project state, decision register, progress history, collaboration policy, agent roles, evidence rules, documentation index and asset-pipeline index from GitHub.
