@@ -1,7 +1,7 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2026-12-29  
-**Current production priority:** Visually review the latest Apartment 01 vegetation revision; if accepted, refresh its FBX and Unity Prefab from the current Blender source. The Apartment 01 FBX round-trip, 18 URP materials, 36 textures and Prefab assignment were already validated against the earlier pre-vegetation FBX. The next new building prototype is the Pharmacy, followed by the owner-requested Salumeria/Macelleria and other proposed neighborhood types under `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
+**Last updated:** 2027-01-01  
+**Current production priority:** Visually review the latest Apartment 01 vegetation revision, including the subsequent compact-mass refinement saved on 2026-12-29; if accepted, refresh its FBX and Unity Prefab from the current Blender source. The Apartment 01 FBX round-trip, 18 URP materials, 36 textures and Prefab assignment were already validated against the earlier pre-vegetation FBX. The next new building prototype is the Pharmacy, followed by the owner-requested Salumeria/Macelleria and other proposed neighborhood types under `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
 
@@ -147,7 +147,7 @@ The owner accepts the current simple character appearance as a provisional visua
 - Approved source file location: `C:\\Users\\Bruno\\Documents\\MIL_Rebuild_Source\\MIL_Building_Residential_Apartment_01.blend`.
 - A Blender inspection reported the root object at zero location/rotation with unit scale, 53 mesh objects, and overall dimensions of approximately 5.277 × 5.334 × 10.032 m. These are the inspected model values, not newly approved design constraints for other buildings.
 - FBX export was completed to `Assets/_Project/Art/Models/Buildings/Residential/MIL_Building_Residential_Apartment_01.fbx` (1,127,132 bytes; 54 selected objects). The export reported warnings concerning shared material slots.
-- **Not yet verified:** importing the FBX into Unity, resulting hierarchy/material assignments, prefab creation, render appearance in Unity URP, compilation, runtime behavior or Android performance.
+- **Not yet verified at this 2026-12-28 export checkpoint:** importing that FBX into Unity, resulting hierarchy/material assignments, prefab creation, render appearance in Unity URP, compilation, runtime behavior or Android performance.
 - The next concrete task is to inspect the exported FBX and import it into Unity, resolving only demonstrated technical issues. Do not modify the approved Blender source model without a new owner request.
 - No Level 1 layout or placement decisions were made by AI; the owner retains responsibility for assembling that map.
 
@@ -211,6 +211,15 @@ The owner accepts the current simple character appearance as a provisional visua
 - Required Apartment 01 refinements: remove the red fabric awning above the entrance and replace it with a restrained residential entrance detail if needed; keep the ground-floor openings/windows as shown; correct the visually unbalanced first- and second-floor window assemblies while preserving the general facade, balconies, planters and other accepted features.
 - This is approval of the direction and starting candidate, not final production acceptance. Blender opening, texture packing/portability, geometry measurements and later Unity import remain to be verified.
 
+
+## Additional Apartment 01 vegetation refinement — 2026-12-29 (recorded 2027-01-01)
+
+- In a subsequent owner session on 2026-12-29, the owner ran another refinement on the existing Apartment 01 Blender source, replacing the earlier individual-leaf treatment with more compact vegetation masses.
+- The owner reported that the corrected Blender script completed successfully and saved the change in the original source file: `C:\\Users\\Bruno\\Documents\\MIL_Rebuild_Source\\MIL_Building_Residential_Apartment_01.blend`.
+- This is a source-file update only. The new vegetation appearance has not yet been visually approved by the owner, and no updated FBX, Unity import or refreshed Prefab is verified.
+- The previously recorded counts and geometry description for the earlier vegetation pass are historical and must not be assumed to describe the latest compact-mass revision.
+- Apartment 01's approved architecture remains unchanged and must not be cosmetically modified without a new owner request. D-046 remains applicable.
+- No new building, Blender Asset Browser proof, Level 1 map assembly, Android build or device-performance test is claimed.
 
 ## 2026-12-29 — Apartment 01 Unity pipeline verified; vegetation revised; next-building scope
 
