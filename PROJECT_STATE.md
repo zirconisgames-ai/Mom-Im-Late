@@ -1,6 +1,6 @@
 # Project State — Mom, I'm Late!!!
 
-**Last updated:** 2027-01-01  
+**Last updated:** 2027-01-02  
 **Current production priority:** Visually review the latest Apartment 01 vegetation revision, including the subsequent compact-mass refinement saved on 2026-12-29; if accepted, refresh its FBX and Unity Prefab from the current Blender source. The Apartment 01 FBX round-trip, 18 URP materials, 36 textures and Prefab assignment were already validated against the earlier pre-vegetation FBX. The next new building prototype is the Pharmacy, followed by the owner-requested Salumeria/Macelleria and other proposed neighborhood types under `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner remains responsible for manually assembling Chapter 2 — Metropoli, Level 1 in Blender.  
 **Current Unity baseline:** Unity 6 / Editor 6000.6.5f1 / URP 17.2.1 reported by the owner.  
 **Primary 3D creation environment:** Blender 5.3.1.
