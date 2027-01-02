@@ -164,3 +164,12 @@
 - Added `Documentation/Assets/Buildings/NEXT_BUILDINGS_PRODUCTION_BRIEF.md`. The owner explicitly named a Pharmacy and a Salumeria/Macelleria as desired next city buildings. Four additional candidate types are clearly marked as proposals to reach the initial minimum of 11; they are not yet individual owner approvals. The brief directs the next single asset prototype to be a Pharmacy, then owner review before broader production.
 - Claude remains read-only for canonical GitHub content under D-042. The handoff can request local Blender deliverables outside the repository; ChatGPT remains the only repository writer.
 - No Blender Asset Browser proof, new building source beyond Apartment 01, new Unity Prefab for the latest vegetation, Android build/performance test or Level 1 map assembly is claimed.
+
+
+## 2026-12-29 — Subsequent Apartment 01 compact-mass vegetation refinement (recorded 2027-01-02)
+
+- The owner ran `MIL_RebuildVegetation.py` against the existing Apartment 01 Blender source. The script reported `RESULT: SUCCESS` and saved the update in the original source file: `C:\Users\Bruno\Documents\MIL_Rebuild_Source\MIL_Building_Residential_Apartment_01.blend`.
+- The refinement replaced the earlier individual-leaf treatment with more compact vegetation masses. The owner has not yet visually reviewed or approved this result.
+- The update affects the Blender source only. No new FBX export, Unity re-import or Prefab refresh is verified; the Unity FBX/Prefab still reflect the earlier vegetation revision.
+- Earlier-pass counts (five plant mesh groups, 10 plant objects and approximately 34 simple leaf shapes) must not be attributed to this newer revision. No new geometry counts or tests are claimed.
+- Apartment 01's approved architecture remains unchanged. No new building or Level 1 map progress is claimed.
